@@ -32,7 +32,7 @@ In BG, I have two folders: Export Tool v1.15.2, and src.
   - This contains subfolders for any mods I'm working on. You'll want to take the following steps at this point.
     1. Open Gitbash(If using Windows) or Terminal(If using Mac/Linux)
     2. Navigate to your src folder
-    3. Input: `https://github.com/BG3-Community-Library-Team/BG3-Community-Library.git`
+    3. Input: `git clone https://github.com/BG3-Community-Library-Team/BG3-Community-Library.git`
   - This will give you the latest version of the Repo! Let's take a look at BG3-Community-Library:
 
 ![Our Project Folder](https://i.imgur.com/ioB066R.png)
