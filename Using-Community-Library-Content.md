@@ -1,6 +1,8 @@
 # Using Community Library Content
 While the library might look overwhelming, most of the work has been done to ensure ease of use for modders looking to incorporate its content. You don't need to copy/paste any of the Community Library content into your mod to make use of it. All you have to do is reference the ID of the piece you want in the right spot.
 
+## Adding a spell or passive to a race or class via progression
+
 For example, let's say you want to add a spell from this mod into your own. You'll need three things: 
 
 1. An entry in Public/ModName/Lists/SpellLists.lsx:
@@ -73,3 +75,27 @@ Finally, a reference to the "TableUUID" field from your progression within your 
     </region>
 </save>
 ```
+
+## Using a library spell, passive, or other data item as a base for a more mod-specialized version
+
+So, you really want the spell "Weakness to Fire" for your mod. But maybe you want to tweak some values, or change the name and description. Fortunately, this is extremely easy to do! Here we have the default `CL_Target_WeaknessToFire` spell. Let's say you want it to be a Level 3 spell. It'd be a bit cumbersome to copy all this:
+```
+new entry "CL_Target_WeaknessToFire"
+type "SpellData"
+using "CL_Target_Weakness_BASE"
+data "Level" "2"
+data "Icon" "Status_Burning"
+data "DisplayName" "3aaa17f3-049b-4f93-be4f-4b0d3bc870c9"
+data "SpellProperties" "ApplyStatus(CL_STATUS_WEAKNESS_TO_FIRE, 100, 9)"
+data "TooltipStatusApply" "ApplyStatus(CL_STATUS_WEAKNESS_TO_FIRE, 100, 9)"
+```
+
+What you could do more easily is something like this:
+```
+new entry "CoolModName_Target_WeaknessToFire"
+type "SpellData"
+using "CL_Target_WeaknessToFire"
+data "Level" "3"
+```
+
+This will pull all the data from CL_Target_WeaknessToFire into your own custom spell, and then overwrite the existing "Level" field with your new field. From there, just reference your custom spell instead of the Community Library version. This also works for passives, items, and even characters.
