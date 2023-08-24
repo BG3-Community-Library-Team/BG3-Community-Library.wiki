@@ -5,16 +5,17 @@ You may find it useful, if contributing, to have a development environment ready
 [Git](https://git-scm.com/downloads/)
 - It may be obvious, as we're using Github, but Git is the preferred version control system for this project. If you don't have Git, I highly recommend it as a way to handle versioning and manage your code. It's a life-saver
 
-[Atom](https://atom.io/) (or [Notepad++](https://notepad-plus-plus.org/downloads/))
-- Atom is the preferred file editor for this project. Notepad++ Works, as does Notepad(though you'd be doing yourself a disservice), but there are a few key points that allow Atom to shine here:
-  - The [generate-guid](https://atom.io/packages/generate-guid) add-on adds a keyboard shortcut(Ctrl+Alt+G) which generates a GUID based on a numerical input. When working with .lsx files, this is a massive time-saver, as you can do it as you go, rather than shifting to another page or application to generate and copy one.
-  - Atom has a Project Folder Sidebar, in which you can designate which folder is your Project folder. It will display a tree view of all folders and files within the Project folder, making it easier to get to or create the file you need, when you need it.
-  - Atom has Smart suggestions that span all files in the project. If you've added a status entry in CL_Status_BOOST.txt, you can quickly reference it when attempting to apply it in a spell in CL_Spells_Target.txt 
-  - Atom can display multiple files at once, in the same window. Notepad++ can display up to 2 files, side-by-side. I'm not really sure if Atom has a limit, but it can display at least 8 files at once. I find a three file layout works best for me.
-  - Atom has Github integration built-in, allowing you to fetch, change branches, and more, all from within the editor. This can be especially useful if you're not a fan of using git via the command line.
-![Atom in action](https://i.imgur.com/I2HNtYe.png)
+[Visual Studio Code](https://code.visualstudio.com/) (or [Notepad++](https://notepad-plus-plus.org/downloads/))
+- Visual Studio Code(VSCode) is the preferred file editor for this project. Notepad++ Works, as does Notepad(though you'd be doing yourself a disservice), but there are a few key points that allow VSCode to shine here:
+  - The [UUID Generator](https://marketplace.visualstudio.com/items?itemName=motivesoft.vscode-uuid-generator) add-on adds a keyboard shortcut(Alt+Shift+U) which generates a GUID. When working with .lsx files, this is a massive time-saver, as you can do it as you go, rather than shifting to another page or application to generate and copy one.
+  - The [bg3txt-formatter](https://marketplace.visualstudio.com/items?itemName=FierroF.bg3txt-formatter) add-on automatically applies colorization for Data items (often stored in .txt files). This makes it easier to spot faulty data entries, and just generally makes it easier on the eyes. Syntax highlighting, auto-formatting, and customizable.
+  - VSCode has a Project Folder Sidebar, in which you can designate which folder is your Project folder. It will display a tree view of all folders and files within the Project folder, making it easier to get to or create the file you need, when you need it.
+  - VSCode has Smart suggestions that span all files in the project. If you've added a status entry in CL_Status_BOOST.txt, you can quickly reference it when attempting to apply it in a spell in CL_Spells_Target.txt. It can also search every file in a project at once. Especially useful if you need to find and replace every instance of a UUID.
+  - VSCode can display multiple files at once, in the same window. Notepad++ can display up to 2 files, side-by-side. I'm not really sure if Atom has a limit, but it can display at least 8 files at once. I find a three file layout works best for me.
+  - VSCode has Github integration built-in, allowing you to fetch, change branches, and more, all from within the editor. This can be especially useful if you're not a fan of using git via the command line.
+![VSCode in action](https://i.imgur.com/Wi9zXr0.png)
 
-[Export Tool](https://github.com/Norbyte/lslib/releases) v. 1.15.2 or higher
+[Export Tool](https://github.com/Norbyte/lslib/releases) v. 1.18.5 or higher
 - This is a core component in modding Baldur's Gate 3.
 
 [BG3 Modder's Multitool](https://github.com/ShinyHobo/BG3-Modders-Multitool)
@@ -23,11 +24,13 @@ You may find it useful, if contributing, to have a development environment ready
 ## Getting Started
 Once you have those set up, you'll want a good working folder for your development. Personally, I use a folder, BG, in my Documents folder. Going forward, this guide will be written with my set-up in mind, feel free to change things as needed.
 
-![Example Folder Structure](https://i.imgur.com/H2QO5pt.png)
+![Example Folder Structure](https://i.imgur.com/falLPDY.png)
 
-In BG, I have two folders: Export Tool v1.15.2, and src.
+In BG, I have a few folders: Export Tool, LL BG3 Mod Manager, and src.
 - Export Tool
   - As you may have guessed, this contains [Export Tool](https://github.com/Norbyte/lslib/releases). It also contains the latest release of [BG3 Modder's Multitool](https://github.com/ShinyHobo/BG3-Modders-Multitool)
+- LL BG3 Mod Manager
+  - This contains [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager), which I've found to be a reliable Mod Manager. Manual  Installation is a thing, as is Vortex, but I've found this one easy to work with.
 - Src
   - This contains subfolders for any mods I'm working on. You'll want to take the following steps at this point.
     1. Open Gitbash(If using Windows) or Terminal(If using Mac/Linux)
@@ -35,11 +38,11 @@ In BG, I have two folders: Export Tool v1.15.2, and src.
     3. Input: `git clone https://github.com/BG3-Community-Library-Team/BG3-Community-Library.git`
   - This will give you the latest version of the Repo! Let's take a look at BG3-Community-Library:
 
-![Our Project Folder](https://i.imgur.com/ioB066R.png)
+![Our Project Folder](https://i.imgur.com/88h4TNq.png)
 
 You may be wondering why the Release folder isn't present. This folder is set to not be tracked by git, using the .gitignore file. NellsRelo/khuckins, or the Release Manager, if such a role is created, will handle the creation of Releases. Just for reference, though, this is what it looks like:
 
-![Release Folder](https://i.imgur.com/hb4qYoK.png)
+![Release Folder](https://i.imgur.com/woZQGPX.png)
 
 ## Forking the Repo
 Now that we've got the repo itself cloned, lets make our fork.
@@ -69,7 +72,7 @@ So, here's the tricky part. The goal of this project is to have content that can
 
 Yeah, you'll need to make a separate testing mod which implements your changes. Typically this will be very simple, usually involving adding spells to a Spell list, or Passives to a progression. This is a vital step, though, as it helps ensure consistent quality.
 
-To make a build of the mod, you'll need to utilize BG3 Modder's Multitool, dragging your CommunityLibrary folder onto the "Drop workspace folder here" part of the multitool. That will generate a .zip file in your `src/BG3-Community-Library` folder. If you've already installed BG3-Community-Library, you're safe to just unzip the .pak file into your `Documents/Larian Studios/Baldur's Gate 3/Mods` folder. If not, you'll want to follow the installation instructions on the readme.
+To make a build of the mod, you'll want to utilize BG3 Modder's Multitool, dragging your CommunityLibrary folder onto the "Drop workspace folder here" part of the multitool. That will generate a .zip file in your `src/BG3-Community-Library` folder. If you've already installed BG3-Community-Library, you're safe to just unzip the .pak file into your `Documents/Larian Studios/Baldur's Gate 3/Mods` folder. If not, you'll want to follow the installation instructions on the readme. Note that it may be easier just to reimport the .pak file via BG3 Mod Manager
 
 ## Making a Pull Request
 Now that you've tested your changes, in Gitbash/Terminal, you'll want to perform `git push working BranchName`. Just for the sake of thoroughness, let's deconstruct that:
