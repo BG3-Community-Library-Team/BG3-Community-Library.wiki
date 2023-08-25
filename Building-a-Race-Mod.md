@@ -13,13 +13,32 @@ One of the easiest ways to get into modding is create a custom race. Whether you
 4. [Custom Icons](#custom-icons)
 
 ## Getting Started
-// TODO
+There's a lot that goes into creating a custom race, but overall it's one of the easier things to do. This guide will go with the assumption that you're building this with the Community Library in mind. If you want to create a race, but don't want to include any parts of it in the community library, this guide will still be applicable, but you may need to make some modifications. You'll also want to skip the rest of this step and head straight to [File Layout](#file-layout).
+
+Building a mod for Community Library involves adding the base components into the Community Library, and building a separate Implementation Mod. To get started, make sure you've followed the steps outlined in our [How to Contribute](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Making-Contributions) page, and have pulled down your own copy of the Community Library.
+
+Now, before we start, let's just make sure we have the latest code.
+1. Open Gitbash in your Community Library folder.
+2. Input `get checkout main` to navigate to the main branch.
+3. Input `git fetch && git pull` to make sure you have the latest version of the project
+4. Finally, Input `git checkout -b BRANCHNAME`, substituting BRANCHNAME with a descriptive name of your branch.
 
 ## File Layout
-// TODO
+For our Implementation Mod, we'll need to set up a file structure, outside of our Community Library folder. Let's assume something like this, and add and remove as we go:
+```
+ModName/ModName/
+        /Localization/English/ModName.xml
+        /Mod/meta.lsx
+        /Public/ModName/...
+```
+Of course, sub English with whichever language you want to release your mod in. For the sake of this tutorial, we'll assume English.
+
+//TODO
 
 ## Race Entry
-// TODO
+First thing's first, we need to work on our `races.lsx` entry.
+
+//TODO
 
 ## Character Creation
 // TODO
@@ -99,3 +118,14 @@ Now it's time to submit this to ImprovedUI. Don't worry, most of this will just 
 4. Open your forked repo on github.  There'll be a little notification that looks something like this:
 ![Github notification showing "This branch is 1 commit ahead of TheRealDjmr:main." as well as two actions: Contribute and Sync Fork](https://i.imgur.com/eHdXUfa.png)
 5. Select "Contribute" and proceed through the steps to make a Pull Request.
+
+#### Including the icons locally
+We're technically done, but this last step will be good to have, just in case. At the start of the section, we dropped our icons into ImprovedUI's `icons_races` folder. We're going to want to do that for our mod, as well.
+
+Now, because Community Library doesn't cover Character Creation bits and pieces, there's no need to submit a Pull Request for the icons - you'll want to keep them with your implemented mod. 
+
+1. In your ModName/Public, folder, create the following folder structure:
+`Game\GUI\Assets\CC\icons_races`
+2. Drop your racial icons into `icons_races`.
+
+Now you're good to go. I recommend doing one last test, and when you're sure it works, submit it to Nexus!
