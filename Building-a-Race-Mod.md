@@ -56,19 +56,29 @@ Take a look at the `Races.lsx` files unpacked form Gustav and/or Shared.pak, and
 
 Now, let's look at our copy again. What's important to us are the nodes with an ID of "Race". Here's the entry for Shadar-Kai. 
 ```xml
-<node id="Race">
-  <attribute id="Description" type="TranslatedString" handle="h9a4e44c9g72e0g43b6ga72bgd83fcb6b40d1" version="1"/>
-  <attribute id="DisplayName" type="TranslatedString" handle="h6362370ag39d0g407fgaff0g3d98f3bb161e" version="1"/>
-  <attribute id="DisplayTypeUUID" type="guid" value="899d275e-9893-490a-9cd5-be856794929f"/>
-  <attribute id="Name" type="FixedString" value="CL_ShadarKai"/>
-  <attribute id="ParentGuid" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
-  <attribute id="ProgressionTableUUID" type="guid" value="01735427-a4df-4ce4-8fb6-4b1b8c6c3771"/>
-  <attribute id="RaceSoundSwitch" type="FixedString" value="Elf"/>
-  <attribute id="UUID" type="guid" value="27844147-3e0f-4b2e-8377-8d015b8384df"/>
-  <children>
-    ...
-  <children>
-</node>
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+  <version major="4" minor="0" revision="0" build="49"/>
+  <region id="Races">
+    <node id="root">
+      <children>
+        <node id="Race">
+          <attribute id="Description" type="TranslatedString" handle="h9a4e44c9g72e0g43b6ga72bgd83fcb6b40d1" version="1"/>
+          <attribute id="DisplayName" type="TranslatedString" handle="h6362370ag39d0g407fgaff0g3d98f3bb161e" version="1"/>
+          <attribute id="DisplayTypeUUID" type="guid" value="899d275e-9893-490a-9cd5-be856794929f"/>
+          <attribute id="Name" type="FixedString" value="CL_ShadarKai"/>
+          <attribute id="ParentGuid" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
+          <attribute id="ProgressionTableUUID" type="guid" value="01735427-a4df-4ce4-8fb6-4b1b8c6c3771"/>
+          <attribute id="RaceSoundSwitch" type="FixedString" value="Elf"/>
+          <attribute id="UUID" type="guid" value="27844147-3e0f-4b2e-8377-8d015b8384df"/>
+          <children>
+            ...
+          <children>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
 ```
 
 It's a lot to look at, I know. For now, ignore the `<children>` section. We have a few attributes:
@@ -275,7 +285,105 @@ With this information, play around to your hearts content. We'll dive into Visua
 ## Character Visuals
 This will look similar to Root Templates. These are also `.lsf` files that you'll want to convert to `.lsx`, and they can be found in the `Public/ModName/Content/[PAK]_CharacterVisuals/._merged.lsf` file, all bundled together. This goes for Shared and Gustav, as well, if you want to get a sense of things from the official files. There will be 6 total "Resource" nodes you'll want: 2 Within Community Library, and 4 within your Implementation Mod.
 
-//TODO
+
+#### Base Visuals
+Once you've converted and opened _merged.lsf, you'll see something like this:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="0" build="51" />
+  <region id="CharacterVisualBank">
+    <node id="CharacterVisualBank">
+      <children>
+        <node id="Resource">
+          <attribute id="BaseVisual" type="FixedString" value="4deb74a3-fe9a-723f-89b5-799a97335cc4" />
+          <attribute id="BodySetVisual" type="FixedString" value="017534b5-2b56-4160-9d8c-7712d3a413ea" />
+          <attribute id="ID" type="FixedString" value="b8e49e88-a0bd-480d-9e8b-8a24a4444376" />
+          <attribute id="Localized" type="bool" value="False" />
+          <attribute id="Name" type="LSString" value="BASE_Elves_Male_ShadarKai" />
+          <attribute id="ShowEquipmentVisuals" type="bool" value="False" />
+          <attribute id="_OriginalFileVersion_" type="int64" value="144115205255725056" />
+          <children>
+            <node id="MaterialOverrides">
+              <attribute id="MaterialResource" type="FixedString" value="" />
+              <children>
+                <node id="ColorPreset">
+                  <attribute id="ForcePresetValues" type="bool" value="True" />
+                  <attribute id="GroupName" type="FixedString" value="" />
+                  <attribute id="MaterialPresetResource" type="FixedString" value="" />
+                </node>
+                <node id="MaterialPresets">
+                  <children>
+                    <node id="Object">
+                      <attribute id="ForcePresetValues" type="bool" value="True" />
+                      <attribute id="GroupName" type="FixedString" value="02Skin Properties" />
+                      <attribute id="MapKey" type="FixedString" value="02Skin Properties" />
+                      <attribute id="MaterialPresetResource" type="FixedString" value="ace8e94a-4ec0-45b3-6ff0-46a6a4a008ed" />
+                    </node>
+                  </children>
+                </node>
+              </children>
+            </node>
+            <node id="Slots">
+              <attribute id="Slot" type="FixedString" value="Head" />
+              <attribute id="VisualResource" type="FixedString" value="c1c97ff6-04b6-37c0-b855-681b18447fc4" />
+            </node>
+            <node id="Slots">
+              <attribute id="Slot" type="FixedString" value="Body" />
+              <attribute id="VisualResource" type="FixedString" value="123ff6f0-f424-61f1-1881-2cefaaf5f8ec" />
+            </node>
+            <node id="Slots">
+              <attribute id="Slot" type="FixedString" value="Body" />
+              <attribute id="VisualResource" type="FixedString" value="7a0fbf45-3619-b7f9-f405-2fd48bfd08cb" />
+            </node>
+            <node id="Slots">
+              <attribute id="Slot" type="FixedString" value="Footwear" />
+              <attribute id="VisualResource" type="FixedString" value="2627cae6-0565-7a31-466c-2ef8c283d9e3" />
+            </node>
+            <node id="Slots">
+              <attribute id="Slot" type="FixedString" value="Hair" />
+              <attribute id="VisualResource" type="FixedString" value="b801b19c-a373-0c0b-0a8c-30758b460178" />
+            </node>
+          </children>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+
+It may have more or different children fields. In the case of the above, this is what a base visual will look like. Let's take a look at what we have:
+- BaseVisual: The ID of whichever visual this inherits from.
+- BodySetVisual: The ID of the BodySetVisual this inherits from.
+- ID: As with everything else, this is how the resource node is referenced elsewhere.
+- Localized: Whether or not any values are localized. This will typically be false here.
+- Name: Just like with the Root Template, this is the internal name for the Resource node
+- ShowEquipmentVisuals: Covers whether or not Equipment Visuals will be shown. For base visuals, this is typically false.
+- _OriginalFileVersion: More for posterity than anything else, this defines the version of the file. Safest to keep it the same.
+- Material Overrides
+   - Color Presets: Optional reference to a Material Preset Resource governing colors
+   - Material Presets: Optional reference to a Material Preset. For Base classes, this will typically just cover Skin Properties
+- Slots: There will be several of these, typically defining Visual resources for specific parts of the body
+
+With that information, and the above example, you should be ready to tackle your own Base Visuals! Once you've played around with it, let's take a look at what the more detailed, implemented versions of visuals look like:
+
+#### Implementation Visuals
+These have a tendency to be huge, so I  won't copy/paste in a full example, but these are the attributes you can expect. Many of these will be very familiar:
+
+- BaseVisual: This will typically reference the ID of your above Base visual
+- BodySetVisual
+- ID
+- Name
+- ShowEquipmentVisuals
+- _OriginalFileVersion
+- MaterialOverrides
+   - MaterialPresets
+   - ScalarParameters
+   - Vector3Parameters
+- Slots
+
+// TODO
 
 ## Character Creation
 Now that we have our race, let's make it selectable!
