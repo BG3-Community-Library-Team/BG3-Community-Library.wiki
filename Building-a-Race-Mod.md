@@ -3,15 +3,14 @@ One of the easiest ways to get into modding is create a custom race. Whether you
 
 # Table of Contents
 1. [Getting Started](#getting-started)
-2. [File Layout](#file-layout)
-3. [Race Entry](#race-entry)
+2. [Race Entry](#race-entry)
 3. [Root Templates](#root-templates)
-3. [Character Visuals](#character-visuals)
-3. [Character Creation](#character-creation)
-3. [Localization](#localization)
-3. [Racial Feats](#racial-feats)
-3. [Racial Progressions](#racial-progressions)
-4. [Custom Icons](#custom-icons)
+4. [Character Visuals](#character-visuals)
+5. [Character Creation](#character-creation)
+6. [Localization](#localization)
+7. [Racial Feats](#racial-feats)
+8. [Racial Progressions](#racial-progressions)
+9. [Custom Icons](#custom-icons)
 
 ## Getting Started
 There's a lot that goes into creating a custom race, but overall it's one of the easier things to do. This guide will go with the assumption that you're building this with the Community Library in mind. If you want to create a race, but don't want to include any parts of it in the community library, this guide will still be applicable, but you may need to make some modifications. You'll also want to skip the rest of this step and head straight to [File Layout](#file-layout).
@@ -31,7 +30,7 @@ Now, before we start, let's just make sure we have the latest code.
 3. Input `git fetch && git pull` to make sure you have the latest version of the project
 4. Finally, Input `git checkout -b BRANCHNAME`, substituting BRANCHNAME with a descriptive name of your branch.
 
-## File Layout
+### File Layout
 For our Implementation Mod, we'll need to set up a file structure, outside of our Community Library folder. Let's assume something like this, and add and remove as we go:
 ```
 ModName/ModName/
