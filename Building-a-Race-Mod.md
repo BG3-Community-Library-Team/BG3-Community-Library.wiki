@@ -15,7 +15,14 @@ One of the easiest ways to get into modding is create a custom race. Whether you
 ## Getting Started
 There's a lot that goes into creating a custom race, but overall it's one of the easier things to do. This guide will go with the assumption that you're building this with the Community Library in mind. If you want to create a race, but don't want to include any parts of it in the community library, this guide will still be applicable, but you may need to make some modifications. You'll also want to skip the rest of this step and head straight to [File Layout](#file-layout).
 
-Building a mod for Community Library involves adding the base components into the Community Library, and building a separate Implementation Mod. To get started, make sure you've followed the steps outlined in our [How to Contribute](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Making-Contributions) page, and have pulled down your own copy of the Community Library.
+Building a mod for Community Library involves adding the base components into the Community Library, and building a separate Implementation Mod. To get started, make sure you've followed the steps outlined in our [How to Contribute](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Making-Contributions) and [Setting up a Development Environment](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment) pages, and have pulled down your own copy of the Community Library.
+
+#### What you need
+1. VSCode, or other preferred text editor/IDE
+2. Git
+3. A local fork of Community Library
+4. LSLib
+5. Modder's Multitool
 
 Now, before we start, let's just make sure we have the latest code.
 1. Open Gitbash in your Community Library folder.
@@ -33,12 +40,61 @@ ModName/ModName/
 ```
 Of course, sub English with whichever language you want to release your mod in. For the sake of this tutorial, we'll assume English.
 
-//TODO
-
 ## Race Entry
-First thing's first, we need to work on our `races.lsx` entry.
+First thing's first, we need to work on our `Races.lsx` entry. Typically, this is something you'll want the Community Library to handle, as it's reusable and potentially useful for other modders. Community Library already has an existing `Races.lsx` file, located in `CommunityLibrary/Public/CommunityLibrary/Races/Races.lsx`, so that's where we'll start.
 
-//TODO
+1. Open up Community Library in VSCode(or your IDE of choice).
+2. Open up `CommunityLibrary/Public/CommunityLibrary/Races/Races.lsx`
+
+Here, we can see there are already a few entries in here. We can use these as examples, but it's worth taking a look at some of the default files, especially if there are any races similar to what you want to include. If you haven't already, unpack the `Shared` and `Gustav` `.pak` files:
+1. Open Modder's Multitool
+2. Select "Unpack .pak Files
+3. Tick "Gustav.pak" and "Shared.pak."
+4. Select "Confirm," and wait for the process to complete.
+
+Take a look at the `Races.lsx` files unpacked form Gustav and/or Shared.pak, and identify a similar race. This will be important later.
+
+Now, let's look at our copy again. What's important to us are the nodes with an ID of "Race". Here's the entry for Shadar-Kai. 
+```xml
+<node id="Race">
+  <attribute id="Description" type="TranslatedString" handle="h9a4e44c9g72e0g43b6ga72bgd83fcb6b40d1" version="1"/>
+  <attribute id="DisplayName" type="TranslatedString" handle="h6362370ag39d0g407fgaff0g3d98f3bb161e" version="1"/>
+  <attribute id="DisplayTypeUUID" type="guid" value="899d275e-9893-490a-9cd5-be856794929f"/>
+  <attribute id="Name" type="FixedString" value="CL_ShadarKai"/>
+  <attribute id="ParentGuid" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
+  <attribute id="ProgressionTableUUID" type="guid" value="01735427-a4df-4ce4-8fb6-4b1b8c6c3771"/>
+  <attribute id="RaceSoundSwitch" type="FixedString" value="Elf"/>
+  <attribute id="UUID" type="guid" value="27844147-3e0f-4b2e-8377-8d015b8384df"/>
+  <children>
+    ...
+  <children>
+</node>
+```
+
+It's a lot to look at, I know. For now, ignore the `<children>` section. We have a few attributes:
+- Description: The value here refers to a localization string that defines the race's description.
+- DisplayName: The value here refers to a localization string that defines the race's name, as seen ingame.
+- DisplayTypeUUID: This will often be identical to the later `ParentGuid` attribute. Just keep these the same.
+- Name: This is the internal name of the Race - never seen ingame, but useful when referencing.
+- ParentGuid: The Race this race inherits from. Base races will often inherit from the Humanoid race, while subraces may inherit from other races.
+- ProgressionTableUUID: This references a specific progression table, defining spells, passives, and other key pieces. More on this later.
+- RaceSoundSwitch: References the sound types made when switching characters.
+- UUID: This is the Identifier of this race. It's how you'll reference the race when needed.
+
+So what do we do with this? Let's start by copy/pasting it as a new Race node, and making our changes.
+1. Using Modder's Multitool, tick "Handle", and generate a new UUID.
+2. Copy the UUID(click on it's display), and paste it into `Description`'s `handle` value.
+3. Do the same for `DisplayName`.
+4. Write an internal name, prefixed with CL_ to help ensure there aren't any collisions with other mods
+5. Set the RaceSoundSwitch based on another similar race.
+6. Untick "Handle" in Modder's Multitool, and generate a new UUID, pasting it into the `UUID` attribute's `handle` field.
+
+#### Subraces
+1. Find the race you want your race to be a subrace of
+2. Copy its UUID handle
+3. Paste it into your race's ParentGuid value.
+
+We can work with the Progression Table once we get to Progressions, but this should do for now.
 
 ## Character Creation
 // TODO
