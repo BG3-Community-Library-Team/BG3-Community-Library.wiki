@@ -5,9 +5,10 @@ One of the easiest ways to get into modding is create a custom race. Whether you
 1. [Getting Started](#getting-started)
 2. [File Layout](#file-layout)
 3. [Race Entry](#race-entry)
+3. [Root Templates](#root-templates)
+3. [Character Visuals](#character-visuals)
 3. [Character Creation](#character-creation)
 3. [Localization](#localization)
-3. [Root Templates](#root-templates)
 3. [Racial Feats](#racial-feats)
 3. [Racial Progressions](#racial-progressions)
 4. [Custom Icons](#custom-icons)
@@ -94,16 +95,178 @@ So what do we do with this? Let's start by copy/pasting it as a new Race node, a
 2. Copy its UUID handle
 3. Paste it into your race's ParentGuid value.
 
-We can work with the Progression Table once we get to Progressions, but this should do for now.
+#### Children Elements
+Obviously, our race needs to have visuals, possibly even tags. You can opt not to have  the `<children>` tags, but if you want them to have features similar to another race, here's what to do:
+
+1. Find a similar race in the unpacked `Races.lsx` file.
+2. Copy their `<children>` section over to your race.
+3. Remove any `<node id="Tags">` sections UNLESS you want them to have the reference race's tags.
+
+#### Progression Table
+We can work with the Progression Table once we get to Progressions, leave it as is for now.
+
+## Root Templates
+Root Templates define a lot about our races, and just about everything else. By default, they're in the `.lsf` format, and will need to be converted into `.lsx` before we can edit them. If you haven't already, let's do this to the unpacked RootTemplates files in Shared:
+
+1. In LSLib, navigate to the LSX/LSB/LSF/LSJ Tools tab.
+2. Under "Batch Convert," set the Input Directory to match Shared's RootTemplates directory (ex. `H:\BG3\ExportTool-v1.18.5\Multitool\UnpackedData\Shared\Public\Shared\RootTemplates`
+3. Do the same for "Output Directory"
+4. Hit "Convert" and wait for the process to complete.
+
+Now you can search, open, and edit the base Root Templates.
+
+#### Parsing the Root Templates
+You may notice that the official Root Templates name looks awfully similar to a UUID, but the ones in Community Library aren't. The naming convention doesn't matter much here, so Community Library's policy is to keep RootTemplate names readable, to save everyone time.
+
+When it comes to Root Templates, you'll typically have 6 per race: Base Female, Base Male, Female Player, Female Player Strong, Male Player, and Male Player Strong. You can create your Base root templates in Community Library, but the remaining 4 should go into your implementation mod. This will help keep things clean.
+
+Your base templates will look something like this:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="0" build="51" />
+  <region id="Templates">
+    <node id="Templates">
+      <children>
+        <node id="GameObjects">
+          <attribute id="MapKey" type="FixedString" value="27410506-9276-48e7-b4b4-38d861aa1be7" />
+          <attribute id="Name" type="LSString" value="BASE_Elves_Female_ShadarKai" />
+          <attribute id="LevelName" type="FixedString" value="" />
+          <attribute id="Type" type="FixedString" value="character" />
+          <attribute id="ParentTemplateId" type="FixedString" value="4c3d8aa0-2e31-4dce-a792-84fc07fa63d8" />
+          <attribute id="VisualTemplate" type="FixedString" value="" />
+          <attribute id="Icon" type="FixedString" value="24bcc44f-4168-1468-222a-b1bb6370e000-_(Icon_Elf_Female)" />
+          <attribute id="CharacterVisualResourceID" type="FixedString" value="f89e3922-f92e-4279-809e-4a95336a75a9" />
+          <attribute id="Race" type="guid" value="27844147-3e0f-4b2e-8377-8d015b8384df" />
+          <children>
+            <node id="GameMaster" />
+            <node id="LocomotionParams" />
+          </children>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+
+Once again, a lot to look at, so I'll summarize:
+- MapKey: The Identifier for your Template. This corresponds with the filenames for the default root templates. This is what you'll use to reference a template elsewhere.
+- Name: The internal name of the Template. This is what Community Library names the Template files.
+- LevelName: Typically blank, but possibly needs to exist.
+- Type: For races, this will always be "character".
+- ParentTemplateID: This will be the ID of the Template our Template inherits from.
+- VisualTemplate: For races, this will typically be blank.
+- Icon: A string that consists of a Race's ID and icon text.
+- CharacterVisualResourceID: A reference to the Visuals files for our race.
+- Race: This will be the UUID field of your Race entry in `Races.lsx`.
+
+Create two new Base Root Templates for your Race in Community Library's `RootTemplates` folder, filling in what you can. You'll want to skip CharacterVisualResourceID for now. We'll get back to that one soon enough.
+
+Next, we'll take a look at the implemented versions. Let's look at my implemented ShadarKai player first:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="0" build="51" />
+  <region id="Templates">
+    <node id="Templates">
+      <children>
+        <node id="GameObjects">
+          <attribute id="MapKey" type="FixedString" value="692bd578-f4fe-43b1-be34-dfcfef091fe8" />
+          <attribute id="Name" type="LSString" value="Elves_Female_ShadarKai_Player" />
+          <attribute id="LevelName" type="FixedString" value="" />
+          <attribute id="Type" type="FixedString" value="character" />
+          <attribute id="ParentTemplateId" type="FixedString" value="27410506-9276-48e7-b4b4-38d861aa1be7" />
+          <attribute id="Flag" type="int32" value="0" />
+          <attribute id="Icon" type="FixedString" value="d67bd924-3c1f-c33a-5298-feca5bbdc284-_(Icon_Elf_Female)" />
+          <attribute id="Stats" type="FixedString" value="HeroElfFemale" />
+          <attribute id="SpellSet" type="FixedString" value="CommonPlayerActions" />
+          <attribute id="CharacterVisualResourceID" type="FixedString" value="4358bd61-aade-4eab-b6b5-eb66c48aced0" />
+          <attribute id="PortraitVisualResourceID" type="FixedString" value="e1254a4e-3d52-76c2-7b19-52e93941b6dd" />
+          <children>
+            <node id="SpeakerGroupList">
+              <children>
+                <node id="SpeakerGroup">
+                  <attribute id="Object" type="guid" value="02cdc15e-1dc3-5eb4-3cf7-5894f9b49f0b" />
+                </node>
+                <node id="SpeakerGroup">
+                  <attribute id="Object" type="guid" value="e0d1ff71-04a8-4340-64ae-849646d883eb" />
+                </node>
+              </children>
+            </node>
+            <node id="GameMaster" />
+            <node id="LocomotionParams" />
+          </children>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+Looks a bit familiar, but it has a few additional fields:
+- Flag: Typically 0.
+- Stats: References a Data field. We'll get to these later.
+- SpellSet: typically CommonPlayerActions for playable races.
+- PortraitVisualResourceID: Corresponds to a visual for the character's portrait.
+
+It also has a few new `SpeakerGroup` fields as children. These will typically be the same across all playable races, and map to the feminine and masculine voices.
+
+The Parent template references out Base template for the corresponding sex, and the name is more specific, but otherwise, not too much new.
+
+Finally, let's look at the Strong version, for buff bodies:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="0" build="51" />
+  <region id="Templates">
+    <node id="Templates">
+      <children>
+        <node id="GameObjects">
+          <attribute id="MapKey" type="FixedString" value="8bd25683-8607-48b4-a7f8-e9f1fecba74a" />
+          <attribute id="Name" type="LSString" value="Elves_Female_ShadarKai_Player_Strong" />
+          <attribute id="LevelName" type="FixedString" value="" />
+          <attribute id="Type" type="FixedString" value="character" />
+          <attribute id="ParentTemplateId" type="FixedString" value="692bd578-f4fe-43b1-be34-dfcfef091fe8" />
+          <attribute id="Icon" type="FixedString" value="eb370ddf-f7a4-4349-116e-f489556bab1d-_(Icon_Human_Female_Strong)" />
+          <attribute id="EquipmentRace" type="guid" value="47c0315c-7dc6-4862-9bb3-f38b0fa1548b" />
+          <attribute id="CharacterVisualResourceID" type="FixedString" value="cd4bceed-4cbb-4e9a-8531-c08bbb857ccf" />
+          <attribute id="GeneratePortrait" type="LSString" value="Icon_Human_Female_Strong" />
+          <children>
+            <node id="Tags">
+              <children>
+                <node id="Tag">
+                  <attribute id="Object" type="guid" value="d3116e58-c55a-4853-00a7-e9be20969773" />
+                </node>
+              </children>
+            </node>
+            <node id="GameMaster" />
+            <node id="LocomotionParams" />
+          </children>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+
+Three important new things:
+- EquipmentRace: This defines the equipment to switch to now that we're using buff bodies. Without it, there'll be a ton of clipping.
+- GeneratePortrait: This maps to an icon, and for Strong character types, will often reference Humans rather than other races.
+- Tags: This sets the Swole* tag on your character when selecting the strong bodies.
+
+*Note: It's not actually called Swole.
+
+With this information, play around to your hearts content. We'll dive into Visuals next.
+
+## Character Visuals
+//TODO
 
 ## Character Creation
-// TODO
+Now that we have our race, let's make it selectable!
 
 ## Localization
 // TODO
 
-## Root Templates
-// TODO
 
 ## Racial Feats
 // TODO
