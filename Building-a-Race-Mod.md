@@ -110,6 +110,7 @@ Root Templates define a lot about our races, and just about everything else. By 
 1. In LSLib, navigate to the LSX/LSB/LSF/LSJ Tools tab.
 2. Under "Batch Convert," set the Input Directory to match Shared's RootTemplates directory (ex. `H:\BG3\ExportTool-v1.18.5\Multitool\UnpackedData\Shared\Public\Shared\RootTemplates`
 3. Do the same for "Output Directory"
+4. Make sure Input format is set to LSF and Output format is set to LSX.
 4. Hit "Convert" and wait for the process to complete.
 
 Now you can search, open, and edit the base Root Templates.
@@ -118,6 +119,8 @@ Now you can search, open, and edit the base Root Templates.
 You may notice that the official Root Templates name looks awfully similar to a UUID, but the ones in Community Library aren't. The naming convention doesn't matter much here, so Community Library's policy is to keep RootTemplate names readable, to save everyone time.
 
 When it comes to Root Templates, you'll typically have 6 per race: Base Female, Base Male, Female Player, Female Player Strong, Male Player, and Male Player Strong. You can create your Base root templates in Community Library, but the remaining 4 should go into your implementation mod. This will help keep things clean.
+
+#### Base Root Templates
 
 Your base templates will look something like this:
 ```xml
@@ -161,7 +164,8 @@ Once again, a lot to look at, so I'll summarize:
 
 Create two new Base Root Templates for your Race in Community Library's `RootTemplates` folder, filling in what you can. You'll want to skip CharacterVisualResourceID for now. We'll get back to that one soon enough.
 
-Next, we'll take a look at the implemented versions. Let's look at my implemented ShadarKai player first:
+#### Implementation Root Templates
+Next, we'll take a look at the implemented versions. These, you'll be setting up in your Implementation mod. Let's look at my implemented ShadarKai player first:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <save>
@@ -255,15 +259,34 @@ Three important new things:
 
 *Note: It's not actually called Swole.
 
-With this information, play around to your hearts content. We'll dive into Visuals next.
+#### Why use Community Library for Your Root Templates?
+By putting your Base root templates into Community Library, other modders can utilize it for situations where they want to add an NPC using your added race. Rather than duplicating the effort of having their own unique Base template, they can build off of yours, and you can build off of theirs. It's also one less file you have to worry about maintaining directly.
+
+#### Compiling back to .lsf
+With this information, play around to your hearts content. We'll dive into Visuals next, but first, once you're done editing your Root Templates, you'll want to convert them to `.lsf`:
+
+1. In LSLib, navigate to the LSX/LSB/LSF/LSJ Tools tab.
+2. Under "Batch Convert," set the Input Directory to match CommunityLibrary's RootTemplates directory.
+3. Do the same for "Output Directory."
+4. Make sure Input format is set to LSX and Output format is set to LSF.
+5. Hit "Convert" and wait for the process to complete.
+6. Do the same for your Implementation Mod's RootTemplates directory.
 
 ## Character Visuals
+This will look similar to Root Templates. These are also `.lsf` files that you'll want to convert to `.lsx`, and they can be found in the `Public/ModName/Content/[PAK]_CharacterVisuals/._merged.lsf` file, all bundled together. This goes for Shared and Gustav, as well, if you want to get a sense of things from the official files. There will be 6 total "Resource" nodes you'll want: 2 Within Community Library, and 4 within your Implementation Mod.
+
 //TODO
 
 ## Character Creation
 Now that we have our race, let's make it selectable!
+//TODO
+
+We're not done yet, but let's pack up the Implementation Mod and our modified Community Library, and see how it all looks in-game so far.
+
+
 
 ## Localization
+You may have noticed that, while your race shows up, there's a lot of "Not Found." in the name and description. We created a new handle for display names and descriptions, but we never actually mapped those handles to anything. We'll need to do that next. This will take place entirely within Community Library.
 // TODO
 
 
