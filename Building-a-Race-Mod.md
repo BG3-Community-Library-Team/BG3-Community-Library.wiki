@@ -418,7 +418,7 @@ AddedColor, Color_01, Color_02, Color_03
 ```
 
 #### Wrapping Up
-Once we've got our Visuals defined, we'll want to go back to our Root Templates, and set our `CharacterVisualResourceID` fields to the MapKey of the relevant visual. Finally, we're ready to move on to getting the Race selectable.
+Once we've got our Visuals defined, we'll want to go back to our Root Templates, and set our `CharacterVisualResourceID` fields to the MapKey of the relevant visual. Then, we'll want to convert our `_merged.lsx` files back into `_merged.lsf`. Finally, we're ready to move on to getting the Race selectable.
 
 ## Character Creation
 
@@ -430,6 +430,9 @@ To recap what we've done so far:
 4. We've also defined Visual Resources within Community Library for the base racial visuals, and within our Implementation mod for the Player racial visuals.
 
 We're about halfway through the process now. The next, and arguably most important step, is to ensure our Race is playable. For this step, we'll only be working with our Implementation Mod:
+
+
+#### Creating Presets
 
 1. In `Public/ModName`, create a subfolder titled `CharacterCreationPresets`.
 2. Under `CharacterCreationPresets`, create a file titles `CharacterCreationPresets.lsx`.
@@ -475,15 +478,47 @@ Overall, it's fairly simple. To break down each attribute, we have:
 
 
 Easy, right? Well, we're not done yet, but let's pack up the Implementation Mod and our modified Community Library, and see how it all looks in-game so far.
-
-
+1. 
 
 ## Localization
-You may have noticed that, while your race shows up, there's a lot of "Not Found." in the name and description. We created a new handle for display names and descriptions, but we never actually mapped those handles to anything. We'll need to do that next. This will take place entirely within Community Library.
-// TODO
+You may have noticed that, while your race shows up, there's a lot of "Not Found." in the name and description. We created a new handle for display names and descriptions, but we never actually mapped those handles to anything. We'll need to do that next. This will take place entirely within Community Library. 
 
+#### An Overview
+In your Community Library branch, open `Localization/English/CL_Races.xml` It'll look something like this:
+
+```xml
+<contentList date="8/21/2023 5:00">
+  <content contentuid="h9a4e44c9g72e0g43b6ga72bgd83fcb6b40d1" version="1">Text</content>
+  <content contentuid="h7365c7bega8e7g4746g9f64g50548db16e70" version="1">Text</content>
+  <content contentuid="h7901179eg9a5ag4a33gb561g10acfe80a85c" version="1">Text</content>
+  ...
+</contentList>
+```
+
+`contentui` is the handle that the game reads to identify which line goes where. The text within each Content element is what will display on the screen. If nothing is defined for a given handle, you'll see "Not Found" ingame.
+
+#### Writing Localization Strings
+
+If you recall, way back in the beginning, when we were setting up our `Races.lsx` entries, we generated a handle for `DisplayName` and `Description`. We're going to use those to make sure our text is readable:
+
+1. In `Races.lsx`, copy your Race's `DisplayName` field's handle
+2. Add a new `content` element, pasting in your `DisplayName` field's handle into `contentuid`.
+3. In between the opening and closing tags for your `content` element, input the name of your race.
+4. Repeat the above steps for the `Description` field, inputting the description for your race.
+
+#### Compiling the Localization
+
+You're almost ready to test your Race again! Just one thing first: We need to convert our `CL_Races.xml` into a `.loca` file.
+1. Open LSLib and navigate to the Localization Tab
+2. Under `Input file path`, copy and paste the location and filename of your `CL_Races.xml` file
+3. Under `Output file path`, do the same, but replace `.xml` with .loca`
+4. Hit Convert
+
+Now you just need to package your local version of community library, and test again. You should see the text you'd expect to see!
 
 ## Racial Feats
+We've got our race ready, but something feels off. There's nothing special about the race, nothing that makes it unique or interesting. This is where Feats and Progressions come in! First, we'll start with Feats.
+
 // TODO
 
 ## Racial Progressions
