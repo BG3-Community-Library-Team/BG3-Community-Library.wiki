@@ -517,11 +517,75 @@ You're almost ready to test your Race again! Just one thing first: We need to co
 Now you just need to package your local version of community library, and test again. You should see the text you'd expect to see!
 
 ## Racial Feats
-We've got our race ready, but something feels off. There's nothing special about the race, nothing that makes it unique or interesting. This is where Feats and Progressions come in! First, we'll start with Feats.
+We've got our race ready, but something feels off. There's nothing special about the race, nothing that makes it unique or interesting. This is where Feats and Progressions come in! First, we'll start with Feats. You can do this within Community Library, or within your Implementation mod. There are a few examples of what these look like within Community Library, all within `Public/ModName/Stats/Generated/Data/`:
 
-// TODO
+#### Passives
+In your Community Library branch, open `CL_Passives.txt`, and take a look at CL_Passive_RavenQueenBlessing`.
+```
+new entry "CL_Passive_RavenQueenBlessing"
+type "PassiveData"
+data "DisplayName" "h5bcb3c31gc511g4bc3gbf7bgde64d29ab296"
+data "Description" "h6dc6d54fgbbdeg4b6cgadc8g3922b34328e3"
+data "Conditions" "SpellId('CL_Target_RavenQueenBlessing')"
+data "StatsFunctors" "ApplyStatus(CL_STATUS_RAVEN_QUEEN_BLESSING, 100, 1)"
+data "StatsFunctorContext" "OnSpellCast"
+```
+
+This is a passive, with a `DisplayName` and `Description` handle. It has a `Conditions` field targetting a specific Spell ID. and `StatsFunctors`, which is a function applied based on the above defined conditions, as well as the `StatsFunctorContext` beneath. In this example, when the spell CL_Target_RavenQueenBlessing is cast, the caster receives the status CL_STATUS_RAVEN_QUEEN_BLESSING, with 100% accuracy, for 1 turn.
+
+Passives can do a variety of things, and they don't always require something to happen first. You'll also notice near the top, this entry:
+```
+new entry "CL_Passive_Petpal"
+type "PassiveData"
+data "DisplayName" "he617ad50g9705g4074gb9a5ge11b1fb04aec"
+data "Description" "haa2a6bafg712dg477egb241gbcdcd360b364"
+data "Boosts" "ApplyStatus(PETPAL,100,-1)"
+```
+
+`Boosts` defines a bonus applied to the character with the passive. In this case, it permanently applies the status of `PETPAL`, allowing a permanent Talk to Animals effect. A boost can confer statuses, resistances, vulnerabilities, immunities, and more.
+
+#### Spells/Actions
+Open `CL_Spells_Target.txt`. Look for the entry `CL_Target_RavenQueenBlessing`.
+```
+new entry "CL_Target_RavenQueenBlessing"
+type "SpellData"
+data "SpellType" "Target"
+data "SpellProperties" "GROUND:TeleportSource();"
+data "TargetRadius" "9"
+data "AreaRadius" "1"
+data "Height" "0"
+data "Acceleration" "0"
+data "TooltipUseCosts" "BonusActionPoint:1;RQBlessing:1"
+data "TargetConditions" "CanStand('') and not Character() and not Self()"
+data "TeleportSelf" "Yes"
+data "TeleportSurface" "No"
+data "Icon" "Action_Ranger_RangersCompanion_Raven"
+data "DisplayName" "he699f74ag1af1g48d3gbbf9g19d38c41bab6"
+data "Description" "h234b5017g929bg4403g9031gdc09713fbb1a"
+data "UseCosts" "BonusActionPoint:1;RQBlessing:1"
+data "PreviewCursor" "Cast"
+data "CastTextEvent" "Cast"
+data "PrepareEffect" "7121a488-7c9a-4ba1-a585-f79aaa77e97c"
+data "SpellAnimation" "dd86aa43-8189-4d9f-9a5c-454b5fe4a197,,;,,;39daf365-ec06-49a8-81f3-9032640699d7,,;5c400e93-0266-499c-a2e1-75d53358460f,,;cc5b0caf-3ed1-4711-a50d-11dc3f1fdc6a,,;,,;1715b877-4512-472e-9bd0-fd568a112e90,,;,,;,,"
+```
+
+We have quite a bit more to look at here, so first I'll explain what the spell does, then I'll break it down. This spell allows you to target a specific location within 9m, and teleport to it. It costs a Bonus Action, as well as a resource, RQBlessing. It can't be cast on self or on a Character, but it teleport's the player.
+- `SpellType`:  References the type of spell we're casting. This can be Teleport, Shout, Target, or others. More detail can be found in Shared, SharedDev, Gustav, and GustavDev.
+- SpellProperties: Defines the specific properties of the spell.
+- TargetRadius: Defines the total radius of the spell around the caster.
+- AreaRadius: Defines the total radius of the location the spell is cast.
+- Height: Defines the possible height of the spell.
+- Acceleration: Defines the speed of the player going through the spell.
+- UseCosts: The Cost of the Spell
+- TooltipUseCosts: Defines the Cost of the Spell as shown in its tooltip
+- TargetConditions: The conditions to be able to cast on the target.
+
+The rest aren't particularly important to know 100% of what they do, but you'll want to be sure that your spell/action has a `SpellAnimation` field, otherwise the spell may become impossible to cast. I recommend finding a spell with a similar animation for casting and preparing, and then using its `SpellAnimation` field.
+
 
 ## Racial Progressions
+So, we've got these cool feats, but how do we add them to our race?
+
 // TODO
 
 ## Custom Icons
