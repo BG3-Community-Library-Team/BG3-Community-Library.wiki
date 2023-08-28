@@ -369,7 +369,7 @@ It may have more or different children fields. In the case of the above, this is
 With that information, and the above example, you should be ready to tackle your own Base Visuals! Once you've played around with it, let's take a look at what the more detailed, implemented versions of visuals look like:
 
 #### Implementation Visuals
-These have a tendency to be huge, so I  won't copy/paste in a full example, but these are the attributes you can expect. Many of these will be very familiar:
+Just as with Root Templates, the base Race Visual Resources have been defined in Community Library. For your custom race to become useable, you'll need Resources for the Player to use. These will be set up in your implementation mod. These have a tendency to be huge, so I  won't copy/paste in a full example, but these are the attributes you can expect. Many of these will be very familiar:
 
 - BaseVisual: This will typically reference the ID of your above Base visual
 - BodySetVisual
@@ -383,13 +383,98 @@ These have a tendency to be huge, so I  won't copy/paste in a full example, but 
    - Vector3Parameters
 - Slots
 
-// TODO
+We saw most of these in the Base Visual resource earlier, but the ScalarParameters and Vector3Parameters are new. These would look something like this:
+
+```xml
+<node id="ScalarParameters">
+    <attribute id="Color" type="bool" value="False" />
+    <attribute id="Custom" type="bool" value="True" />
+    <attribute id="Enabled" type="bool" value="False" />
+    <attribute id="Parameter" type="FixedString" value="doBodyHide" />
+    <attribute id="Value" type="float" value="1" />
+</node>
+<node id="Vector3Parameters">
+    <attribute id="Color" type="bool" value="False" />
+    <attribute id="Custom" type="bool" value="True" />
+    <attribute id="Enabled" type="bool" value="False" />
+    <attribute id="Parameter" type="FixedString" value="AddedColor" />
+    <attribute id="Value" type="fvec3" value="0.02570003 0 0" />
+</node>
+```
+
+There are any number of these per resource, and they're identified by their Parameter fields. A non-exhaustive list is as follows:
+
+Scalar Parameters:
+```
+DetailNormalStrength, Anisotropy, Reflectance, Opacity, Roughness, PixelDepthOffsetRoot, PixelDepthOffset, DepthTransitionMidPoint,
+DepthTransitionSoftness, ColorTransitionMidPoint, ColorTransitionSoftness, IDContrast, ColorDepthContrast, UseOcclusion, Scalp_Scatter,
+Scalp_ColorTransitionMidPoint, Scalp_ColorTransitionSoftness, Scalp_DepthColorExponent, Scalp_DepthColorIntensity, Scalp_IDContrast,
+Scalp_ColorDepthContrast, Scalp_Roughness, Scalp_RoughnessContrast, doDrawMakeup, doBodyHide
+```
+
+Vector3Parameters:
+```
+AddedColor, Color_01, Color_02, Color_03
+```
+
+#### Wrapping Up
+Once we've got our Visuals defined, we'll want to go back to our Root Templates, and set our `CharacterVisualResourceID` fields to the MapKey of the relevant visual. Finally, we're ready to move on to getting the Race selectable.
 
 ## Character Creation
-Now that we have our race, let's make it selectable!
-//TODO
 
-We're not done yet, but let's pack up the Implementation Mod and our modified Community Library, and see how it all looks in-game so far.
+#### A Light Recap
+To recap what we've done so far: 
+1. We've created our mod structure for the implementation mod, and prepared a local branch on the Community Library
+2. We created a Race entry inside the Community Library's `Races.lsx` file
+3. We've defined Root Templates within Community Library for the base racial template, and within our Implementation mod for the Player racial templates.
+4. We've also defined Visual Resources within Community Library for the base racial visuals, and within our Implementation mod for the Player racial visuals.
+
+We're about halfway through the process now. The next, and arguably most important step, is to ensure our Race is playable. For this step, we'll only be working with our Implementation Mod:
+
+1. In `Public/ModName`, create a subfolder titled `CharacterCreationPresets`.
+2. Under `CharacterCreationPresets`, create a file titles `CharacterCreationPresets.lsx`.
+
+This file covers the main presets for choosing a character of a specific race. Examples can be found in `Shared` on how these look, but typically for one race, you'll have 4 presets - one each for Feminine, Masculine, Feminine Strong, and Masculine Strong. It'll look something like this, only with four `CharacterCreationPreset` nodes:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+  <version major="4" minor="0" revision="0" build="47"/>
+  <region id="CharacterCreationPresets">
+    <node id="root">
+      <children>
+        <node id="CharacterCreationPreset">
+          <attribute id="BodyShape" type="uint8" value="0"/>
+          <attribute id="BodyType" type="uint8" value="1"/>
+          <attribute id="CloseUpA" type="LSString" value="ELF_F_Camera_Closeup_A"/>
+          <attribute id="CloseUpB" type="LSString" value="ELF_F_Camera_Closeup_B"/>
+          <attribute id="Overview" type="LSString" value="ELF_F_Camera_Overview_A"/>
+          <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
+          <attribute id="RootTemplate" type="guid" value="692bd578-f4fe-43b1-be34-dfcfef091fe8"/>
+          <attribute id="SubRaceUUID" type="guid" value="27844147-3e0f-4b2e-8377-8d015b8384df"/>
+          <attribute id="UUID" type="guid" value="014a6ff2-a134-46a0-b587-2186727f1dc1"/>
+          <attribute id="VOLinesTableUUID" type="guid" value="14df8f45-90af-4bd0-8024-42624da9976e"/>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+
+Overall, it's fairly simple. To break down each attribute, we have:
+- BodyShape: 0 = Regular, 1 = Strong
+- Body Type: 0 = Masculine, 1 = Feminine
+- CloseUpA: The Camera viewpoint for closeups (A) - typically you'll want something that matches an existing race with a similar stature to your race
+- CloseUpB: Similar to the above, but a different Closeup value
+- Overview: The Camera viewpoint for the zoomed out view in CC. Overall, similar to the above
+- RaceUUID: This will be the UUID of the Race you created at the beginning of the guide
+- RootTemplate: The Relevant Implementation Root Template for the Body Type and Shape
+- SubRaceUUID: The relevant UUID for a Sub-Race, if you made subraces.
+- UUID: The identifier for this preset. Generate a new UUID for it.
+- VOLinesTableUUID: References the Voiceover Lines Table. Typically for a playable character, this will be `14df8f45-90af-4bd0-8024-42624da9976e`
+
+
+Easy, right? Well, we're not done yet, but let's pack up the Implementation Mod and our modified Community Library, and see how it all looks in-game so far.
 
 
 
