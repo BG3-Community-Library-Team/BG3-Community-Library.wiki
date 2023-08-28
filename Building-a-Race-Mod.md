@@ -582,11 +582,91 @@ We have quite a bit more to look at here, so first I'll explain what the spell d
 
 The rest aren't particularly important to know 100% of what they do, but you'll want to be sure that your spell/action has a `SpellAnimation` field, otherwise the spell may become impossible to cast. I recommend finding a spell with a similar animation for casting and preparing, and then using its `SpellAnimation` field.
 
+I would recommend looking through the spells and passives in the `Shared`, `SharedDev`, `Gustav`, and `GustavDev` folders to get a sense of what it possible.
+
+#### Localization
+Regardless of what you're adding, or where you're adding it, you'll need to add some localization lines. You can either create a localization `.xml` file similar to the one you found in Community Library, if making it in your Implementation Mod, or you can add it to a relevant or new localization `.xml` in your Community Library branch. You'll need one for each Description field and DisplayName field you use.
+
+If your spell/action includes a `DescriptionParams` field, you'll want to end your `Description` field in the Spell definition with `;#`, replacing `#` with the amount of Description Parameters defined. Then, in your Localization String in your Localization `.xml` file, to reference those parameters, you'll input `[_#]`, with `#` being replaced with the number that represents your desired Description Parameter.
+
+Finally, you'll save and compile the localization files, as you learned above.
 
 ## Racial Progressions
-So, we've got these cool feats, but how do we add them to our race?
+So, we've got these cool feats, but how do we add them to our race? This is where Spell Lists and Progressions come in. Like the above section, you can keep these within your Implementation mod, or you can set them up in Community Library. We'll take a look at some examples within Community Library.
 
-// TODO
+#### Spell Lists
+Let's check out our Spell Lists - Open up `Public/ModName/Lists/SpellLists.lsx`. You'll see something like this:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+  <version major="4" minor="0" revision="0" build="49"/>
+  <region id="SpellLists">
+    <node id="root">
+      <children>
+        <node id="SpellList">
+          <attribute id="Comment" type="LSString" value="Raven Queen's Blessing Ability"/>
+          <attribute id="Spells" type="LSString" value="CL_Target_RavenQueenBlessing"/>
+          <attribute id="UUID" type="guid" value="cdea5ca8-e43f-4830-a265-76fec11ab79a"/>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>
+```
+
+As you can see, these `SpellList` nodes are pretty small. You have a `Comment` attribute, which is just a descriptive string on what the spells are for. You have a `Spells` attribute, which is a semi-colon-separated list of Spell IDs (Important to note that you don't add Passives here). Finally, you have a `UUID` attribute, which is yet another UUID to generate.
+
+#### Progressions
+So now you have this SpellList, or maybe you didn't add any spells, but want to know what to do with your passives. Like the above section, you can define these in either your Implementation Mod or Community Library. For an example of what this might look like, open any of the `.lsx` files under the Progressions folder. You'll see something like this:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="0" revision="0" build="49"/>
+    <region id="Progressions">
+        <node id="root">
+            <children>
+                <node id="Progression">
+                  <attribute id="Boosts" type="LSString" value="Ability(Constitution,1);ActionResource(RQBlessing,2,0)"/>
+                  <attribute id="Level" type="uint8" value="1"/>
+                  <attribute id="Name" type="LSString" value="CL_ShadarKai"/>
+                  <attribute id="PassivesAdded" type="LSString" value="CL_Passive_NecroticResistance;CL_KeenSenses"/>
+                  <attribute id="ProgressionType" type="uint8" value="2"/>
+                  <attribute id="Selectors" type="LSString" value="AddSpells(cdea5ca8-e43f-4830-a265-76fec11ab79a,,,,AlwaysPrepared)"/>
+                  <attribute id="TableUUID" type="guid" value="01735427-a4df-4ce4-8fb6-4b1b8c6c3771"/>
+                  <attribute id="UUID" type="guid" value="2f7edf7e-0a6b-4018-9715-1cb8aa238e4a"/>
+                </node>
+                <node id="Progression">
+                  <attribute id="Level" type="uint8" value="3"/>
+                  <attribute id="Name" type="LSString" value="CL_ShadarKai"/>
+                  <attribute id="PassivesAdded" type="LSString" value="CL_Passive_RavenQueenBlessing"/>
+                  <attribute id="ProgressionType" type="uint8" value="2"/>
+                  <attribute id="Selectors" type="LSString" value=""/>
+                  <attribute id="TableUUID" type="guid" value="01735427-a4df-4ce4-8fb6-4b1b8c6c3771"/>
+                  <attribute id="UUID" type="guid" value="f2d55a86-433b-4f79-b381-7510cafef385"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
+```
+
+It's fairly simple, but let's break this down. In each node, we have:
+- Boosts: A semicolon-separated list of values, typically Ability bonuses or action resources granted to the character.
+- Level: The level at which the progression takes effect
+- Name: An internal identifier
+- PassivesAdded: A semicolon-separated list of passive IDs
+- ProgressionType
+- Selectors: A semicolon-separated list of functions, granting particular Options. If using spells, you'll see `AddSpells`, which takes in the UUID of a SpellList node. There are other options as well, such as `SetSkills`. To see more, check through `Shared`, `SharedDev`, `Gustav`, or `GustavDev`.
+- TableUUID: The UUID that represents a set of Progressions
+- UUID: The UUID representing the specific progression
+
+The above two nodes do the following:
+1. At level 1, the character gains +1 to their Consititution score, as well as 2 RQBlessing Action Resources. They also receive the Necrotic Resistance and Keen Senses passives, along with a spell that's always prepared, defined in a specific SpellList.
+2. At level 3, the character gains the Raven Queen's Blessing passive.
+
+#### Applying the Progression
+All that's left to make this character playable is to go back to the beginning. In `Races.lsx`, where we defined the race, we need to go take a look at our race's `ProgressionTableUUID`. Here, we'll want to copy/paste our `TableUUID` from our Progressions nodes. Once that's done, we can repack the mod, then jump in with a fully-featured custom race!
 
 ## Custom Icons
 Now that you've got everything set up, there's one thing that might be bothering you.
@@ -628,7 +708,6 @@ It's time to edit the .xaml files.
 5. Copy and Paste the `DataTrigger` and its child elements beneath the one you found.
 6. Edit the `component/Assets/CC/icons_races/filename.png` to match your race icon's filename.
 7. Save the file
-
 
 #### Packaging and Testing
 So we're ready to make a Pull Request and make this official, right? Not quite. First, let's test the icon - make sure it looks like how you want it.
