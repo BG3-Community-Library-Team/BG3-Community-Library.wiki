@@ -72,9 +72,33 @@ When you load in, go to Character Creation if your subclass selection is at leve
 But that's the happy path. Try this again, but without your mod loaded - after all, most players will only want a few different options. When you reach the UI with the Subclass selection pane, the game will crash without warning. This is because the progression is trying to access a Class' ID that doesn't exist. That's where our CommunityLibraryDummies module comes in.
 
 ## ClassDefinitions
-In CommunityLibraryDummies, we need a few things: A dummied version ClassDefinition Entry, and Localization strings for it.
+In CommunityLibraryDummies, we need a few things: A dummied version `ClassDefinition` Entry to load when the actual progression doesn't exist, and Localization strings for it. First, let's take a look at `ClassDefinitions`. The very first entry will do nicely for an example:
+```xml
+                <!-- Fighter Dummies - Default to Champion -->
+                <node id="ClassDescription"> <!-- Marksman by afftor -->
+                    <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
+                    <attribute id="Description" type="TranslatedString" handle="hb16578b7ge970g45degb107g46f8f4488855" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h80c43d10gdad0g4b1eg98fegbf98531745a8" version="1"/>
+                    <attribute id="LearningStrategy" type="uint8" value="1"/>
+                    <attribute id="Name" type="FixedString" value="Marksman"/>
+                    <attribute id="ParentGuid" type="guid" value="721dfac3-92d4-41f5-b773-b7072a86232f"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="1"/>
+                    <attribute id="ProgressionTableUUID" type="guid" value="9b2ff703-7924-4a66-b119-ae4d716a4522"/>
+                    <attribute id="SoundClassType" type="FixedString" value="Fighter"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="0"/>
+                    <attribute id="UUID" type="guid" value="a9d9450b-52e3-4412-8559-322b6f5f7d7d"/>
+                </node>
+```
+Here we have a pretty simple object, annotated once again with a comment identifying the Subclass and Mod Author, and above that, a comment identifying the main class, and what subclass's progressions to default to if the modded subclass isn't installed. 
 
-//TODO
+#### Adding a new Entry
+For a new subclass, if an entry already exists for the parent class, just copy and paste an existing entry. If not, find an entry in the unpacked `Shared` or `SharedDev` `ClassDefinitions` file for a subclass of the parent class you're aiming for. There's only a few things we need to do next:
+
+1. Change the UUID of your new `ClassDefinition` entry to the UUID of your mod's `ClassDefinition` entry. 
+2. Change the Name of your new `ClassDefinition` entry to the Name of your mod's `ClassDefinition` entry.
+3. Generate a new localization handle for the DisplayName field, and optionally the Description field. (Important! Using the localization handle of the mod's `ClassDefinition` entry will cause isssues)
+
+Now we're ready to move on to Localization! We're almost done.
 
 ## Localization
 //TODO
