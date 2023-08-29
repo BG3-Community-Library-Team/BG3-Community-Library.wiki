@@ -102,3 +102,10 @@ Now we're ready to move on to Localization! We're almost done.
 
 ## Localization
 Now we're at the last stage, unless you count generating the pak files. We're going to want to stay in `CommunityLibraryDummies`, entering the `Localization/LANGUAGE/` folder, and opening `CL_Dummy_Locales.xml`.
+
+Here, we'll take that new handle you generated and add a new entry. Here's an example of one:
+```xml
+<content contentuid="h0a60522cg4df1g47e3gaf11g0f209b12b678" version="1">(Not Installed) Shadow Sorcery</content>
+```
+
+//TODO
