@@ -101,4 +101,4 @@ For a new subclass, if an entry already exists for the parent class, just copy a
 Now we're ready to move on to Localization! We're almost done.
 
 ## Localization
-//TODO
+Now we're at the last stage, unless you count generating the pak files. We're going to want to stay in `CommunityLibraryDummies`, entering the `Localization/LANGUAGE/` folder, and opening `CL_Dummy_Locales.xml`.
