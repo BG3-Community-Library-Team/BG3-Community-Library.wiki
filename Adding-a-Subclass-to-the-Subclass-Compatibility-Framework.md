@@ -108,4 +108,20 @@ Here, we'll take that new handle you generated and add a new entry. Here's an ex
 <content contentuid="h0a60522cg4df1g47e3gaf11g0f209b12b678" version="1">(Not Installed) Shadow Sorcery</content>
 ```
 
-//TODO
+The convention we want here is to use the Modded Subclass' name, prefixed with "(Not Installed) ". The reasoning for this is that currently, there's no known way to hide the uninstalled Modded Subclasses. Having (Not Installed) will prevent players from becoming confused, and thinking there's a Subclass they can play with even though it isn't present.
+
+After making your entry, take a closer look at the first entry in the file. This is the Description entry. You can copy this handle over to your dummy `ClassDefinition` entry's description field, or you can add a more verbose one, perhaps pointing to the Mod's name and Nexus link.
+
+Now, we'll use LSLib to convert our `CL_Dummy_Locales.xml` to a `.loca` file, and pack both CommunityLibrary and CommunityLibraryDummies, then import them into your load order.
+
+The load order should look something like this:
+```
+- ImprovedUI (Optional, Recommended)
+- CommunityLibraryDummies
+- Subclass Mods you wish to test with
+- Your Subclass Mod (Except when testing without to ensure the game doesn't crash)
+- CommunityLibrary
+- Other Mods
+```
+
+If all goes well, you should be ready to push your branch and make a Pull Request, where it'll be reviewed and approved
