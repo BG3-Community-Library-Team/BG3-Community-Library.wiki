@@ -12,14 +12,13 @@
 ### Sturdy Skeleton
 **UUID**: `a263d3f9-26d5-43ed-8d20-08968ea14aeb`
 
-#### Stat Bonus:
-Constitution +1
+**Stat Bonus:** Constitution +1
 
 ### Dextrous Skeleton
 **UUID**: `9d3a02d5-27e9-4847-9a80-9011e9689bfb`
 
-#### Stat Bonus:
-Dexterity +1
+**Stat Bonus:** Dexterity +1
+
 # Shadar-Kai
 **UUID**: `27844147-3e0f-4b2e-8377-8d015b8384df`
 
