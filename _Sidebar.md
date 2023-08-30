@@ -5,7 +5,7 @@ Getting Involved
 - [Using Content from the Library](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Using-Community-Library-Content)
 
 [Included Content](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Content)
-- Spells
+- [Spells](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells)
 - Statuses
 - Races
 - Classes
