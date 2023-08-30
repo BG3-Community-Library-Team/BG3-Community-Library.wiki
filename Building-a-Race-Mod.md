@@ -33,7 +33,8 @@ Now, before we start, let's just make sure we have the latest code.
 ### File Layout
 For our Implementation Mod, we'll need to set up a file structure, outside of our Community Library folder. Let's assume something like this, and add and remove as we go:
 ```
-ModName/ModName/
+ModName/ (Folder which will contain your mod's folder, zip files, and any other files that won't be converted into a .pak file) 
+    ModName/
         /Localization/English/ModName.xml
         /Mod/meta.lsx
         /Public/ModName/...
