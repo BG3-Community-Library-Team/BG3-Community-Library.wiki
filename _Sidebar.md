@@ -7,6 +7,7 @@ Getting Involved
 [Included Content](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Content)
 - [Spells](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells)
 - [Statuses](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Statuses)
+- Passives
 - Races
 - Classes
 
