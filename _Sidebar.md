@@ -8,7 +8,7 @@ Getting Involved
 - [Spells](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells)
 - [Passives](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Passives)
 - [Statuses](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Statuses)
-- Races
+- [Races](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Races)
 - Classes
 
 Subclass Compatibility Framework
