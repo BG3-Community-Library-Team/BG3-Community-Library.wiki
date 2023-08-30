@@ -3,6 +3,6 @@ One of the key goals of the Community Library is to provide content for modders 
 
 - [Spells](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells)
 - Passives
-- Statuses
+- [Statuses](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Statuses)
 - Races
 - Classes
