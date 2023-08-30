@@ -19,7 +19,7 @@
 **Boosts:**
 - ProficiencyBonus(Skill, Preception)
 
-### Ability Deterioration Variants
+## Ability Deterioration Variants
 
 ### Charisma Deterioration
 `CL_AbilityDeterioration_Charisma`
