@@ -36,7 +36,7 @@ For our Implementation Mod, we'll need to set up a file structure, outside of ou
 ModName/ (Folder which will contain your mod's folder, zip files, and any other files that won't be converted into a .pak file) 
     ModName/
         /Localization/English/ModName.xml
-        /Mod/meta.lsx
+        /Mod/ModName/meta.lsx
         /Public/ModName/...
 ```
 Of course, sub English with whichever language you want to release your mod in. For the sake of this tutorial, we'll assume English.
