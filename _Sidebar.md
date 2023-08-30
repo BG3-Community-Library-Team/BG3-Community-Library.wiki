@@ -4,6 +4,12 @@ Getting Involved
 - [Making Contributions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Making-Contributions)
 - [Using Content from the Library](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Using-Community-Library-Content)
 
+Included
+- Spells
+- Statuses
+- Races
+- Classes
+
 Tutorials 
 - [Setting up a Development Environment](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment)
    - [Recommended/Required Tools](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#recommendedrequired-tools)
