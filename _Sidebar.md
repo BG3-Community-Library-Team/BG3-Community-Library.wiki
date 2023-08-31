@@ -10,6 +10,7 @@ Getting Involved
 - [Statuses](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Statuses)
 - [Races](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Races)
 - Classes
+- Visual Resources
 
 Subclass Compatibility Framework
    - [Adding a Subclass to the Subclass Compatibility Framework](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Adding-a-Subclass-to-the-Subclass-Compatibility-Framework)
