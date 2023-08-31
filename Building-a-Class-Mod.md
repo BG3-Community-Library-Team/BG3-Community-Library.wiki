@@ -6,12 +6,13 @@ Class Mods are an exciting way to add more playstyles to the game. Rather than b
 2. [Class Descriptions](#class-descriptions)
 3. [Ability Distribution Presets](#ability-distribution-presets)
 4. [Custom Equipment](#custom-equipment)
-5. [Passive and Spell Lists](#passive-and-spell-lists)
-6. [Progressions](#progressions)
-7. [Handling Subclasses](#handling-subclasses)
-8. [Localization](#localization)
-9. [Custom Icons](#class-icons)
-10. [Skill Icons](#skill-icons)
+5. [Abilities, Passives, and Spells](#abilities-passives-and-spells)
+6. [Passive and Spell Lists](#passive-and-spell-lists)
+7. [Progressions](#progressions)
+8. [Handling Subclasses](#handling-subclasses)
+9. [Localization](#localization)
+10. [Custom Icons](#class-icons)
+11. [Skill Icons](#skill-icons)
 
 ## Getting Started
 There's a lot that goes into creating a custom class, but overall it's one of the easier things to do. This guide will go with the assumption that you're building this with the Community Library in mind. If you want to create a class, but don't want to include any parts of it in the community library, this guide will still be applicable, but you may need to make some modifications. You'll also want to skip the rest of this step and head straight to [File Layout](#file-layout).
