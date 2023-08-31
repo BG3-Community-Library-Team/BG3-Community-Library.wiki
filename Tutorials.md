@@ -7,6 +7,8 @@ These tutorials are written to be primarily helpful for those looking to contrib
 ***[Setting up a Development Environment](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment)*** - This guide walks you through some of the best tools used for editing the BG3 XML and Data Item files, including handy extensions for VSCode, best practices when using Git, and how to set up a basic mod folder structure.
 
 ***[Building a Race Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod)*** - This guide walks you through what you'll need to do when creating a custom Race or Subrace, from making the race playable all the way to adding custom icons.
+
+***[Adding a Subclass to the Subclass Compatibility Framework](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Adding-a-Subclass-to-the-Subclass-Compatibility-Framework)*** - Walks you through making your subclass supported by the Community Library's Subclass Compatibility Framework.
  
 ## External Tutorials
 
