@@ -43,6 +43,6 @@
    - [Abilities, Passives, and Spells](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#abilities-passives-and-spells)
    - [Passive and Spell Lists](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#passive-and-spell-lists)
    - [Custom Equipment](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#custom-equipment)
-   - [Class Icons (TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#class-icons)
+   - [Class Icons](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#class-icons)
    - [Skill Icons(TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#skill-icons)
    - [Handling Subclasses (TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#handling-subclasses)
