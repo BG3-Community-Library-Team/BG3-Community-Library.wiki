@@ -2,7 +2,7 @@
 Whether you're just dipping your toes into modding, you just want to expand your skillset, or you like to have reference material within easy reach, here are a few tutorials that may help your modding endeavors while creating for Baldur's Gate 3.
 
 ## Community Library Tutorials
-These tutorials are written to be primarily helpful for those looking to contribute to or work with material from the Community Library. That said, they're still useful for modders who are looking to strike out on their own.
+These tutorials are written to be primarily helpful for those looking to contribute to or work with material from the Community Library. That said, they're still useful for modders who are looking to strike out on their own. If you'd like to contribute a tutorial, raise a feature request, and we'll get you set up to add content to the wiki.
 
 ***[Setting up a Development Environment](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment)*** - This guide walks you through some of the best tools used for editing the BG3 XML and Data Item files, including handy extensions for VSCode, best practices when using Git, and how to set up a basic mod folder structure.
 
@@ -11,6 +11,7 @@ These tutorials are written to be primarily helpful for those looking to contrib
 ***[Adding a Subclass to the Subclass Compatibility Framework](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Adding-a-Subclass-to-the-Subclass-Compatibility-Framework)*** - Walks you through making your subclass supported by the Community Library's Subclass Compatibility Framework.
  
 ## External Tutorials
+These are useful tutorials I've seen elsewhere. They cover a variety of topics, and can be helpful for new and experienced modders alike. If you've made a tutorial and don't see it listed here, but would like it to be, raise a feature request, and we'll add it as soon as we can!
 
 ***[Step by Step - A basic Modding Tutorial](https://www.nexusmods.com/baldursgate3/mods/1514)*** by [legend0fthefall](https://www.nexusmods.com/baldursgate3/users/324699) - This tutorial guides you through creating a custom item.
 
