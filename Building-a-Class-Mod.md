@@ -46,7 +46,7 @@ Of course, sub English with whichever language you want to release your mod in. 
 ## Class Descriptions
 We're going to start with the most unintuitively named part of the whole Class workflow. Class Descriptions have nothing to do with Localization - these nodes are, in fact, where we define our Class. This is done in Community Library. Class Descriptions are stored in `Public/ModName/ClassDescriptions/ClassDescriptions.lsx`. The nodes aren't too lengthy, so let's take a quick look at an example provided by MailMe's Death Knight, graciously donated to the Community Library:
 
-```
+```xml
                 <node id="ClassDescription"> 
                     <attribute id="BaseHp" type="int32" value="12"/>
                     <attribute id="CanLearnSpells" type="bool" value="false"/>
@@ -98,7 +98,7 @@ Once you've finished making your class' ClassDescription node, we'll move on to 
 ## Ability Distribution Presets
 The Ability Distribution Presets define the presets for a class' Attributes in Character Creation. Overall a fairly simple piece, an `AbilityDistributionPreset` node looks something like this:
 
-```
+```xml
                 <node id="AbilityDistributionPreset">
                     <attribute id="ClassUUID" type="guid" value="52296c38-fbb5-4e3a-a728-0420884ed152"/>
                     <attribute id="Charisma" type="int32" value="8"/>
@@ -111,9 +111,58 @@ The Ability Distribution Presets define the presets for a class' Attributes in C
                 </node>
 ```
 
-It's fairly self-descriptive, so I won't break down what each piece means. They key point here is that you need to reference your class, generate an ID for the preset, and assign base stat values for each of the listed attributes.
+It's fairly self-descriptive, so I won't break down what each piece means. They key point here is that you need to reference your class, generate an ID for the preset, and assign base stat values for each of the listed attributes. Note that because it's in the `CharacterCreationPresets` folder, while it does look general enough to place in the Community Library, we recommend keeping it in your Implementation mod.
 
 ## Custom Equipment
+Another Community Library Piece, the Custom Equipment file can be found in `Public/CommunityLibrary/Stats/Generated/CL_Equipment.lsx`. This is a DataItem, a type of file commonly used for Spells, Passives, Items, and Statuses. Equipment is a different type of object. Let's take a look at an Equipment entry:
+
+```
+new equipment "EQP_CC_DeathKnight"
+add initialweaponset "Melee"
+add equipmentgroup
+add equipment entry "WPN_Necrosword"
+add equipmentgroup
+add equipment entry "OBJ_Potion_Healing"
+add equipmentgroup
+add equipment entry "OBJ_Potion_Healing"
+add equipmentgroup
+add equipment entry "ARM_Boots_Leather"
+add equipmentgroup
+add equipment entry "ARM_ChainMail_Body"
+add equipmentgroup
+add equipment entry "DK_StarterHelmet"
+add equipmentgroup
+add equipment entry "OBJ_Scroll_Revivify"
+add equipmentgroup
+add equipment entry "ARM_Camp_Body"
+add equipmentgroup
+add equipment entry "ARM_Camp_Shoes"
+add equipmentgroup
+add equipment entry "OBJ_Keychain"
+add equipmentgroup
+add equipment entry "OBJ_Bag_AlchemyPouch"
+add equipmentgroup
+add equipment entry "OBJ_Backpack_CampSupplies"
+```
+
+Overall, fairly simple stuff. It defines the initial loadout for the player, including the base weapon type, armor, scrolls, containers, and potions.
+
+## Abilities, Passives, and Spells
+While we're in the `Stats/Generated/` folder of our Community Library branch, let's go one step deeper, into `/Data`. If you've checked out our guide to building a Race mod, you know this already, feel free to skip this section. The rest of you, let's take a look at the entry `1CL_MarchDead` in `CL_Passives.txt`:
+
+### Passives
+```
+new entry "CL_MarchDead"
+type "PassiveData"
+data "DisplayName" "h613431bfg3cd7g4978g8c67g9d667817f3e4;4"
+data "Description" "hc8b9a207gbb68g452cgaf74gbfb32c50c3b3;4"
+data "Icon" "PassiveFeature_LandsStride_DifficultTerrain"
+data "Properties" "Highlighted"
+data "Boosts" "StatusImmunity(SG_DifficultTerrain)"
+```
+
+This is a fairly simple passive for the Death Knight class. We have localization handles for DisplayName and Description(we'll touch on that later), a defined Icon, properties set to Highlight the passive, and an effect granting Status Immunity to Difficult Terrain.
+
 // TODO
 
 ## Passive and Spell Lists
