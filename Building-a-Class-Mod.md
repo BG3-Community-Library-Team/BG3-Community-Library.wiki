@@ -93,7 +93,20 @@ Looking at the above example, we can see there are a good number of attributes. 
 
 We can also add tags to the class, as you can see.
 
-Once you've finished making your class' ClassDescription node, we'll move on to Ability Distribution.
+### Making a New Node
+So what do we do with this? Let's start by copy/pasting it as a new Race node, and making our changes.
+
+1. Using Modder's Multitool, tick "Handle", and generate a new UUID.
+2. Copy the UUID(click on it's display), and paste it into Description's handle value.
+3. Do the same for DisplayName.
+4. Write an internal name, prefixed with CL_ to help ensure there aren't any collisions with other mods
+5. Set the ClassSoundSwitch based on another similar class.
+6. Untick "Handle" in Modder's Multitool, and generate a new UUID, pasting it into the UUID attribute's handle field.
+7. Set your Class' base HP value.
+8. Set your Class' Primary Attribute and Spellcasting Modifier Attribute.
+9. Decide if you want your class to learn spells from scrolls, or if you class must prepare spells to use them.
+
+Leave the Progression UUID field blank for now. We'll come back to that in the Progressions section. Same goes for Class Equipment. Once you've finished making your class' ClassDescription node, we'll move on to Ability Distribution.
 
 ## Ability Distribution Presets
 The Ability Distribution Presets define the presets for a class' Attributes in Character Creation. Overall a fairly simple piece, an `AbilityDistributionPreset` node looks something like this:
@@ -145,7 +158,7 @@ add equipmentgroup
 add equipment entry "OBJ_Backpack_CampSupplies"
 ```
 
-Overall, fairly simple stuff. It defines the initial loadout for the player, including the base weapon type, armor, scrolls, containers, and potions.
+Overall, fairly simple stuff. It defines the initial loadout for the player, including the base weapon type, armor, scrolls, containers, and potions. Once you've defined your equipment, make sure to go back to your `ClassDescription` node and fill in the `ClassEquipment` attribute with your new equipment's entry name.
 
 ## Abilities, Passives, and Spells
 While we're in the `Stats/Generated/` folder of our Community Library branch, let's go one step deeper, into `/Data`. If you've checked out our guide to building a Race mod, you know this already, feel free to skip this section. The rest of you, let's take a look at the entry `1CL_MarchDead` in `CL_Passives.txt`:
