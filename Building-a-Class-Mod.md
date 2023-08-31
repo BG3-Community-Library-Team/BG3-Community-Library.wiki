@@ -328,7 +328,7 @@ data "Boosts" "RollBonus(SavingThrow, 1, Constitution)"
 We can see here that we're defining the type of item, using the data of a pre-existing item, _Head_Magic_Metal as a base, defining a Root Template, a Value UUID, a level of Rarity, and special bonuses for having the item equipped. 
 
 ## Passive and Spell Lists
-Another piece held in the Community Library, let's open up the `Public/CommunityLibrary/Lists/` folder. Here there are two files: `PassiveLists.lsx` and `SpellLists.lsx`. Functionally, these lists are nearly identical. `SpellList` nodes have an optional, but useful, `Comment` attribute. Besides that, it works the same.
+This piece is held in the Community Library. Let's open up the `Public/CommunityLibrary/Lists/` folder. Here there are two files: `PassiveLists.lsx` and `SpellLists.lsx`. Functionally, these lists are nearly identical. `SpellList` nodes have an optional, but useful, `Comment` attribute. Besides that, it works the same.
 
 `SpellList` Nodes have the following attributes:
 - `Comment` - An optional field where you can place a description of what the node is for.
@@ -339,10 +339,16 @@ Another piece held in the Community Library, let's open up the `Public/Community
 - `Passives` - A semi-colon separated list of Passives.
 - `UUID` - A UUID, which you'll have to generate when making new lists.
 
-// TODO
+If you recall, in our Progressions section, we saw the `Selectors` attribute. This is where the Spell and Passive Lists come in to play. The UUIDs being referenced in those attributes map to these lists' `UUID` field. Once you've defined a Spell or Passive List, you'll want to go back to Progressions, and add these selectors via the `AddSpells()`, `SelectSpells()`, or `SelectPassives()` function calls.
+
+You may notice we don't specify an `AddPassives()` function call - Progressions have an attribute you may remember, `PassivesAdded` - here you'll want to copy any passives you wish to grant for a given progression in a semi-colon separated list.
+
+// TODO: Go into detail on extra parameters useable in Selectors.
+
+Once you've set up your Class Progression's `Selectors` with your new Passive and/or Spell List information, package up your Community Library branch and your Implementation Mod, and test to see how your spells and passives are being granted.
 
 ## Custom Equipment
-Another Community Library Piece, the Custom Equipment file can be found in `Public/CommunityLibrary/Stats/Generated/CL_Equipment.lsx`. This is a DataItem, a type of file commonly used for Spells, Passives, Items, and Statuses. Equipment is a different type of object. Let's take a look at an Equipment entry:
+Another Community Library Piece, the Custom Equipment file can be found near the Spells, Passives, and Statuses we went over earlier. Check in `Public/CommunityLibrary/Stats/Generated/CL_Equipment.lsx`. This is a DataItem, a type of file commonly used for Spells, Passives, Items, and Statuses. Equipment is a different type of object. Let's take a look at an Equipment entry:
 
 ```
 new equipment "EQP_CC_DeathKnight"
@@ -374,6 +380,8 @@ add equipment entry "OBJ_Backpack_CampSupplies"
 ```
 
 Overall, fairly simple stuff. It defines the initial loadout for the player, including the base weapon type, armor, scrolls, containers, and potions. Once you've defined your equipment, make sure to go back to your `ClassDescription` node and fill in the `ClassEquipment` attribute with your new equipment's entry name.
+
+By this point, you should have just about everything you need for your custom class. The next three sections are window-dressing - great to have, but not entirely needed for a 1.0 release. Still, let's keep on going. 
 
 ## Class Icons
 // TODO
