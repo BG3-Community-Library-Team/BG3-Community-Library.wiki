@@ -1,0 +1,22 @@
+# Tutorials
+Whether you're just dipping your toes into modding, you just want to expand your skillset, or you like to have reference material within easy reach, here are a few tutorials that may help your modding endeavors while creating for Baldur's Gate 3.
+
+## Community Library Tutorials
+These tutorials are written to be primarily helpful for those looking to contribute to or work with material from the Community Library. That said, they're still useful for modders who are looking to strike out on their own.
+
+***[Setting up a Development Environment](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment)*** - This guide walks you through some of the best tools used for editing the BG3 XML and Data Item files, including handy extensions for VSCode, best practices when using Git, and how to set up a basic mod folder structure.
+
+***[Building a Race Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod)*** - This guide walks you through what you'll need to do when creating a custom Race or Subrace, from making the race playable all the way to adding custom icons.
+ 
+## External Tutorials
+
+***[Step by Step - A basic Modding Tutorial](https://www.nexusmods.com/baldursgate3/mods/1514)*** by [legend0fthefall](https://www.nexusmods.com/baldursgate3/users/324699) - This tutorial guides you through creating a custom item.
+
+***[BG3 Wiki: Modding resources](https://bg3.wiki/wiki/Modding_Resources)*** - A handy collection of resources for Modding, including common tools and information
+
+***[New Armour From Existing Assets](https://www.nexusmods.com/baldursgate3/mods/1508?tab=description) by [tepkunset](https://www.nexusmods.com/baldursgate3/users/30462665) - This tutorial walks you through the process of creating armor mods utilizing existing assets.
+
+***[BG3 Modders Mutltitool Mini Tutorial](https://youtu.be/91jX0vYhDkg) by Padme4000 - This is a short, under-5-minute guide on how to use the Modder's Multitool.
+
+***[Setting Up a BG3 Head using Norbytes's GR2 Import/Export Tool for Blender](https://www.youtube.com/watch?v=FxdPklA7o44) by Codexa***
+
