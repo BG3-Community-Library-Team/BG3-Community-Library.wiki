@@ -196,10 +196,10 @@ We can see a few interesting things going on here:
 
 2. We have some lines titles `StatsFunctorContext`, `Conditions`, and `StatsFunctors`. Let's get into those a bit.
 
-### Conditions and StatsFunctorContext
+#### Conditions and StatsFunctorContext
 These lines identify the situations in which the Passive will trigger its `StatsFunctors` value. However, they both look at very different things. `StatsFunctorContext` identifies the specific event upon which the game should review the `Conditions` to determine if `StatsFunctors` fires. To put it plainly, `StatsFunctorContext` is the event, `Conditions` is the detail that must be true.
 
-### StatsFunctors
+#### StatsFunctors
 `StatsFunctors` are effectively a function call. This can be used to Apply a status, Deal Damage, or any number of other things. It will always rely on a `StatsFunctorContext`, and a `Conditions` line can help flesh it out further, but is optional.
 
 
