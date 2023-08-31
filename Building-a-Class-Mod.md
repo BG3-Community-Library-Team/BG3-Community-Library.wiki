@@ -384,7 +384,80 @@ Overall, fairly simple stuff. It defines the initial loadout for the player, inc
 By this point, you should have just about everything you need for your custom class. The next three sections are window-dressing - great to have, but not entirely needed for a 1.0 release. Still, let's keep on going. 
 
 ## Class Icons
-// TODO
+So now you'd like a custom icon for your class. Give it a little visual flair so that it feels like it belongs in the game, instead of being a random skull. That's what this section is here for:
+
+If you don't have an icon in mind yet, that's fine. Come back to this step when you've got something you want. This guide won't walk you through the artistic creation of the icon, although you'll want to make sure of a few things:
+1. Make sure your desired icon is 196x196.\
+2. Use the naming scheme `Class_Subclass.fileextension` (for example, `Rogue_Marksman.png` or `Fighter.png`)
+2. Save a copy of your icon in `.png` format
+3. Save another copy in `.DDS` format (all caps).
+
+You'll also need a "Simplified" version (typically a smaller file).
+
+#### Forking BG3 ImprovedUI and Importing Icons
+Now you're ready to plug it in. To do this, you'll need to create a fork of [BG3 ImprovedUI](https://github.com/TheRealDjmr/BG3ImprovedUI). 
+1. Fork the Repository
+2. Clone your forked repository to your PC and make a new branch:
+`git checkout -b "MyClassName-icons"
+3. Open it up in VSCode.
+4. Navigate to or create the directory `ImprovedUI/Public/Game/GUI/Assets/ClassIcons`
+5. Drop your class icon into the `ClassIcons` folder.
+6. Now place your simplified class icon into a `hotbar` folder within `ClassIcons`.
+
+#### Editing the XAML
+It's time to edit the .xaml files. 
+1. Navigate to ImprovedUI/Public/Game/GUI/Assets/Library folder
+2. Open the file `DataTemplates.xaml`
+3 Look for the `DataTrigger` elements referencing Simplified Class Icons. It will look something like this:
+```xaml
+<DataTrigger Binding="{Binding SubclassIDString}" Value="StormSorcery">
+    <Setter Property="Source" Value="pack://application:,,,/GustavNoesisGUI;component/Assets/ClassIcons/hotbar/Sorcerer_StormSorcery_Simplified.png"/>
+</DataTrigger>
+```
+4. If making a subclass, find the `DataTrigger` that is nearest to your subclass' main class, otherwise go to the last of the Class-related `DataTriggers`.  
+5. Copy and Paste the `DataTrigger` and its child elements beneath the one you found.
+6. Edit the `component/Assets/ClassIcons/hotbar/filename.png` to match your class' simplified icon's filename.
+7. Now look for the non-simplified ClassIcon reference, which should look similar to this:
+```xaml
+<DataTrigger Binding="{Binding SubclassIDString}" Value="StormSorcery">
+    <Setter Property="Source" Value="pack://application:,,,/GustavNoesisGUI;component/Assets/ClassIcons/sorcerer_stormSorcery.png"/>
+</DataTrigger>
+```
+8. Repeat steps 4-6 in this section, but for the non-simplified icon.
+9. Save the file
+
+#### Packaging and Testing
+So we're ready to make a Pull Request and make this official, right? Not quite. First, let's test the icon - make sure it looks like how you want it.
+
+1. Open LSLib's ConverterApp
+2. Navigate to PAK/LSV Tools
+3. Under "Create Package," set the Priority field to 21
+4. Also make sure the version is V18 (Baldur's Gate 3 Release)
+5. Enter your Source Path and expected Package Path for your local version of ImprovedUI and hit "Create Package."
+6. Import your new `ImprovedUI.pak` into your load order, save it, and then load the game.
+7. See if it looks good, and make any adjustments if you think it needs changing.
+
+#### Making the Pull Request
+Now it's time to submit this to ImprovedUI. Don't worry, most of this will just involve waiting for it to be accepted.
+
+1. Using Gitbash, add the changed and added files to your commit:
+`git add ImprovedUI/Public/Game/GUI`
+2. use `git commit` to make your commit.
+3. `use `git push --set-upstream origin BRANCHNAME`, subbing BRANCHNAME for the branch name we set up earlier in this section.
+4. Open your forked repo on github.  There'll be a little notification that looks something like this:
+![Github notification showing "This branch is 1 commit ahead of TheRealDjmr:main." as well as two actions: Contribute and Sync Fork](https://i.imgur.com/eHdXUfa.png)
+5. Select "Contribute" and proceed through the steps to make a Pull Request.
+
+#### Including the icons locally
+We're technically done, but this last step will be good to have, just in case. At the start of the section, we dropped our icons into ImprovedUI's `ClassIcons` folder. We're going to want to do that for our mod, as well.
+
+Now, because Community Library doesn't cover Character Creation bits and pieces, there's no need to submit a Pull Request for the icons - you'll want to keep them with your implemented mod.
+
+1. In your ModName/Public, folder, create the following folder structure:
+/Game/GUI/Assets/ClassIcons`
+2. Drop your class icons into `ClassIcons`.
+3. Create a `hotbar` folder inside `ClassIcons`.
+4. Add your simplified class icons into `hotbar`.
 
 ## Skill Icons
 // TODO
