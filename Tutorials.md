@@ -17,7 +17,7 @@ These are useful tutorials I've seen elsewhere. They cover a variety of topics, 
 
 ***[BG3 Wiki: Modding resources](https://bg3.wiki/wiki/Modding_Resources)*** - A handy collection of resources for Modding, including common tools and information
 
-***Padme4000's Bg3_Tutorials*** - A series of written tutorials on modding BG3, including editing NPCs and setting up `meta.lsx`
+***[Padme4000's Bg3_Tutorials](https://github.com/Padme4000/Bg3_Tutorials/wiki)*** - A series of written tutorials on modding BG3, including editing NPCs and setting up `meta.lsx`
 
 ***[New Armour From Existing Assets](https://www.nexusmods.com/baldursgate3/mods/1508?tab=description)*** by [tepkunset](https://www.nexusmods.com/baldursgate3/users/30462665) - This tutorial walks you through the process of creating armor mods utilizing existing assets.
 
