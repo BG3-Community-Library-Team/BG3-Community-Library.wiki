@@ -26,3 +26,7 @@ These are useful tutorials I've seen elsewhere. They cover a variety of topics, 
 ***[Setting Up a BG3 Head using Norbytes's GR2 Import/Export Tool for Blender](https://www.youtube.com/watch?v=FxdPklA7o44) by Codexa***
 
 ***[Modding a Custom Class in 10 Minutes or Less](https://www.reddit.com/r/BaldursGate3/comments/jb7xs3/modding_a_custom_class_in_10_minutes_or_less/)*** by [Synyster328](https://www.reddit.com/user/Synyster328) - A quick walk-through on creating a custom class
+
+## External Resources
+
+***[Developer Resource - Object List - Items Characters Traders](https://www.nexusmods.com/baldursgate3/mods/1303) by [Liareth](https://www.nexusmods.com/baldursgate3/users/21928689)*** - A list of objects (items, characters, traders) in an easy to parse (visually, and by code) format.
