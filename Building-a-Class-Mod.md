@@ -5,14 +5,14 @@ Class Mods are an exciting way to add more playstyles to the game. Rather than b
 1. [Getting Started](#getting-started)
 2. [Class Descriptions](#class-descriptions)
 3. [Ability Distribution Presets](#ability-distribution-presets)
-4. [Custom Equipment](#custom-equipment)
-5. [Abilities, Passives, and Spells](#abilities-passives-and-spells)
-6. [Passive and Spell Lists](#passive-and-spell-lists)
-7. [Progressions](#progressions)
-8. [Handling Subclasses](#handling-subclasses)
-9. [Localization](#localization)
-10. [Custom Icons](#class-icons)
-11. [Skill Icons](#skill-icons)
+4. [Progressions](#progressions)
+5. [Localization](#localization)
+6. [Abilities, Passives, and Spells](#abilities-passives-and-spells)
+7. [Passive and Spell Lists](#passive-and-spell-lists)
+8. [Custom Equipment](#custom-equipment)
+9. [Custom Icons](#class-icons)
+10. [Skill Icons](#skill-icons)
+11. [Handling Subclasses](#handling-subclasses)
 
 ## Getting Started
 There's a lot that goes into creating a custom class, but overall it's one of the easier things to do. This guide will go with the assumption that you're building this with the Community Library in mind. If you want to create a class, but don't want to include any parts of it in the community library, this guide will still be applicable, but you may need to make some modifications. You'll also want to skip the rest of this step and head straight to [File Layout](#file-layout).
@@ -127,39 +127,8 @@ The Ability Distribution Presets define the presets for a class' Attributes in C
 
 It's fairly self-descriptive, so I won't break down what each piece means. They key point here is that you need to reference your class, generate an ID for the preset, and assign base stat values for each of the listed attributes. Note that because it's in the `CharacterCreationPresets` folder, while it does look general enough to place in the Community Library, we recommend keeping it in your Implementation mod.
 
-## Custom Equipment
-Another Community Library Piece, the Custom Equipment file can be found in `Public/CommunityLibrary/Stats/Generated/CL_Equipment.lsx`. This is a DataItem, a type of file commonly used for Spells, Passives, Items, and Statuses. Equipment is a different type of object. Let's take a look at an Equipment entry:
-
-```
-new equipment "EQP_CC_DeathKnight"
-add initialweaponset "Melee"
-add equipmentgroup
-add equipment entry "WPN_Necrosword"
-add equipmentgroup
-add equipment entry "OBJ_Potion_Healing"
-add equipmentgroup
-add equipment entry "OBJ_Potion_Healing"
-add equipmentgroup
-add equipment entry "ARM_Boots_Leather"
-add equipmentgroup
-add equipment entry "ARM_ChainMail_Body"
-add equipmentgroup
-add equipment entry "DK_StarterHelmet"
-add equipmentgroup
-add equipment entry "OBJ_Scroll_Revivify"
-add equipmentgroup
-add equipment entry "ARM_Camp_Body"
-add equipmentgroup
-add equipment entry "ARM_Camp_Shoes"
-add equipmentgroup
-add equipment entry "OBJ_Keychain"
-add equipmentgroup
-add equipment entry "OBJ_Bag_AlchemyPouch"
-add equipmentgroup
-add equipment entry "OBJ_Backpack_CampSupplies"
-```
-
-Overall, fairly simple stuff. It defines the initial loadout for the player, including the base weapon type, armor, scrolls, containers, and potions. Once you've defined your equipment, make sure to go back to your `ClassDescription` node and fill in the `ClassEquipment` attribute with your new equipment's entry name.
+## Progressions
+// TODO
 
 ## Abilities, Passives, and Spells
 While we're in the `Stats/Generated/` folder of our Community Library branch, let's go one step deeper, into `/Data`. If you've checked out our guide to building a Race mod, you know this already, feel free to skip this section. The rest of you, let's take a look at the entry `1CL_MarchDead` in `CL_Passives.txt`:
@@ -253,13 +222,41 @@ Another piece held in the Community Library, let's open up the `Public/Community
 - `Passives` - A semi-colon separated list of Passives.
 - `UUID` - A UUID, which you'll have to generate when making new lists.
 
-Not a whole lot to cover here, so let's move on to the part where it all comes together: Progressions.
-
-## Progressions
 // TODO
 
-## Handling Subclasses
-// TODO
+## Custom Equipment
+Another Community Library Piece, the Custom Equipment file can be found in `Public/CommunityLibrary/Stats/Generated/CL_Equipment.lsx`. This is a DataItem, a type of file commonly used for Spells, Passives, Items, and Statuses. Equipment is a different type of object. Let's take a look at an Equipment entry:
+
+```
+new equipment "EQP_CC_DeathKnight"
+add initialweaponset "Melee"
+add equipmentgroup
+add equipment entry "WPN_Necrosword"
+add equipmentgroup
+add equipment entry "OBJ_Potion_Healing"
+add equipmentgroup
+add equipment entry "OBJ_Potion_Healing"
+add equipmentgroup
+add equipment entry "ARM_Boots_Leather"
+add equipmentgroup
+add equipment entry "ARM_ChainMail_Body"
+add equipmentgroup
+add equipment entry "DK_StarterHelmet"
+add equipmentgroup
+add equipment entry "OBJ_Scroll_Revivify"
+add equipmentgroup
+add equipment entry "ARM_Camp_Body"
+add equipmentgroup
+add equipment entry "ARM_Camp_Shoes"
+add equipmentgroup
+add equipment entry "OBJ_Keychain"
+add equipmentgroup
+add equipment entry "OBJ_Bag_AlchemyPouch"
+add equipmentgroup
+add equipment entry "OBJ_Backpack_CampSupplies"
+```
+
+Overall, fairly simple stuff. It defines the initial loadout for the player, including the base weapon type, armor, scrolls, containers, and potions. Once you've defined your equipment, make sure to go back to your `ClassDescription` node and fill in the `ClassEquipment` attribute with your new equipment's entry name.
 
 ## Localization
 // TODO
@@ -268,4 +265,7 @@ Not a whole lot to cover here, so let's move on to the part where it all comes t
 // TODO
 
 ## Skill Icons
+// TODO
+
+## Handling Subclasses
 // TODO
