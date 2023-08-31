@@ -110,7 +110,7 @@ So what do we do with this? Let's start by copy/pasting it as a new Race node, a
 Leave the Progression UUID field blank for now. We'll come back to that in the Progressions section. Same goes for Class Equipment. Once you've finished making your class' ClassDescription node, we'll move on to Ability Distribution.
 
 ## Ability Distribution Presets
-The Ability Distribution Presets define the presets for a class' Attributes in Character Creation. Overall a fairly simple piece, an `AbilityDistributionPreset` node looks something like this:
+The Ability Distribution Presets define the presets for a class' Attributes in Character Creation. You'll want to set it up in your implementation mod, at this location:`Public/ModName/AbilityDistributionPresets/AbilityDistributionPresets.lsx`. Overall a fairly simple piece, an `AbilityDistributionPreset` node looks something like this:
 
 ```xml
                 <node id="AbilityDistributionPreset">
@@ -125,13 +125,15 @@ The Ability Distribution Presets define the presets for a class' Attributes in C
                 </node>
 ```
 
-It's fairly self-descriptive, so I won't break down what each piece means. They key point here is that you need to reference your class, generate an ID for the preset, and assign base stat values for each of the listed attributes. Note that because it's in the `CharacterCreationPresets` folder, while it does look general enough to place in the Community Library, we recommend keeping it in your Implementation mod.
+It's fairly self-descriptive, so I won't break down what each piece means. They key point here is that you need to reference your class, generate an ID for the preset, and assign base stat values for each of the listed attributes. Note that  while this file looks general enough to be placed in Community Library, because it's in the `CharacterCreationPresets` folder, we recommend keeping it in your Implementation mod for now.
 
 ## Progressions
+While we're in our Implementation Mod, 
+
 // TODO
 
 ## Abilities, Passives, and Spells
-While we're in the `Stats/Generated/` folder of our Community Library branch, let's go one step deeper, into `/Data`. If you've checked out our guide to building a Race mod, you know this already, feel free to skip this section. The rest of you, let's take a look at the entry `1CL_MarchDead` in `CL_Passives.txt`:
+Now let's switch back to our Community Library branch. Navigate to `Public/CommunityLibrary/Stats/Generated/Data`. If you've checked out our guide to building a Race mod, you know this already, feel free to skip this section. The rest of you, let's take a look at the entry `1CL_MarchDead` in `CL_Passives.txt`:
 
 ### Passives
 ```
