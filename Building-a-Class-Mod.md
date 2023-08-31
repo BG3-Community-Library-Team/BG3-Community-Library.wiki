@@ -174,12 +174,85 @@ data "Properties" "Highlighted"
 data "Boosts" "StatusImmunity(SG_DifficultTerrain)"
 ```
 
-This is a fairly simple passive for the Death Knight class. We have localization handles for DisplayName and Description(we'll touch on that later), a defined Icon, properties set to Highlight the passive, and an effect granting Status Immunity to Difficult Terrain.
+This is a fairly simple passive for the Death Knight class. We have localization handles for DisplayName and Description(we'll touch on that later), a defined Icon, properties set to Highlight the passive, and an effect granting Status Immunity to Difficult Terrain. Let's take a look at a slightly more complex one:
 
-// TODO
+```
+new entry "CL_UnholyWpn"
+type "PassiveData"
+data "DisplayName" "haecff2fbgf630g478cga6d5g0fe1e73b03e1;1"
+data "Description" "hd22bba2egdc74g4118ga101g1176e4e6a351;1"
+data "DescriptionParams" "DealDamage(WisdomModifier,Necrotic)"
+data "Icon" "Mailem_DK_Unholyweapon"
+data "Properties" "Highlighted"
+data "StatsFunctorContext" "OnAttack"
+data "Conditions" "not IsMiss() and IsMeleeWeaponAttack() "
+data "StatsFunctors" "DealDamage(WisdomModifier,Necrotic,Magical)"
+```
+
+We can see a few interesting things going on here:
+1. The Localization handles end with `;1`
+    The reason for this relates to the `DescriptionParams` field. Here we see that Necrotic Damage should be dealt based on the Wisdom Modifier. `;1` is a shorthand reference to `DescriptionParams`, sending the dice roll and damage type (essentially making the DealDamage() function look nice for display) to the localization string, where it can be referenced by typing `[_1]`. A higher number after the semi-colon refers to the amount of params being sent through, for example `;3` would mean our localization file could reference `[_1]`, `[_2]`, and `[_3]`.
+
+2. We have some lines titles `StatsFunctorContext`, `Conditions`, and `StatsFunctors`. Let's get into those a bit.
+
+### Conditions and StatsFunctorContext
+These lines identify the situations in which the Passive will trigger its `StatsFunctors` value. However, they both look at very different things. `StatsFunctorContext` identifies the specific event upon which the game should review the `Conditions` to determine if `StatsFunctors` fires. To put it plainly, `StatsFunctorContext` is the event, `Conditions` is the detail that must be true.
+
+### StatsFunctors
+`StatsFunctors` are effectively a function call. This can be used to Apply a status, Deal Damage, or any number of other things. It will always rely on a `StatsFunctorContext`, and a `Conditions` line can help flesh it out further, but is optional.
+
+
+Soon we'll look at applying these to our class, but for now, we'll move on to Spells and Abilities. 
+
+### Spells/Abilities
+If your class is a spellcasting class, you may want to define a few new spells. Or you may want some custom actions. If you only want to use already-existing spells and actions, feel free to skip ahead, otherwise, let's take a look at a spell:
+
+```
+new entry "CL_Target_WeaknessToFrost"
+type "SpellData"
+using "CL_Target_Weakness_BASE"
+data "Level" "2"
+data "Icon" "Status_Chilled"
+data "DisplayName" "hf2534213g45afg49afg97d8g8a4c69077734"
+data "Description" "hc98ee227g3b69g4792ga95eg8cc501160443"
+data "SpellProperties" "ApplyStatus(CL_STATUS_WEAKNESS_TO_FROST, 100, 9)"
+data "TooltipStatusApply" "ApplyStatus(CL_STATUS_WEAKNESS_TO_FROST, 100, 9)"
+```
+
+This is a fairly simple spell. From a quick read, we can tell quite a few things:
+1. It uses the data from a spell titled `CL_Target_Weakness_BASE`
+2. It's a level 2 spell
+3. It applies a status of `CL_STATUS_WEAKNESS_TO_FROST`.
+
+
+### Items
+While we're here, let's take a look at adding new items. Maybe we want to go back and add a brand new item to the Class' equipment. Let's take a look at `CL_Armor.txt`:
+
+```
+new entry "DK_StarterHelmet"
+type "Armor"
+using "_Head_Magic_Metal"
+data "RootTemplate" "8888628e-4eda-4eb5-bfb4-eb828782b051"
+data "ValueUUID" "a229f048-70b0-4b0c-88cb-29b5c6bdb2d0"
+data "Rarity" "Uncommon"
+data "Boosts" "RollBonus(SavingThrow, 1, Constitution)"
+```
+
+We can see here that we're defining the type of item, using the data of a pre-existing item, _Head_Magic_Metal as a base, defining a Root Template, a Value UUID, a level of Rarity, and special bonuses for having the item equipped. 
 
 ## Passive and Spell Lists
-// TODO
+Another piece held in the Community Library, let's open up the `Public/CommunityLibrary/Lists/` folder. Here there are two files: `PassiveLists.lsx` and `SpellLists.lsx`. Functionally, these lists are nearly identical. `SpellList` nodes have an optional, but useful, `Comment` attribute. Besides that, it works the same.
+
+`SpellList` Nodes have the following attributes:
+- `Comment` - An optional field where you can place a description of what the node is for.
+- `Spells` - A semi-colon-separated list of Spells.
+- `UUID` - A UUID, which you'll have to generate when making new lists.
+
+`PassiveList` Nodes have the following attributes:
+- `Passives` - A semi-colon separated list of Passives.
+- `UUID` - A UUID, which you'll have to generate when making new lists.
+
+Not a whole lot to cover here, so let's move on to the part where it all comes together: Progressions.
 
 ## Progressions
 // TODO
