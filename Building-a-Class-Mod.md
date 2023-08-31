@@ -128,12 +128,91 @@ The Ability Distribution Presets define the presets for a class' Attributes in C
 It's fairly self-descriptive, so I won't break down what each piece means. They key point here is that you need to reference your class, generate an ID for the preset, and assign base stat values for each of the listed attributes. Note that  while this file looks general enough to be placed in Community Library, because it's in the `CharacterCreationPresets` folder, we recommend keeping it in your Implementation mod for now.
 
 ## Progressions
-While we're in our Implementation Mod, 
+One issue you'll run into if you've attempted to test the mod already: The class, though it's defined, doesn't show up in Character Creation. This is because it lacks a Level 1 Progression. As Progressions are what define our class as implemented, this is something we'll do in our Implementation Mod. Make a `Progressions` folder in `Public/ModName/`, and create a file called `Progressions.lsx`, with the following boilerplate:
 
-// TODO
+### Boilerplate
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+  <version major="4" minor="0" revision="9" build="330"/>
+    <region id="Progressions">
+        <node id="root">
+          <children>
+
+          </children>
+        </node>
+    </region>
+</save>
+``` 
+
+Everything we add to this file will be between the two `children` tags under the root node.
+
+### Example Progression Node
+
+Now that we have our basis for a Progressions file, let's take a look at what a Progression Node looks like:
+
+```xml
+
+            <node id="Progression"> 
+              <attribute id="AllowImprovement" type="bool" value="false"/> 
+              <attribute id="Boosts" type="LSString" value="ProficiencyBonus(SavingThrow,Wisdom);ProficiencyBonus(SavingThrow,Constitution);Proficiency(Greatswords);Proficiency(HeavyArmor);Proficiency(MediumArmor)"/> 
+              <attribute id="Level" type="uint8" value="1"/> 
+              <attribute id="Name" type="LSString" value="DeathKnight"/>
+              <attribute id="ProgressionType" type="uint8" value="0"/> 
+              <attribute id="Selectors" type="LSString" value="SelectSkills(6a4f8598-3a17-42d1-beac-d7ced582bafa,2);AddSpells(f8799582-ef4c-49b7-88eb-2120aecab569);SelectPassives(da3203d8-750a-4de1-b8eb-1eccfccddf46,1,FightingStyle);SelectAbilityBonus(b9149c8e-52c8-46e5-9cb6-fc39301c05fe,AbilityBonus,2,1)"/>
+              <attribute id="TableUUID" type="guid" value="29b323b1-d1fa-4882-a8f3-d4cb0ad6c158"/> 
+              <attribute id="UUID" type="guid" value="9406edff-5e57-4eb6-ab0d-a2cc7d5d8b8a"/> 
+            </node>
+```
+
+Pretty straightforward, right? Still, let's break it down:
+
+- AllowImprovement
+- Boosts - Any benefits your Class receives. Typically `Proficiency()` and `Resistance()` function calls, but pretty much anything that can work in a Status Boost field should work here.
+- Level - The level at which this progression is granted.
+- Name - The internal identifier, typically the same as your Class' `Name` value.
+- ProgressionType - This is typically 0, 1, or 2. For the purposes class progressions, the value will usually be 0. 0 = Class, 1 = Subclass, and 3 = Race.
+- Selectors - A semi-colon separated list of functions that allow you to have the user receive or select passives, spells, skills, ability bonuses, and more. We'll touch on this more when we get to the Passive & Spell Lists section.
+- TableUUID -The Identifier for tis series of progressions - more in a bit.
+- UUID - The Identifier for this specific Progression.
+
+### Multiclass
+Having the above is great, but say you want to enable multiclassing for this class. It's fairly simple, but here's an example:
+
+```xml
+
+            <node id="Progression"> 
+              <attribute id="AllowImprovement" type="bool" value="false"/>
+              <attribute id="Boosts" type="LSString" value="Proficiency(Greatswords);Proficiency(MediumArmor)"/>
+              <attribute id="IsMulticlass" type="bool" value="true"/>
+              <attribute id="Level" type="uint8" value="1"/>
+              <attribute id="Name" type="LSString" value="DeathKnight"/>
+              <attribute id="ProgressionType" type="uint8" value="0"/>
+              <attribute id="Selectors" type="LSString" value="AddSpells(f8799582-ef4c-49b7-88eb-2120aecab569);SelectPassives(da3203d8-750a-4de1-b8eb-1eccfccddf46,1,FightingStyle)"/>
+              <attribute id="TableUUID" type="guid" value="29b323b1-d1fa-4882-a8f3-d4cb0ad6c158"/>
+              <attribute id="UUID" type="guid" value="ae89fb12-155e-4ad9-bbf7-bfe67774d8e3"/>
+            </node>
+```
+
+We can see that this Progression node looks very similar to the above. We have a few less values in the `Selectors` attribute, but otherwise, we just have a new attribute, `IsMulticlass`. This being set to true flags to the game that "Hey, this class needs to be available as a selection when opting to multiclass."
+
+### Higher Levels
+Of course, any class is going to need more than just their level 1 progression. You'll want to have progression nodes at any level where the player should be getting a special bonus or mechanical change, like a new Feat, Action, or Spell.
+
+### TableUUID
+So, the difference between `TableUUID` and `UUID` is important. Generally, when you're working with Classes, Races, and anything else with a progression, you want to reference the `TableUUID` rather than the regular UUID. This is because the game reads each Node with an identical `TableUUID` as part of a series, and as you can guess, a single Class or Race can have a lot of Progression Nodes related to them.
+
+### Testing
+Once you've set up your Progressions the way you like, copy your `TableUUID` field, and paste it into your `ClassDescription` node's `ProgressionTableUUID` attribute. Now you're ready to test.
+1. Pack Community Library and your Implementation Mod, then load it into your game.
+2. Start a new game
+3. Go to the Class Selection UI
+
+You should now see your class at the bottom of the list of Classes.
 
 ## Abilities, Passives, and Spells
-Now let's switch back to our Community Library branch. Navigate to `Public/CommunityLibrary/Stats/Generated/Data`. If you've checked out our guide to building a Race mod, you know this already, feel free to skip this section. The rest of you, let's take a look at the entry `1CL_MarchDead` in `CL_Passives.txt`:
+We have our class, but what makes it stand out? What powers and resistances does it have? We need to set those up, so let's switch back to our Community Library branch. Navigate to `Public/CommunityLibrary/Stats/Generated/Data`. If you've checked out our guide to building a Race mod, you know this already, feel free to skip this section. The rest of you, let's take a look at the entry `1CL_MarchDead` in `CL_Passives.txt`:
 
 ### Passives
 ```
