@@ -14,9 +14,9 @@ These tutorials are written to be primarily helpful for those looking to contrib
 
 ***[BG3 Wiki: Modding resources](https://bg3.wiki/wiki/Modding_Resources)*** - A handy collection of resources for Modding, including common tools and information
 
-***[New Armour From Existing Assets](https://www.nexusmods.com/baldursgate3/mods/1508?tab=description) by [tepkunset](https://www.nexusmods.com/baldursgate3/users/30462665) - This tutorial walks you through the process of creating armor mods utilizing existing assets.
+***[New Armour From Existing Assets](https://www.nexusmods.com/baldursgate3/mods/1508?tab=description)*** by [tepkunset](https://www.nexusmods.com/baldursgate3/users/30462665) - This tutorial walks you through the process of creating armor mods utilizing existing assets.
 
-***[BG3 Modders Mutltitool Mini Tutorial](https://youtu.be/91jX0vYhDkg) by Padme4000 - This is a short, under-5-minute guide on how to use the Modder's Multitool.
+***[BG3 Modders Mutltitool Mini Tutorial](https://youtu.be/91jX0vYhDkg)*** by Padme4000 - This is a short, under-5-minute guide on how to use the Modder's Multitool.
 
 ***[Setting Up a BG3 Head using Norbytes's GR2 Import/Export Tool for Blender](https://www.youtube.com/watch?v=FxdPklA7o44) by Codexa***
 
