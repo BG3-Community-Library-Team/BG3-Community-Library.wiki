@@ -34,7 +34,7 @@
    - [Racial Feats](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#racial-feats)
    - [Racial Progressions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#racial-progressions)
    - [Custom Icons](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#custom-icons)
-- [Building a Class Mod (TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod)
+- [Building a Class Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod)
    - [Getting Started](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#getting-started)
    - [Class Descriptions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#class-descriptions)
    - [Ability Distribution Presets](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#ability-distribution-presets)
