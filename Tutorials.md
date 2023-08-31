@@ -29,4 +29,4 @@ These are useful tutorials I've seen elsewhere. They cover a variety of topics, 
 
 ## External Resources
 
-***[Developer Resource - Object List - Items Characters Traders](https://www.nexusmods.com/baldursgate3/mods/1303) by [Liareth](https://www.nexusmods.com/baldursgate3/users/21928689)*** - A list of objects (items, characters, traders) in an easy to parse (visually, and by code) format.
+***[Developer Resource - Object List - Items Characters Traders](https://www.nexusmods.com/baldursgate3/mods/1303)*** by [Liareth](https://www.nexusmods.com/baldursgate3/users/21928689) - A list of objects (items, characters, traders) in an easy to parse (visually, and by code) format.
