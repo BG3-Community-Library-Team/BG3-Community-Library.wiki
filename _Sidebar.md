@@ -37,7 +37,7 @@
 - [Building a Class Mod (TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod)
    - [Getting Started](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#getting-started)
    - [Class Descriptions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#class-descriptions)
-   - [Ability Distribution Presets (TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#ability-distribution-presets)
+   - [Ability Distribution Presets](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#ability-distribution-presets)
    - [Custom Equipment (TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#custom-equipment)
    - [Passive and Spell Lists (TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#passive-and-spell-lists)
    - [Progressions (TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#progressions)
