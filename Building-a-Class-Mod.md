@@ -209,10 +209,46 @@ Once you've set up your Progressions the way you like, copy your `TableUUID` fie
 2. Start a new game
 3. Go to the Class Selection UI
 
-You should now see your class at the bottom of the list of Classes.
+You should now see your class at the bottom of the list of Classes. You may notice an issue though - the text says "Not Found." Let's fix that in the next section.
+
+## Localization
+If you've read the guide to setting up a custom race, you likely already know what to do, so feel free to skip this section if so. Otherwise, let's get into it:
+
+#### An Overview
+In your Implementation Mod, create a file, `Localization/English/ModName.xml`. Paste in this boilerplate:
+
+```xml
+<contentList date="8/21/2023 5:00">
+  <content contentuid="" version="1"></content>
+  <content contentuid="" version="1"></content>
+</contentList>
+```
+
+`contentui` is the handle that the game reads to identify which line goes where. The text within each Content element is what will display on the screen. If nothing is defined for a given handle, you'll see "Not Found" in-game.
+
+#### Writing Localization Strings
+
+If you recall, way back in the beginning, when we were setting up our `ClassDescriptions.lsx` entries, we generated a handle for `DisplayName` and `Description`. We're going to use those to make sure our text is readable:
+
+1. In `ClassDescriptions.lsx`, copy your Class' `DisplayName` field's handle
+2. In that first content element we made in the boilerplate, pasting in your `DisplayName` field's handle into the `contentuid`.
+3. In between the opening and closing tags for your `content` element, input the name of your class.
+4. Repeat the above steps for the `Description` field to the second `content` element, inputting the description for your class.
+
+#### Compiling the Localization
+
+You're almost ready to test your Race again! Just one thing first: We need to convert our `ModName.xml` into a `.loca` file.
+1. Open LSLib and navigate to the Localization Tab
+2. Under `Input file path`, copy and paste the location and filename of your `ModName.xml` file
+3. Under `Output file path`, do the same, but replace `.xml` with .loca`
+4. Hit Convert
+
+Note that this can all be done in the Community Library if you wish. You'll want to use `CL_Classes.xml` if it exists.
+
+Now you just need to package your Implementation Mod, and test again. You should see the text you'd expect to see!
 
 ## Abilities, Passives, and Spells
-We have our class, but what makes it stand out? What powers and resistances does it have? We need to set those up, so let's switch back to our Community Library branch. Navigate to `Public/CommunityLibrary/Stats/Generated/Data`. If you've checked out our guide to building a Race mod, you know this already, feel free to skip this section. The rest of you, let's take a look at the entry `1CL_MarchDead` in `CL_Passives.txt`:
+We have our class, and we can see what's going on, but what makes it stand out? What powers and resistances does it have? We need to set those up, so let's switch back to our Community Library branch. Navigate to `Public/CommunityLibrary/Stats/Generated/Data`. If you've checked out our guide to building a Race mod, you know this already, feel free to skip this section. The rest of you, let's take a look at the entry `1CL_MarchDead` in `CL_Passives.txt`:
 
 ### Passives
 ```
@@ -338,9 +374,6 @@ add equipment entry "OBJ_Backpack_CampSupplies"
 ```
 
 Overall, fairly simple stuff. It defines the initial loadout for the player, including the base weapon type, armor, scrolls, containers, and potions. Once you've defined your equipment, make sure to go back to your `ClassDescription` node and fill in the `ClassEquipment` attribute with your new equipment's entry name.
-
-## Localization
-// TODO
 
 ## Class Icons
 // TODO
