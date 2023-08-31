@@ -96,7 +96,22 @@ We can also add tags to the class, as you can see.
 Once you've finished making your class' ClassDescription node, we'll move on to Ability Distribution.
 
 ## Ability Distribution Presets
-// TODO
+The Ability Distribution Presets define the presets for a class' Attributes in Character Creation. Overall a fairly simple piece, an `AbilityDistributionPreset` node looks something like this:
+
+```
+                <node id="AbilityDistributionPreset">
+                    <attribute id="ClassUUID" type="guid" value="52296c38-fbb5-4e3a-a728-0420884ed152"/>
+                    <attribute id="Charisma" type="int32" value="8"/>
+                    <attribute id="Constitution" type="int32" value="15"/>
+                    <attribute id="Dexterity" type="int32" value="8"/>
+                    <attribute id="Intelligence" type="int32" value="8"/>
+                    <attribute id="Strength" type="int32" value="15"/>
+                    <attribute id="Wisdom" type="int32" value="15"/>
+                    <attribute id="UUID" type="guid" value="5cd2d546-d19c-4271-9f11-8577b25d51f2"/>
+                </node>
+```
+
+It's fairly self-descriptive, so I won't break down what each piece means. They key point here is that you need to reference your class, generate an ID for the preset, and assign base stat values for each of the listed attributes.
 
 ## Custom Equipment
 // TODO
