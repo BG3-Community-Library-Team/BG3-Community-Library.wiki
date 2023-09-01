@@ -33,7 +33,7 @@ An ancient rusting blade, It's been by your side for as long as you can remember
 
 ***Rarity:*** Uncommon
 
-The wearer adds 1 to their Constitution Saving Throw.
-
 ### Description
 You woke wearing this helmet, it feels familiar and under the visor you see the Initials M.M.
+
+The wearer adds 1 to their Constitution Saving Throw.
