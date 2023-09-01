@@ -22,6 +22,7 @@
 - Visual Resources
 
 **Subclass Compatibility Framework**
+   - [Supported Subclasses](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Subclass-Compatibility-Framework)
    - [Adding a Subclass to the Subclass Compatibility Framework](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Adding-a-Subclass-to-the-Subclass-Compatibility-Framework)
 
 **[Tutorials](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Tutorials)**
