@@ -12,6 +12,8 @@
    - [Target](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells-(Target))
 - [Passives](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Passives)
    - [Racial Passives](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Racial-Passives)
+   - [Class Passives](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Class-Passives)
+   - [Spell Passives](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spell-Passives)
    - [Utility Passives](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Utility-Passives)
 - [Statuses](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Statuses)
 - [Items](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included%E2%80%90Items)
