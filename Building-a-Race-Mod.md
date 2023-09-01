@@ -10,7 +10,8 @@ One of the easiest ways to get into modding is create a custom race. Whether you
 6. [Localization](#localization)
 7. [Racial Feats](#racial-feats)
 8. [Racial Progressions](#racial-progressions)
-9. [Custom Icons](#custom-icons)
+9. [Tags](#tags)
+10. [Custom Icons](#custom-icons)
 
 ## Getting Started
 There's a lot that goes into creating a custom race, but overall it's one of the easier things to do. This guide will go with the assumption that you're building this with the Community Library in mind. If you want to create a race, but don't want to include any parts of it in the community library, this guide will still be applicable, but you may need to make some modifications. You'll also want to skip the rest of this step and head straight to [File Layout](#file-layout).
