@@ -5,5 +5,5 @@ One of the key goals of the Community Library is to provide content for modders 
 - [Passives](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Passives)
 - [Statuses](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Statuses)
 - [Races](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Races)
-- Classes
+- [Classes](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Classes)
 - Visual Resources
