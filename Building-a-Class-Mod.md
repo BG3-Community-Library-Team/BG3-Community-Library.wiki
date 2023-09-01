@@ -384,6 +384,8 @@ Overall, fairly simple stuff. It defines the initial loadout for the player, inc
 By this point, you should have just about everything you need for your custom class. The next three sections are window-dressing - great to have, but not entirely needed for a 1.0 release. Still, let's keep on going. 
 
 ## Class Icons
+***Note:*** The ImprovedUI Mod has [recently updated and simplified the process of adding Custom icons](https://github.com/TheRealDjmr/BG3ImprovedUI/releases/tag/3.6.1). This part of the guide will be updated soon.
+
 So now you'd like a custom icon for your class. Give it a little visual flair so that it feels like it belongs in the game, instead of being a random skull. That's what this section is here for:
 
 If you don't have an icon in mind yet, that's fine. Come back to this step when you've got something you want. This guide won't walk you through the artistic creation of the icon, although you'll want to make sure of a few things:
