@@ -1,6 +1,8 @@
 # Skeleton
 **UUID**: `010abdd6-1ed3-41d0-8b95-a324f5dfb50c`
 
+***[Implementation](https://www.nexusmods.com/baldursgate3/mods/565/?tab=posts)***
+
 ## Abilities
 - [Skeleton Key](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells#skeleton-key)
 (**Level:** 1)
@@ -21,6 +23,8 @@
 
 # Shadar-Kai
 **UUID**: `27844147-3e0f-4b2e-8377-8d015b8384df`
+
+***[Implementation](https://www.nexusmods.com/baldursgate3/mods/1305)***
 
 ## Abilities
 - [Blessing of the Raven Queen](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells#raven-queens-blessing)
