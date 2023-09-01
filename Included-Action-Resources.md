@@ -10,3 +10,8 @@ Blessings are a special resource for the Shadar-Kai, who may use the Raven Queen
 `Spite`
 
 Spite is designed for the included Death Knight class, and is used as a resource for its abilities.
+
+## Hold (Death Knight)
+`DK_Hold`
+
+Resource used by the Death Knight to use a variant of Hold Person
