@@ -669,6 +669,114 @@ The above two nodes do the following:
 #### Applying the Progression
 All that's left to make this character playable is to go back to the beginning. In `Races.lsx`, where we defined the race, we need to go take a look at our race's `ProgressionTableUUID`. Here, we'll want to copy/paste our `TableUUID` from our Progressions nodes. Once that's done, we can repack the mod, then jump in with a fully-featured custom race!
 
+## Tags
+Everything currently looks great in Character Creation, but if you started a game with the character and looked at your Character Sheet, you might have noticed a couple issues: 
+
+1. Your Race doesn't show up at all
+2. There are no tags outside of the Baldurian tag.
+
+This could be an issue. After all, Tags are where the majority of the game's content becomes available. Dialog paths and interactions rely heavily on what tags the player has available to them. These are typically saved as `.lsf` files, so you'll need to make sure you compile yours with LSLib once you're done setting them up. But first, let's set up a tag:
+
+1. Navigate to `CommunityLibrary/Public/CommunityLibrary/`.
+2. Create a `Tags` folder.
+3. Generate a UUID and copy it.
+4. Within the `Tags` folder, create an `.lsx` file, and paste your UUID as the filename.
+
+Now, let's open our Tag up, and paste in some Boilerplate:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="0" build="58" />
+  <region id="Tags">
+
+  </region>
+</save>
+```
+### Anatomy of a Tag
+Great, now that we have that, we're ready to take a look at the contents of a tag file:
+
+```
+    <node id="Tags">
+      <attribute id="Description" type="LSString" value="|Shadar-Kai|" />
+      <attribute id="DisplayDescription" type="TranslatedString" handle="h38c61b04g98b8g4cc4g8cfcga1b205b26d13" version="1" />
+      <attribute id="DisplayName" type="TranslatedString" handle="h976d56ddgba92g413agbd32gd85dd2551d8f" version="2" />
+      <attribute id="Icon" type="FixedString" value="" />
+      <attribute id="Name" type="FixedString" value="CL_ShadarKai" />
+      <attribute id="UUID" type="guid" value="18e053a8-3887-4ffa-1593-128e7285a4e4" />
+      <children>
+        <node id="Categories">
+          <children>
+            <node id="Category">
+              <attribute id="Name" type="LSString" value="Code" />
+            </node>
+            <node id="Category">
+              <attribute id="Name" type="LSString" value="Dialog" />
+            </node>
+            <node id="Category">
+              <attribute id="Name" type="LSString" value="Race" />
+            </node>
+            <node id="Category">
+              <attribute id="Name" type="LSString" value="PlayerRace" />
+            </node>
+            <node id="Category">
+              <attribute id="Name" type="LSString" value="CharacterSheet" />
+            </node>
+          </children>
+        </node>
+      </children>
+    </node>
+```
+
+Here, we can see that a tag is made up of small amount of attributes, and has multiple categories it can be a part of. This tag in particular is setting up the tag containing the race's name and description.
+- **Description**: This will be a string, sometimes formatted with a pipe symbol. It should be representative of your Tag's purpose.
+- **DisplayDescription**: This is a localization handle corresponding to the desired description of the race. Typically this will be shorter than the description shown in Character Creation, but you can reuse the handle used for your race if you'd like.
+- **DisplayName**: Like the above, this is a localization handle corresponding to the name of your race.
+- **Icon**: For a race, this will typically be blank.
+- **Name**: This is the internal string reference to your Tag.
+- **UUID**: This is an ID for your tag. However, this is not how you'll reference the tag in other files - you'll instead want to use its Filename, which is a different UUID.
+
+In addition to the above fields, there's also a significant amount of Categories listed in this example, under the Children element. These all define where the tag can be expected to be used.
+
+Once you've created your tag, compile it into a .lsf file using LSLib.
+
+#### Using the Tag
+Now that we have our tag, let's go into our `Races.lsx` file. Under your Race node's `children` element, paste the following, changing the value to the filename of your tag:
+```xml
+            <node id="Tags">
+              <attribute id="Object" type="guid" value="18e053a8-3887-4ffa-9315-8e188572e4a4"/>
+            </node>
+```
+
+While you're here, copy your Race's UUID. You'll need it for the next step.
+
+#### Ensuring the Tags reach the Root Template correctly
+Now we're going to take another look at your Root Templates. Whichever Root Templates you've added that have a `Race` field, you'll want to open and perform these actions on:
+
+1. Take every two sets of two characters from the last two sections of your Race's UUID, and flip them around. As an example:
+```
+27844147-3e0f-4b2e-8377-8d015b8384df
+```
+becomes 
+
+```
+27844147-3e0f-4b2e-7783-018d835bdf84
+```
+2. Paste the value you came up with into the value field of your Race Attribute.
+3. Paste the following into your Template's `children` element, replacing the guid value with your tag's filename:
+```xml
+            <node id="Tags">
+              <children>
+                <node id="Tag">
+                  <attribute id="Object" type="guid" value="18e053a8-3887-4ffa-1593-128e7285a4e4" />
+                </node>
+              </children>
+            </node>
+
+```
+
+Again, be sure to do this for EVERY Root Template you've defined for your Race. Once you've done this, you're pretty much finished with the mod, unless...
+
 ## Custom Icons
 Now that you've got everything set up, there's one thing that might be bothering you.
 
