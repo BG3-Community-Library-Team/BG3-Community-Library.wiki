@@ -227,3 +227,63 @@ The target also gains the ability sacrifice the spell's effects to blast nearby 
 
 ---
 
+# Weakness to Fire
+`CL_Target_WeaknessToFire`
+
+***2nd-level transmutation***
+
+**Cost:** Bonus Action
+
+**Duration:** instantaneous
+
+**Range:** 18m radius
+
+**Tags:** somatic
+
+---
+
+## Description
+A creature that you can see within range glimmers with a red light. For the duration of the spell, they are vulnerable to Fire damage.
+
+---
+
+# Weakness to Cold
+`CL_Target_WeaknessToFrost`
+
+***2nd-level transmutation***
+
+**Cost:** Bonus Action
+
+**Duration:** instantaneous
+
+**Range:** 18m radius
+
+**Tags:** somatic
+
+---
+
+## Description
+A creature that you can see within range glimmers with a blue light. For the duration of the spell, they are vulnerable to Cold damage.
+
+---
+
+# Weakness to Electricity
+`CL_Target_WeaknessToElectricity`
+
+***2nd-level transmutation***
+
+**Cost:** Bonus Action
+
+**Duration:** instantaneous
+
+**Range:** 18m radius
+
+**Tags:** somatic
+
+---
+
+## Description
+A creature that you can see within range glimmers with a purple light. For the duration of the spell, they are vulnerable to Electric damage.
+
+---
+
