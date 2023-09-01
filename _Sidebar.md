@@ -12,6 +12,7 @@
    - [Target](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells-(Target))
 - [Passives](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Passives)
 - [Statuses](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Statuses)
+- [Items](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Items)
 - [Races](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Races)
 - [Classes](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Classes)
 - Visual Resources
