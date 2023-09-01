@@ -779,6 +779,9 @@ becomes
 Again, be sure to do this for EVERY Root Template you've defined for your Race. Once you've done this, you're pretty much finished with the mod, unless...
 
 ## Custom Icons
+***Note:*** The ImprovedUI Mod has [recently updated and simplified the process of adding Custom icons](https://github.com/TheRealDjmr/BG3ImprovedUI/releases/tag/3.6.1). This part of the guide will be updated soon.
+
+
 Now that you've got everything set up, there's one thing that might be bothering you.
 
 ![Default Race Icon](https://i.imgur.com/0adxZvx.jpg)
