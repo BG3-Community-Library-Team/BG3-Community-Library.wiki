@@ -7,7 +7,7 @@
 [**Included Content**](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Content)
 - [Action Resources](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Action-Resources)
 - [Spells](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells)
-   - [Shout](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells-(Shout)]
+   - [Shout](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells-(Shout))
 - [Passives](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Passives)
 - [Statuses](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Statuses)
 - [Races](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Races)
