@@ -27,6 +27,8 @@ These are useful tutorials I've seen elsewhere. They cover a variety of topics, 
 
 ***[Modding a Custom Class in 10 Minutes or Less](https://www.reddit.com/r/BaldursGate3/comments/jb7xs3/modding_a_custom_class_in_10_minutes_or_less/)*** by [Synyster328](https://www.reddit.com/user/Synyster328) - A quick walk-through on creating a custom class
 
+***[How to get a Custom Race to display in the Character Sheed](https://docs.google.com/document/d/1FFHEDkozNb4k0afzUVUssyjSSfFjjLPdM7kgOAttB_I/edit)
+
 ## External Resources
 
 ***[Developer Resource - Object List - Items Characters Traders](https://www.nexusmods.com/baldursgate3/mods/1303)*** by [Liareth](https://www.nexusmods.com/baldursgate3/users/21928689) - A list of objects (items, characters, traders) in an easy to parse (visually, and by code) format.
