@@ -27,7 +27,7 @@ These are useful tutorials I've seen elsewhere. They cover a variety of topics, 
 
 ***[Modding a Custom Class in 10 Minutes or Less](https://www.reddit.com/r/BaldursGate3/comments/jb7xs3/modding_a_custom_class_in_10_minutes_or_less/)*** by [Synyster328](https://www.reddit.com/user/Synyster328) - A quick walk-through on creating a custom class
 
-***[How to get a Custom Race to display in the Character Sheet](https://docs.google.com/document/d/1FFHEDkozNb4k0afzUVUssyjSSfFjjLPdM7kgOAttB_I/edit)***
+***[How to get a Custom Race to display in the Character Sheet](https://docs.google.com/document/d/1FFHEDkozNb4k0afzUVUssyjSSfFjjLPdM7kgOAttB_I/edit)*** by Jo (aka Val) and DhampirDamsel - Written prior to Early Release, it still seems like a valuable resource, especially in getting custom tags to work.
 
 ## External Resources
 
