@@ -11,6 +11,8 @@
    - [Shout](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells-(Shout))
    - [Target](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells-(Target))
 - [Passives](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Passives)
+   - [Racial Passives](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Racial-Passives)
+   - [Utility Passives](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Utility-Passives)
 - [Statuses](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Statuses)
 - [Items](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included%E2%80%90Items)
 - [Races](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Races)
