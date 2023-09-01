@@ -29,6 +29,7 @@ An ancient rusting blade, It's been by your side for as long as you can remember
 # Armor
 
 ## Ancient Helmet
+`DK_StarterHelmet`
 
 ***Rarity:*** Uncommon
 
