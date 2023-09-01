@@ -5,6 +5,7 @@
 - [Using Content from the Library](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Using-Community-Library-Content)
 
 [**Included Content**](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Content)
+- [Sample Projects](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Sample-Projects)
 - [Action Resources](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Action-Resources)
 - [Spells](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells)
    - [Racial Abilities](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells-(Racial))
