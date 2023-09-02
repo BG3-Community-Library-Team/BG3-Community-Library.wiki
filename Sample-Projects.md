@@ -5,3 +5,4 @@ You may have seen the term "Implementation Mod" thrown around in the tutorials. 
 
 ## Sample Project List
 - [Shadar-Kai](https://github.com/BG3-Community-Library-Team/Shadar-Kai) by NellsRelo
+- [Playable Skeletons](https://github.com/BG3-Community-Library-Team/Playable-Skeletons) by NellsRelo
