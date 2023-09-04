@@ -5,7 +5,7 @@ Many mods for Baldur's Gate 3 are being uploaded on GitHub, and it's easy to see
 First, let's dive into the key concept that Github, and more specifically, Git, is design to solve: Version Control. Version Control is a way of managing different versions of your code, allowing you to quickly roll back to older versions of your code when something goes wrong. It also allows you to work on multiple parts of your mod at once, without worrying about one set of features breaking things when you want to test something. In a nutshell, Version Control keeps track of every change you make, storing it in a way that allows you to go back and forth, without risking losing hours or even days of hard work if something goes wrong. There are a few different types of version control, but one of the most common ones you'll see these days, and the one used by several BG3 Modders, is Git.
 
 ## Getting Started
-Git is primarily handled via a Command Line Interface, though there are desktop and IDE GUIs for using it. This guide will walk you through using it from the Command Line - once you're comfortable with the concepts I explain here, feel free to explore these if you prefer.
+Git is primarily handled via a Command Line Interface, though there are desktop and IDE GUIs for using it. This guide will walk you through using it from the Command Line - once you're comfortable with the concepts I explain here, feel free to explore these if you prefer. Install and/or prepare the tools below, and then we'll get into some of the ideas behind Git.
 
 ## Tools
 - ***[Git](https://git-scm.com/downloads/):*** If you're modding on a Mac or Linux machine, chances are, you already have this. If you're on Windows, you'll need to install Git
@@ -45,8 +45,24 @@ In this section, we'll guide you through the process of Creating, **Forking**, a
 To put it simply, a Repository, often shortened to "Repo," is a location in which your code managed by git is stored. When you tell Git to manage a specific folder, that folder becomes a Repository of the information held within it. Every change that you save to Git is stored locally, tracked, and easily-accessible to you at any time. But before we can make use of these benefits, we need to *tell* Git that we want to track our folder. So let's get started:
 
 ### Initializing a Repository from the Command Line
+What we want to do right now is to create a folder, and then have it's contents be tracked by Git. So let's get started!
 
-### Cloning/Forking
+1. Navigate to your `Documents` folder
+2. Create a new folder, name it `Git Guide`.
+3. In your newly created folder, create another folder titled `Initializing a Git Repo`
+4. Enter your new folder, and open your Command Line Interface:
+   - Windows: Right click in the folder contents part of the window, and select `Git Bash here`
+   - Mac/Linux: Control-click the folder in the path bar, and select `Open in Terminal`
+5. Type in `git init`
+
+You should see the following message:
+> Initialized empty Git repository in FILEPATH HERE
+
+If you have the OS option to show hidden files enabled, you will also see that there's a new `.git` folder in your folder
+
+Congratulations, you've created your first Git Repository! It's a little bit empty right now, but soon we'll show you how to make use of it. First, let's look at another option: Cloning a Repo.
+
+### Cloning
 
 ## Branch Management
 
