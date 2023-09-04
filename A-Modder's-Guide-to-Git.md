@@ -37,9 +37,13 @@ GitHub is essentially a Cloud Storage service, but instead of backing up valuabl
 
 Now that we understand what Git and GitHub are, let's dive into how to use them together.
 
-## Making a New Repository
+## Working With Repositories
+In this section, we'll guide you through the process of Creating, **Forking**, and **Cloning** Repositories. Some of these terms you might not understand just yet - that's okay. By the end of this section, it will be much more clear.
 
 ### What is a Repository?
+To put it simply, a Repository, often shortened to "Repo," is a location in which your code managed by git is stored. When you tell Git to manage a specific folder, that folder becomes a Repository of the information held within it. Every change that you save to Git is stored locally, tracked, and easily-accessible to you at any time. But before we can make use of these benefits, we need to *tell* Git that we want to track our folder. So let's get started:
+
+### Initializing a Repository from the Command Line
 
 ### Cloning/Forking
 
