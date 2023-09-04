@@ -51,7 +51,7 @@ To put it simply, a Repository, often shortened to "Repo," is a location in whic
 
 ### Adding
 
-### Commiting
+### Committing
 
 ### Pushing
 
