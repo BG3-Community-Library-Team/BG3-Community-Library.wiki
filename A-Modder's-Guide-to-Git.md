@@ -29,13 +29,29 @@ The Workflow of using Git can be explained in three steps:
 We'll go further into the bolded topics later in this guide.
 
 ### GitHub
+Having repositories is great, but without a central online location to store your repositories, the benefits are limited - you can't access your repository from other devices, collaboration gets messy, as you have to rely on sharing your files via USB, Disc, Email, or some other file transfer method. None of these are ideal. 
 
+Enter GitHub.
+
+GitHub is essentially a Cloud Storage service, but instead of backing up valuable photos and videos, it's aimed specifically at Git Repositories. Using Git, you can **clone** an existing project, **push** your changes, and **pull** the changes made by others. You can even create your own projects. It's made to be as seamless as possible.
+
+Now that we understand what Git and GitHub are, let's dive into how to use them together.
 
 ## Making a New Repository
 
-## Cloning/Forking
+### What is a Repository?
+
+### Cloning/Forking
 
 ## Branch Management
+
+### Adding
+
+### Commiting
+
+### Pushing
+
+### Fetching and Pulling 
 
 ## Issue Tracking
 
