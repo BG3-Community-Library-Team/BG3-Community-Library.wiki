@@ -10,6 +10,7 @@ Git is primarily handled via a Command Line Interface, though there are desktop 
 ## Tools
 - ***[Git](https://git-scm.com/downloads/):*** If you're modding on a Mac or Linux machine, chances are, you already have this. If you're on Windows, you'll need to install Git
 - ***[A Github Account](https://github.com/):*** We'll be explaining Git through the lens of GitHub, one of the more commonly seen Git Repository sites, and the one used most often by BG3 Modders.
+- ***A Text Editor:*** I recommend using [VSCode](https://code.visualstudio.com/) for modding, however [Notepad++](https://notepad-plus-plus.org/) and even just plain Notepad work fine.
 
 ## The Difference between Git and GitHub
 You may be wondering, "Git? GitHub? Isn't it all the same thing?" They go hand-in-hand, but are two separate things. Let's go over what these two tools are, and then we'll get into how to use them together.
