@@ -11,7 +11,25 @@ Git is primarily handled via a Command Line Interface, though there are desktop 
 - ***[Git](https://git-scm.com/downloads/):*** If you're modding on a Mac or Linux machine, chances are, you already have this. If you're on Windows, you'll need to install Git
 - ***[A Github Account](https://github.com/):*** We'll be explaining Git through the lens of GitHub, one of the more commonly seen Git Repository sites, and the one used most often by BG3 Modders.
 
-## Git? GitHub? What's the difference?
+## The Difference between Git and GitHub
+You may be wondering, "Git? GitHub? Isn't it all the same thing?" They go hand-in-hand, but are two separate things. Let's go over what these two tools are, and then we'll get into how to use them together.
+
+### Git
+Before we get into what Git is, let's look at the [official description](https://git-scm.com/) from their site:
+> Git is a [free and open source](https://git-scm.com/about/free-and-open-source) distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
+
+Okay, truthfully, that's not especially descriptive for the average modder who hasn't worked with Git before. And for those of us that have worked with it, whether in our careers or in our hobbies, the knowledge of it really amounts to "This is what is used." At the end of the day, it's a Version Control System which keeps track of your changes based on snapshots of your existing code. It's primarily used via a Command-Line Interface - `Command Prompt` or `Power Shell` for Windows users, `Terminal` for Mac & Linux users. It's designed in a way that  makes it difficult to permanently lose data - as long as the repository exists, you have a way to retrieve different versions of your code, on and offline. 
+
+The Workflow of using Git can be explained in three steps:
+
+1. You modify files in your **Local Repository**.
+2. Out of all the files you've modified, you add just the files you want to have stored as part of the snapshot of your codebase.
+3. You perform a **commit**, storing a snapshot of your modified codebase into a database held within your Local Repository.
+
+We'll go further into the bolded topics later in this guide.
+
+### GitHub
+
 
 ## Making a New Repository
 
