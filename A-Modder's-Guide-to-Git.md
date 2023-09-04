@@ -63,6 +63,32 @@ If you have the OS option to show hidden files enabled, you will also see that t
 Congratulations, you've created your first Git Repository! It's a little bit empty right now, but soon we'll show you how to make use of it. First, let's look at another option: Cloning a Repo.
 
 ### Cloning
+We've already created our own local repository, but what if we want to work with an existing Repo instead? This is where Github comes in. Follow [this link](https://github.com/BG3-Community-Library-Team/Sample-Template). It'll take you to our Sample Mod Template. Let's take a minute to look at the GitHub UI. Feel free skip forward until the [Cloning The Repo](#cloning-the-repo) section if you want.
+
+#### The GitHub UI: Header
+// TODO: Add Image
+The first thing to pay attention to here is the Header. At the top of the screen, you'll see the author & name of the Repository, in this case, "BG3-Community-Library-Team" and "Sample-Template." Beneath that, we can see a few sections, `Code`, `Issues`, `Pull requests`, `Security`, `Insights`, and `Settings.` What are these tabs for?
+
+- ***Code:*** This is the default section. It will show a section containing the code in your Repository, what **branches** are available, an "About" section, and the Readme file, if any.
+- ***Issues:*** This tab will open up a new page, showcasing any issues or feature requests that may exist.
+- ***Pull requests:*** Similarly to Issues, this opens up a new page, showcasing any **Pull Requests**, which are contributions to your mod, either from other modders, or from your own separate branches.
+- ***Security:*** This page shows the security policies set for the Repository.
+- ***Insights:*** This won't be important for most, but for data nerds, it'll be an interesting place to check out statistics about your Repository.
+- ***Settings:*** This details the settings available for your Repository
+
+#### GitHub UI: Actions
+// TODO: Add Image
+
+#### GitHub UI: Contents
+// TODO: Add Image
+
+#### GitHub UI: Sidebar
+// TODO: Add Image
+
+#### GitHub UI: Readme
+// TODO: Add Image
+
+#### Cloning The Repo
 
 ## Branch Management
 
