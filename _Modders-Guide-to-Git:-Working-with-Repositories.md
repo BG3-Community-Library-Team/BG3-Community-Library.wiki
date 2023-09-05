@@ -27,7 +27,12 @@ We've already created our own local repository, but what if we want to work with
 
 If you'd like to take a moment to get familiar with the GitHub UI, click this button:
 
-[![Check Out - Getting Familiar with GitHub](https://img.shields.io/badge/Check_Out-Getting_Familiar_with_GitHub-orange?style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Getting-Familiar-with-GitHub)
+
+
+<div style="text-align:center">
+
+[![Image](https://img.shields.io/badge/Check_Out-Getting_Familiar_with_GitHub-orange?style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Getting-Familiar-with-GitHub)
+</div>
 
 ### Cloning The Repo
 Now that we understand how to initialize a Repo, let's take a look at cloning a repo from GitHub. First, let's make sure we have git open:
@@ -51,5 +56,5 @@ By this point, we understand the difference between Git and GitHub. We've learne
 ---
 
 
-[![Previous - The Difference Between Git and GitHub](https://img.shields.io/badge/Previous-The_Difference_Between_Git_and_GitHub-blue?style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-The-Difference-Between-Git-and-GitHub)
- [![Next - Branch Management](https://img.shields.io/static/v1?label=Next&message=Branch+Management&color=2ea44f&style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Branch-Management)
+[<img align="left" src="https://img.shields.io/badge/Previous-The_Difference_Between_Git_and_GitHub-blue?style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-The-Difference-Between-Git-and-GitHub)
+ [<img align="right" src="https://img.shields.io/static/v1?label=Next&message=Branch+Management&color=2ea44f&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Branch-Management)
