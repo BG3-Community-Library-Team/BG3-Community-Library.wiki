@@ -62,6 +62,26 @@ Now you'll see this:
 
 [TODO: Insert Image Here]
 
+Yet another new section has appeared in our status: Changes not staged for **commit**. Files in this section are files that Git is already tracking, but changes have been made to them. In short, Untracked files are files that Git can see, but are not stored in Git. Files with changes that aren't staged for commit *are* already stored in Git, but Git sees that they have been changed. So how do we go about getting our new file tracked, and our modifications stored?
+
+### Git Add
+In the prompts we see above after inputting `git status`, Git told us a useful piece of information: `use "git add <file>..." to update what will be committed`. `git add` is a fairly self-explanatory command, but let's take a look at how to use it. First, we'll add our changes to `Readme.md`:
+
+1. In the command line, input `git add Readme.md`.
+2. Input `git status` again.
+
+We'll now see the "Changes not staged for commit" section has changed to "Changes to be committed". Readme.md is now green instead of Red. What happens if we do the same for "Test.txt", and input `git status` again?
+
+[TODO: Insert Image Here]
+
+`Test.txt` is now inside the "Changes to be committed" section, and is also green.
+
+At this point, let's checkout our `my-new-feature` branch if we aren't already on it - you'll notice that our changes are carrying over - `my-new-feature` is currently identical to our `main` branch, and so Git will let you do this. Typically, you'd want to do this before making any changes. If the branch already had changes, you may be faced with an error about files being overwritten instead, but right now, we don't need to worry about that. Our changes are currently staged for inclusion in git, but they're not in yet, are they? First, we need to perform a `git commit`.
+
+### Git Commit
+
+## Recap
+
 ### Pushing
 
 ### Fetching and Pulling 
