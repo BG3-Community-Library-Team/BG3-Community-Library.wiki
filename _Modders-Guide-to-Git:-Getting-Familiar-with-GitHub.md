@@ -13,6 +13,7 @@ The first thing to pay attention to here is the Header. At the top of the screen
 - ***Insights:*** This won't be important for most, but for data nerds, it'll be an interesting place to check out statistics about your Repository.
 - ***Settings:*** This details the settings available for your Repository
 
+---
 ### GitHub UI: Actions
 ![Image shows the Actions bar on GitHub, specifically the buttons titled "Edit Pins," "Watch," "Fork," and "Star."](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/GitHub%20Actions.PNG)
 
@@ -23,6 +24,7 @@ Here you'll see a few actions: `Watch`, `Fork`, and `Star`. The `Edit Pins` butt
 - ***Fork:*** This effectively duplicates the Repository under your account - useful when you want to use the Sample Template as a basis for your own mod, or if you want to contribute to another project. More on Forks in a bit.
 - ***Star:*** Starring a Repository is kind of like bookmarking it, and shows support for the Repo.
 
+---
 ### GitHub UI: Contents
 ![Image shows the Contents section of the Code tab on GitHub - specifically the Branch Selector, the "Go to file," "Add file," and "Code" buttons, and the Contents of the currently selected branch.](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/GitHub%20Contents.PNG)
 
@@ -40,15 +42,19 @@ The Contents section is the main part of the page you'll typically see. This has
 
 - ***Contents:*** Finally, below the Commits header, you can see and navigate through all the files and folders in the repository, be they Code, Images, or even just Readmes.
 
-### GitHub UI: Sidebar
-![Image shows the Sidebar of a GitHub Repository](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/GitHub%20Sidebar.PNG)
-
-The Sidebar shows useful details about the Repository - A link to a readme and the current license of the project, a link to activity statistics for the project, the amount of stars, watches, and forks, and a link to the latest Release of the project.
-
+---
 ### GitHub UI: Readme
 ![Image shows the ReadMe of the Sample-Template Project on GitHub](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/GitHub%20ReadMe.PNG)
 
 Finally, we have the Readme. In any Repository, you'll often find a file called `Readme.MD` (Note: `MD` means `MarkDown`, a type of syntax that GitHub supports, which makes it easy to format text for display online). This section of the UI auto-loads the Readme file, so anyone can, at a glance, get an idea of how to use the project.
+
+---
+### GitHub UI: Sidebar
+<img align="right" src="https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/GitHub%20Sidebar.PNG" alt="Image shows the sidebar of a GitHub Project">
+
+The Sidebar shows useful details about the Repository - A link to a readme and the current license of the project, if any, a link to the list of commits for the project, the amount of stars, watches, and forks, and a link to the latest Release of the project. You may have noticed that many of these are easy to find across the rest of the UI, but they're all placed here for ease-of-use. Whether you're using GitHub for your own project, or viewing another person's project, this is one of the key areas to pay attention to.
+
+The link to the latest release will bring you to a new page, with links to the  source code, as well as any attached files. There may also be a "Packages" section beneath Releases, but in the case of BG3 modding, this section will typically not be used.
 
 ---
 
