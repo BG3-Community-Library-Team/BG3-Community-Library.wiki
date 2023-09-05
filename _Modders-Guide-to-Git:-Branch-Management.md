@@ -5,7 +5,7 @@ Now that we've gotten our feet wet, let's find out how to perform some of the ke
 From the beginning, we've talked about how Git takes a Snapshot of your codebase, and stores them in a local database. Branches are, effectively the place where these snapshots are stored. Any git repository can have countless branches, or it can have just one.
 
 ## Common Branch Actions
-So what can you do with a branch? Well, when using Git, there are 6 actions you'll typically perform: **Checking Out**, **Adding**, **Committing**, **Pushing**, **Fetching**, & **Pulling**. In this section, we'll go over what each of these mean, and have you practice performing the action.
+So what can you do with a branch? Well, when using Git, there are 6 actions you'll typically perform: **Checking Out**, **Adding**, **Committing**, **Pushing**, **Fetching**, & **Pulling**. In this section, we'll go over what the first three of these mean, and have you practice performing the action.
 
 ### Checking out
 We now know that a branch is part of a database. So how do we retrieve it? Git has a simple command, `git checkout BRANCHNAME`. If you type this into the command line while in a Git Repository, it will check if a branch with a name matching the input Branch Name exists, and if so, change the state of your local Repository to match the state of the branch you've checked out.
@@ -79,8 +79,27 @@ We'll now see the "Changes not staged for commit" section has changed to "Change
 At this point, let's checkout our `my-new-feature` branch if we aren't already on it - you'll notice that our changes are carrying over - `my-new-feature` is currently identical to our `main` branch, and so Git will let you do this. Typically, you'd want to do this before making any changes. If the branch already had changes, you may be faced with an error about files being overwritten instead, but right now, we don't need to worry about that. Our changes are currently staged for inclusion in git, but they're not in yet, are they? First, we need to perform a `git commit`.
 
 ### Git Commit
+You've seen this word thrown around quite a bit earlier. Now you finally get to learn what it means: When we submit our changes to git, we're making a commit. This commit is the snapshot of our code mentioned throughout the guide as the core focus of Git. Whenever we want git to know about our changes, we use the command `git commit` after staging our files via `git add`. Now, this has been a massive amount of information to process, so feel free to take a minute to let yourself connect the dots between all these concepts. When you're ready, let's make a commit ourselves.
+
+1. In the command line, input `git commit`
+
+You'll be faced with this:
+
+[TODO: Insert Image Here]
+
+This is probably the most challenging part of using Git. The default command line text editor it uses is called `vim`. Vim is powerful, fully-featured, and the exact opposite of user friendly, so I'll walk you through what to do here:
+
+1. Press the letter `i`.
+2. Type in a short, descriptive name of your changes.
+3. Hit enter twice.
+4. Type in a list of descriptions of your changes, using hyphens(-) as bullet points.
+5. Press the `Esc` key.
+6. Hold the Shift key and press `Z` twice.
+
+You'll see information in your command line about 2 files being changed, some insertions, maybe some deletion. Congratulations! Your changes are now stored in Git. While this guide won't go into much detail, if you wanted to make a new commit that, for example, deleted our `Test.txt` file, you would simply delete the file, use `git add Test.txt`, and then use `git commit`. Even though the file is being deleted, `git add` adds the change itself.
 
 ## Recap
+In this section, you learned about branches in Git, how to change branches and create new ones. You also learned how to check the status of a branch, and add and commit new files and changed files to Git. In the next section, we'll look at Remote interactions - Fetching, Pulling, and Pushing.
 
 ### Pushing
 
