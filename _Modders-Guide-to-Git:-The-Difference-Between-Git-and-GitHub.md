@@ -23,3 +23,7 @@ Enter GitHub.
 GitHub is essentially a Cloud Storage service, but instead of backing up valuable photos and videos, it's aimed specifically at Git Repositories. Using Git, you can **clone** an existing project, **push** your changes, and **pull** the changes made by others. You can even create your own projects. It's made to be as seamless as possible.
 
 Now that we understand what Git and GitHub are, let's dive into how to use them together.
+
+---
+
+[![Previous - Getting Started](https://img.shields.io/static/v1?label=Previous&message=Getting+Started&color=blue&style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/A-Modder's-Guide-to-Git)  [![Next - Working with Repositories](https://img.shields.io/static/v1?label=Next&message=Working+with+Repositories&color=2ea44f&style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Working-with-Repositories)
