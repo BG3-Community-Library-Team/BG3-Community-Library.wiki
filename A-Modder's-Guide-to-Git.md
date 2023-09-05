@@ -30,7 +30,7 @@ The Workflow of using Git can be explained in three steps:
 We'll go further into the bolded topics later in this guide.
 
 ### GitHub
-Having repositories is great, but without a central online location to store your repositories, the benefits are limited - you can't access your repository from other devices, collaboration gets messy, as you have to rely on sharing your files via USB, Disc, Email, or some other file transfer method. None of these are ideal. 
+Having repositories is great, but without a central online location to store your repositories, the benefits are limited - you can't access your repository from other devices, it's more difficult to show what you're doing if you need help, collaboration gets messy, as you have to rely on sharing your files via USB, Disc, Email, or some other file transfer method. None of these are ideal. 
 
 Enter GitHub.
 
@@ -77,7 +77,12 @@ The first thing to pay attention to here is the Header. At the top of the screen
 - ***Settings:*** This details the settings available for your Repository
 
 #### GitHub UI: Actions
-// TODO: Add Image
+Here you'll see a few actions: `Watch`, `Fork`, and `Star`. The `Edit Pins` button appears only on your own uploaded Repositories.
+
+- ***Edit Pins:*** This allows you to pin the Repository to your GitHub profile, either publicly or privately, to make it easier to access the Repo.
+- ***Watch:*** Let's you keep an eye on the Repository, tracking updates on your GitHub homepage.
+- ***Fork:*** This effectively duplicates the Repository under your account - useful when you want to use the Sample Template as a basis for your own mod, or if you want to contribute to another project. More on Forks in a bit.
+- ***Star:*** Starring a Repository is kind of like bookmarking it, and shows support for the Repo.
 
 #### GitHub UI: Contents
 // TODO: Add Image
