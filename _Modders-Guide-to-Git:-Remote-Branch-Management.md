@@ -2,6 +2,9 @@
 By this point, you've learned the basics of Git. You can manage a local Branch in your Repository, , make changes, and get them stored in Git. Now it's time to bridge your knowledge of GitHub with your knowledge of Managing Branches. Let's get started!
 
 ## Remote Actions
+In this section, we'll cover the **Fetch**, **Pull**, and **Push** actions, as well as how to fork a mod.
+
+### Forking
 
 ### Pushing
 
