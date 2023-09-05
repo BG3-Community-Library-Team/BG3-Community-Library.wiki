@@ -66,6 +66,8 @@ Congratulations, you've created your first Git Repository! It's a little bit emp
 We've already created our own local repository, but what if we want to work with an existing Repo instead? This is where Github comes in. Follow [this link](https://github.com/BG3-Community-Library-Team/Sample-Template). It'll take you to our Sample Mod Template. Let's take a minute to look at the GitHub UI. Feel free skip forward until the [Cloning The Repo](#cloning-the-repo) section if you want.
 
 #### The GitHub UI: Header
+![GitHub UI: Header - Shows the Tab bar for GitHub, specifically the tabs titled "Code," "Issues," "Pull Requests," "Security," "Insights," and "Settings"](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/GitHub%20Header.PNG)
+
 The first thing to pay attention to here is the Header. At the top of the screen, you'll see the author & name of the Repository, in this case, "BG3-Community-Library-Team" and "Sample-Template." Beneath that, we can see a few sections, `Code`, `Issues`, `Pull requests`, `Security`, `Insights`, and `Settings.` What are these tabs for?
 
 - ***Code:*** This is the default section. It will show a section containing the code in your Repository, what **branches** are available, an "About" section, and the Readme file, if any.
@@ -76,6 +78,8 @@ The first thing to pay attention to here is the Header. At the top of the screen
 - ***Settings:*** This details the settings available for your Repository
 
 #### GitHub UI: Actions
+![Image shows the Actions bar on GitHub, specifically the buttons titled "Edit Pins," "Watch," "Fork," and "Star."](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/GitHub%20Actions.PNG)
+
 Here you'll see a few actions: `Watch`, `Fork`, and `Star`. The `Edit Pins` button appears only on your own uploaded Repositories.
 
 - ***Edit Pins:*** This allows you to pin the Repository to your GitHub profile, either publicly or privately, to make it easier to access the Repo.
@@ -84,6 +88,8 @@ Here you'll see a few actions: `Watch`, `Fork`, and `Star`. The `Edit Pins` butt
 - ***Star:*** Starring a Repository is kind of like bookmarking it, and shows support for the Repo.
 
 #### GitHub UI: Contents
+![Image shows the Contents section of the Code tab on GitHub - specifically the Branch Selector, the "Go to file," "Add file," and "Code" buttons, and the Contents of the currently selected branch.](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/GitHub%20Contents.PNG)
+
 The Contents section is the main part of the page you'll typically see. This has several components to it: The **Branch** Selector, a list of branches and tags, the `Go to file`, `Add File`, and `Code` buttons, a banner showing the latest **commit**, as well as the list of latest commits, and then a view of all the files within currently selected branch of the Repository.
 
 - ***Branch Selector:*** We haven't discussed Branches directly yet, but we've seen the idea of them earlier in the article. As mentioned when talking about Version Control and Git, the idea is that you save snapshots of your code in a database to easily retrieve later. Branches themselves are snapshots of your code at a certain point. You can have multiple branches at a time, with different additions and subtractions your codebase as a whole. `main` is typically the default branch, and if other branches exist, you'll be able to see what the codebase looks like in those branches by selecting a different Branch from the selector
@@ -99,9 +105,13 @@ The Contents section is the main part of the page you'll typically see. This has
 - ***Contents:*** Finally, below the Commits header, you can see and navigate through all the files and folders in the repository, be they Code, Images, or even just Readmes.
 
 #### GitHub UI: Sidebar
+![Image shows the Sidebar of a GitHub Repository](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/GitHub%20Sidebar.PNG)
+
 The Sidebar shows useful details about the Repository - A link to a readme and the current license of the project, a link to activity statistics for the project, the amount of stars, watches, and forks, and a link to the latest Release of the project.
 
 #### GitHub UI: Readme
+![Image shows the ReadMe of the Sample-Template Project on GitHub](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/GitHub%20ReadMe.PNG)
+
 Finally, we have the Readme. In any Repository, you'll often find a file called `Readme.MD` (Note: `MD` means `MarkDown`, a type of syntax that GitHub supports, which makes it easy to format text for display online). This section of the UI auto-loads the Readme file, so anyone can, at a glance, get an idea of how to use the project.
 
 #### Cloning The Repo
@@ -118,9 +128,12 @@ git clone git@github.com:BG3-Community-Library-Team/BG3-Community-Library.git
 The console will display some progress text, and you should have a new folder, "Sample-Template." Now, let's use the console to bring Git into the folder:
 1. Type in Git `cd Sample-Template`, and hit Enter
 
-You'll now see the that you're in a repo. Input `get branch` to see what branch you're on - it should return with `* main`.
+You'll now see the that you're in a repo. Input `get branch` to see what branch you're on - it should respond with `* main`.
+
+#### Recap
 
 ## Branch Management
+
 
 ### Adding
 
