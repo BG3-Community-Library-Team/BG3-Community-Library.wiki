@@ -66,7 +66,6 @@ Congratulations, you've created your first Git Repository! It's a little bit emp
 We've already created our own local repository, but what if we want to work with an existing Repo instead? This is where Github comes in. Follow [this link](https://github.com/BG3-Community-Library-Team/Sample-Template). It'll take you to our Sample Mod Template. Let's take a minute to look at the GitHub UI. Feel free skip forward until the [Cloning The Repo](#cloning-the-repo) section if you want.
 
 #### The GitHub UI: Header
-// TODO: Add Image
 The first thing to pay attention to here is the Header. At the top of the screen, you'll see the author & name of the Repository, in this case, "BG3-Community-Library-Team" and "Sample-Template." Beneath that, we can see a few sections, `Code`, `Issues`, `Pull requests`, `Security`, `Insights`, and `Settings.` What are these tabs for?
 
 - ***Code:*** This is the default section. It will show a section containing the code in your Repository, what **branches** are available, an "About" section, and the Readme file, if any.
@@ -106,6 +105,20 @@ The Sidebar shows useful details about the Repository - A link to a readme and t
 Finally, we have the Readme. In any Repository, you'll often find a file called `Readme.MD` (Note: `MD` means `MarkDown`, a type of syntax that GitHub supports, which makes it easy to format text for display online). This section of the UI auto-loads the Readme file, so anyone can, at a glance, get an idea of how to use the project.
 
 #### Cloning The Repo
+Now that we understand how to initialize a Repo, let's take a look at cloning a repo from GitHub. First, let's make sure we have git open:
+
+1. In your file manager, navigate to the "Git Guide" folder we created earlier, and open Git here.
+2. Switch to your web browser, and navigate to the Sample Template link from the beginning of this section.
+3. Click on the Green `Code` button, and copy the URL-like line in the middle of the dropdown.
+4. Switching back to Git, enter in `git clone`, followed by a space, and then the link you just copied, then hit Enter. It will look something like this:
+```bash
+git clone git@github.com:BG3-Community-Library-Team/BG3-Community-Library.git
+```
+
+The console will display some progress text, and you should have a new folder, "Sample-Template." Now, let's use the console to bring Git into the folder:
+1. Type in Git `cd Sample-Template`, and hit Enter
+
+You'll now see the that you're in a repo. Input `get branch` to see what branch you're on - it should return with `* main`.
 
 ## Branch Management
 
