@@ -89,14 +89,14 @@ You'll be faced with this:
 
 This is probably the most challenging part of using Git. The default command line text editor it uses is called `vim`. Vim is powerful, fully-featured, and the exact opposite of user friendly, so I'll walk you through what to do here:
 
+<img align="right" alt="The VIM interface shown when using the git commit command, after following the above steps" src="https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/git%20commit%202.PNG">
+
 1. Press the letter `i`.
 2. Type in a short, descriptive name of your changes.
 3. Hit enter twice.
 4. Type in a list of descriptions of your changes, using hyphens(-) as bullet points.
 5. Press the `Esc` key.
 6. Hold the Shift key and press `Z` twice.
-
-![The VIM interface shown when using the git commit command, after following the above steps](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/git%20commit%202.PNG)
 
 You'll see information in your command line about 2 files being changed, some insertions, maybe some deletion. Congratulations! Your changes are now stored in Git. While this guide won't go into much detail, if you wanted to make a new commit that, for example, deleted our `Test.txt` file, you would simply delete the file, use `git add Test.txt`, and then use `git commit`. Even though the file is being deleted, `git add` adds the change itself.
 
