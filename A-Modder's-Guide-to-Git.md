@@ -85,7 +85,19 @@ Here you'll see a few actions: `Watch`, `Fork`, and `Star`. The `Edit Pins` butt
 - ***Star:*** Starring a Repository is kind of like bookmarking it, and shows support for the Repo.
 
 #### GitHub UI: Contents
-// TODO: Add Image
+The Contents section is the main part of the page you'll typically see. This has several components to it: The **Branch** Selector, a list of branches and tags, the `Go to file`, `Add File`, and `Code` buttons, a banner showing the latest **commit**, as well as the list of latest commits, and then a view of all the files within currently selected branch of the Repository.
+
+- ***Branch Selector:*** We haven't discussed Branches directly yet, but we've seen the idea of them earlier in the article. As mentioned when talking about Version Control and Git, the idea is that you save snapshots of your code in a database to easily retrieve later. Branches themselves are snapshots of your code at a certain point. You can have multiple branches at a time, with different additions and subtractions your codebase as a whole. `main` is typically the default branch, and if other branches exist, you'll be able to see what the codebase looks like in those branches by selecting a different Branch from the selector
+
+- ***Go to file:*** The Go to File button opens up a new page in your Repository, allowing you to search for specific files throughout the Repository and all its branches.
+
+- ***Add file:*** This button gives you the option to create a brand new file, or upload files from your computer. Typically, you won't need or even want to use this, as Gitbash, which we installed earlier, is much easier to work with.
+
+- ***Code:*** This green button opens up a dropdown, giving you the ability to **Clone** the repository(more on that in a minute), open with GitHub's Dekstop Application, or download it as a `.zip` file. Typically, you'll just use it to clone the repo or to get what's called the **remote**: that URL in the center of the dropdown. There's different sections for HTTPS, SSH, and GitHub CLI. For this guide's purposes, we'll stick with the SSH section.
+
+- ***Commits:*** Beneath the section we just talked about it a header, displaying the username of the last person to make a chane, a description of what was changed, and a "# commits" link that will allow you to see the complete change history of the Branch.
+
+- ***Contents:*** Finally, below the Commits header, you can see and navigate through all the files and folders in the repository, be they Code, Images, or even just Readmes.
 
 #### GitHub UI: Sidebar
 // TODO: Add Image
