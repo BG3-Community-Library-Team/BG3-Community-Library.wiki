@@ -50,7 +50,7 @@ The console will display some progress text, and you should have a new folder, "
 
 You'll now see the that you're in a repo. Input `get branch` to see what branch you're on - it should respond with `* main`.
 
-#### Recap
+## Recap
 By this point, we understand the difference between Git and GitHub. We've learned what Version Control is, and how Git's focus is to take and store snapshots of a codebase. We've familiarized ourselves with the GitHub UI, installed Git, learned how to create a Repository from Scratch, and learned how to clone down an existing Repository. Next, we'll cover topics relating to Branches: What a branch is, how to create a snapshot of your code, and switch away to a different Branch. How to upload and download from GitHub using Version Control.
 
 ---
