@@ -7,7 +7,12 @@ In this section, we'll cover the **Fetch**, **Pull**, and **Push** actions, as w
 ### Forking
 We'll start this part of the guide off by forking Sample-Template. Previously, we've cloned it down, and made our own branches, but now we need to figure out how to get things to and from GitHub. To start us off, we'll go to the [Sample-Template](https://github.com/BG3-Community-Library-Team/Sample-Template) GitHub Project, and fork it down.
 
-1. On the Sample-Template GitHub page, 
+1. On the Sample-Template GitHub page, hit the "Fork" button.
+2. On the Form that appears, hit "Create Fork."
+
+So, we've "Forked" the Sample-Template, but what does that even mean? You've probably heard the phrase, "A fork in the road." One path diverging into two. That's the idea between forking in Git. By forking the Sample-Template Repo, you've created our own Repository on GitHub, based on a specific branch of Sample-Template. You have the option to import future changes to the original Repository into your forked one, that won't happen by default - you are steering the wheel of this version.
+
+Now, in your file manager, delete the Sample-Template folder you have, and in your Git Guide folder, clone down your Forked version of Sample-Template. Make a new branch, then change some files, add or delete things, go wild. Finally add and commit your changes. Now you're prepared for the next step: Pushing.
 
 ### Pushing
 
