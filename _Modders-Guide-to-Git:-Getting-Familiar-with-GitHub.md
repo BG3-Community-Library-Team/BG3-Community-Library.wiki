@@ -57,5 +57,7 @@ The Sidebar shows useful details about the Repository - A link to a readme and t
 The link to the latest release will bring you to a new page, with links to the  source code, as well as any attached files. There may also be a "Packages" section beneath Releases, but in the case of BG3 modding, this section will typically not be used.
 
 ---
+<p align="center">
 
-[![Back To - Working with Repositories](https://img.shields.io/badge/Back_To-Working_with_Repositories-orange?style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Working-with-Repositories)
+[<img src="https://img.shields.io/badge/Back_To-Working_with_Repositories-orange?style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Working-with-Repositories)
+</p>
