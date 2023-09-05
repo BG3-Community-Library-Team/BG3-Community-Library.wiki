@@ -52,4 +52,4 @@ By this point, we understand the difference between Git and GitHub. We've learne
 
 
 [![Previous - The Difference Between Git and GitHub](https://img.shields.io/badge/Previous-The_Difference_Between_Git_and_GitHub-blue?style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-The-Difference-Between-Git-and-GitHub)
- [![Check Out - Getting Familiar with GitHub](https://img.shields.io/badge/Check_Out-Getting_Familiar_with_GitHub-orange?style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Getting-Familiar-with-GitHub) [![Next - Branch Management](https://img.shields.io/static/v1?label=Next&message=Branch+Management&color=2ea44f&style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Branch-Management)
+ [![Next - Branch Management](https://img.shields.io/static/v1?label=Next&message=Branch+Management&color=2ea44f&style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Branch-Management)
