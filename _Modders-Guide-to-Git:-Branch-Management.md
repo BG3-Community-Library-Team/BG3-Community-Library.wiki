@@ -50,7 +50,7 @@ What we just did was check for the status of our current branch. If no files hav
 
 This time, you'll see something like this:
 
-[TODO: Insert Image Here]
+![An image of the output of the git status command, showing a new Untracked Files section containing the Test Text file that was added in the above steps](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/git%20status%202.PNG)
 
 Similar to what we had before, but we can see a new section, "Untracked  files," containing our brand new `Test.txt` file. So what's an Untracked File? Well, we know that Git tracks changes to our codebase in Branches, but what if we haven't submitted any changes to our Branch? Those changes won't be tracked by Git. Those files need to first be **Added**, and then **Committed**. But what if instead of making a new file, we changed one? 
 
@@ -60,7 +60,7 @@ Similar to what we had before, but we can see a new section, "Untracked  files,"
 
 Now you'll see this:
 
-[TODO: Insert Image Here]
+![An image of the output of the git status command, showing a new "Changes not staged for commit" section referencing Readme.md](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/git%20status%203.PNG)
 
 Yet another new section has appeared in our status: Changes not staged for **commit**. Files in this section are files that Git is already tracking, but changes have been made to them. In short, Untracked files are files that Git can see, but are not stored in Git. Files with changes that aren't staged for commit *are* already stored in Git, but Git sees that they have been changed. So how do we go about getting our new file tracked, and our modifications stored?
 
@@ -72,7 +72,7 @@ In the prompts we see above after inputting `git status`, Git told us a useful p
 
 We'll now see the "Changes not staged for commit" section has changed to "Changes to be committed". Readme.md is now green instead of Red. What happens if we do the same for "Test.txt", and input `git status` again?
 
-[TODO: Insert Image Here]
+![The output of the Git Status command, with all changes ready to be comitted](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/git%20status%204.PNG)
 
 `Test.txt` is now inside the "Changes to be committed" section, and is also green.
 
@@ -85,7 +85,7 @@ You've seen this word thrown around quite a bit earlier. Now you finally get to 
 
 You'll be faced with this:
 
-[TODO: Insert Image Here]
+![The VIM interface shown when using the git commit command](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/git%20commit.PNG)
 
 This is probably the most challenging part of using Git. The default command line text editor it uses is called `vim`. Vim is powerful, fully-featured, and the exact opposite of user friendly, so I'll walk you through what to do here:
 
@@ -95,6 +95,8 @@ This is probably the most challenging part of using Git. The default command lin
 4. Type in a list of descriptions of your changes, using hyphens(-) as bullet points.
 5. Press the `Esc` key.
 6. Hold the Shift key and press `Z` twice.
+
+![The VIM interface shown when using the git commit command, after following the above steps](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/blob/main/WikiRes/Git/img/git%20commit%202.PNG)
 
 You'll see information in your command line about 2 files being changed, some insertions, maybe some deletion. Congratulations! Your changes are now stored in Git. While this guide won't go into much detail, if you wanted to make a new commit that, for example, deleted our `Test.txt` file, you would simply delete the file, use `git add Test.txt`, and then use `git commit`. Even though the file is being deleted, `git add` adds the change itself.
 
