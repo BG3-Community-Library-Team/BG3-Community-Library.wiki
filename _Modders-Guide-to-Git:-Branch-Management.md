@@ -26,9 +26,8 @@ Now we've got three branches: The default `main` branch, our `my-new-feature` br
 
 Feel free to practice making more branches and swapping between them if you like, then we'll move on to Adding our changes to a branch.
 
-### Adding
-
-### Committing
+### Adding & Committing
+Now we want to add files to our branch. To do this, we'll need to understand two commands: Adding and Committing.
 
 ### Pushing
 
