@@ -14,4 +14,4 @@ Git is primarily handled via a Command Line Interface, though there are desktop 
 
 ---
 
-[![Next - The Difference Between Git and GitHub](https://img.shields.io/badge/Next-The_Difference_Between_Git_and_GitHub-2ea44f?style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-The-Difference-Between-Git-and-GitHub)
+<img align="right" src="https://img.shields.io/badge/Next-The_Difference_Between_Git_and_GitHub-2ea44f?style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-The-Difference-Between-Git-and-GitHub)
