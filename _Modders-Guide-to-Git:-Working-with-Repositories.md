@@ -25,6 +25,10 @@ Congratulations, you've created your first Git Repository! It's a little bit emp
 ## Cloning
 We've already created our own local repository, but what if we want to work with an existing Repo instead? This is where Github comes in. Follow [this link](https://github.com/BG3-Community-Library-Team/Sample-Template). It'll take you to our Sample Mod Template. 
 
+If you'd like to take a moment to get familiar with the GitHub UI, click this button:
+
+[![Check Out - Getting Familiar with GitHub](https://img.shields.io/badge/Check_Out-Getting_Familiar_with_GitHub-orange?style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Getting-Familiar-with-GitHub)
+
 ### Cloning The Repo
 Now that we understand how to initialize a Repo, let's take a look at cloning a repo from GitHub. First, let's make sure we have git open:
 
