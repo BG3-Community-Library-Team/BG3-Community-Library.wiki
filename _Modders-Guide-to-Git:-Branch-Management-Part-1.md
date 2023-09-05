@@ -27,7 +27,40 @@ Now we've got three branches: The default `main` branch, our `my-new-feature` br
 Feel free to practice making more branches and swapping between them if you like, then we'll move on to Adding our changes to a branch.
 
 ### Adding & Committing
-Now we want to add files to our branch. To do this, we'll need to understand two commands: Adding and Committing.
+Now we want to add files to our branch. To do this, we'll need to understand how to do two things: Adding files and Committing changes. 
+
+#### Git Status
+Before I go into the idea behind these actions, I'm going to introduce you to a new command: `git status`. 
+
+1. Input `git status` into your command line and press Enter
+
+You'll be greeted with the following:
+```bash
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+```
+
+What we just did was check for the status of our current branch. If no files have been added, modified, or removed, this is the message we'll get. Let's take a look at what happens when we add a file.
+
+1. Create a text file in our root `Sample-Template` folder, `Test.txt`.
+2. Open it up and type a bunch of random characters (or let your cat step on your keyboard), then save the file.
+3. In your command line, enter `git status`
+
+This time, you'll see something like this:
+
+[TODO: Insert Image Here]
+
+Similar to what we had before, but we can see a new section, "Untracked  files," containing our brand new `Test.txt` file. So what's an Untracked File? Well, we know that Git tracks changes to our codebase in Branches, but what if we haven't submitted any changes to our Branch? Those changes won't be tracked by Git. Those files need to first be **Added**, and then **Committed**. But what if instead of making a new file, we changed one? 
+
+1. Open up Readme.md using your preferred Text Editor/IDE
+2. Make a change somewhere in the file - add text or delete a section.
+3. In your command line, enter `git status`
+
+Now you'll see this:
+
+[TODO: Insert Image Here]
 
 ### Pushing
 
