@@ -100,10 +100,10 @@ The Contents section is the main part of the page you'll typically see. This has
 - ***Contents:*** Finally, below the Commits header, you can see and navigate through all the files and folders in the repository, be they Code, Images, or even just Readmes.
 
 #### GitHub UI: Sidebar
-// TODO: Add Image
+The Sidebar shows useful details about the Repository - A link to a readme and the current license of the project, a link to activity statistics for the project, the amount of stars, watches, and forks, and a link to the latest Release of the project.
 
 #### GitHub UI: Readme
-// TODO: Add Image
+Finally, we have the Readme. In any Repository, you'll often find a file called `Readme.MD` (Note: `MD` means `MarkDown`, a type of syntax that GitHub supports, which makes it easy to format text for display online). This section of the UI auto-loads the Readme file, so anyone can, at a glance, get an idea of how to use the project.
 
 #### Cloning The Repo
 
