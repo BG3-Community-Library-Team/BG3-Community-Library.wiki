@@ -26,4 +26,4 @@ Now that we understand what Git and GitHub are, let's dive into how to use them 
 
 ---
 
-[![Previous - Getting Started](https://img.shields.io/static/v1?label=Previous&message=Getting+Started&color=blue&style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/A-Modder's-Guide-to-Git)  [![Next - Working with Repositories](https://img.shields.io/static/v1?label=Next&message=Working+with+Repositories&color=2ea44f&style=for-the-badge)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Working-with-Repositories)
+[<img align="left" src="https://img.shields.io/static/v1?label=Previous&message=Getting+Started&color=blue&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/A-Modder's-Guide-to-Git)  [<img align="right" src="https://img.shields.io/static/v1?label=Next&message=Working+with+Repositories&color=2ea44f&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Working-with-Repositories)
