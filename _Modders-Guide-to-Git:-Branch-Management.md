@@ -101,16 +101,6 @@ You'll see information in your command line about 2 files being changed, some in
 ## Recap
 In this section, you learned about branches in Git, how to change branches and create new ones. You also learned how to check the status of a branch, and add and commit new files and changed files to Git. In the next section, we'll look at Remote interactions - Fetching, Pulling, and Pushing.
 
-### Pushing
-
-### Fetching and Pulling 
-
-## Issue Tracking
-
-## Pull Requests
-
-## Recap
-
 ---
 
-[<img align="left" src="https://img.shields.io/badge/Previous-Working_With_repositories-blue?style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Working-with-Repositories)<img align="right" src="https://img.shields.io/badge/End-grey?style=for-the-badge">
+[<img align="left" src="https://img.shields.io/badge/Previous-Working_With_repositories-blue?style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Working-with-Repositories) [<img align="right" src="https://img.shields.io/static/v1?label=Next&message=Remote+Branch+Management&color=2ea44f&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Remote-Branch-Management)
