@@ -1,10 +1,10 @@
-## Working With Repositories
+# Working With Repositories
 In this section, we'll guide you through the process of Creating, **Forking**, and **Cloning** Repositories. Some of these terms you might not understand just yet - that's okay. By the end of this section, it will be much more clear.
 
-### What is a Repository?
+## What is a Repository?
 To put it simply, a Repository, often shortened to "Repo," is a location in which your code managed by git is stored. When you tell Git to manage a specific folder, that folder becomes a Repository of the information held within it. Every change that you save to Git is stored locally, tracked, and easily-accessible to you at any time. But before we can make use of these benefits, we need to *tell* Git that we want to track our folder. So let's get started:
 
-### Initializing a Repository from the Command Line
+## Initializing a Repository from the Command Line
 What we want to do right now is to create a folder, and then have it's contents be tracked by Git. So let's get started!
 
 1. Navigate to your `Documents` folder
@@ -22,7 +22,7 @@ If you have the OS option to show hidden files enabled, you will also see that t
 
 Congratulations, you've created your first Git Repository! It's a little bit empty right now, but soon we'll show you how to make use of it. First, let's look at another option: Cloning a Repo.
 
-### Cloning
+## Cloning
 We've already created our own local repository, but what if we want to work with an existing Repo instead? This is where Github comes in. Follow [this link](https://github.com/BG3-Community-Library-Team/Sample-Template). It'll take you to our Sample Mod Template. Let's take a minute to look at the GitHub UI. Feel free skip forward until the [Cloning The Repo](#cloning-the-repo) section if you want.
 
 #### The GitHub UI: Header
@@ -74,7 +74,7 @@ The Sidebar shows useful details about the Repository - A link to a readme and t
 
 Finally, we have the Readme. In any Repository, you'll often find a file called `Readme.MD` (Note: `MD` means `MarkDown`, a type of syntax that GitHub supports, which makes it easy to format text for display online). This section of the UI auto-loads the Readme file, so anyone can, at a glance, get an idea of how to use the project.
 
-#### Cloning The Repo
+### Cloning The Repo
 Now that we understand how to initialize a Repo, let's take a look at cloning a repo from GitHub. First, let's make sure we have git open:
 
 1. In your file manager, navigate to the "Git Guide" folder we created earlier, and open Git here.
