@@ -10,7 +10,7 @@ Many mods for Baldur's Gate 3 are being uploaded on GitHub, and it's easy to see
    - Repositories
    - Initializing a Repository
    - Cloning a Repository
-   - [Getting Familiar with GitHub](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Getting-Familiar-with-GitHub)
+   - [Getting Familiar with GitHub](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Getting-Familiar-with-GitHub) (Optional)
 - [Branch Management](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Branch-Management)
    - Branches
    - Checking Out/Creating a Branch
