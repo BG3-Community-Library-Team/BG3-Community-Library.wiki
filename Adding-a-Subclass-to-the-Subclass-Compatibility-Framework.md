@@ -1,3 +1,5 @@
+_(This page is deprecated, and will be removed in a future release of the Community Library. It has been moved to [this location](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/Adding-a-Subclass-to-the-Subclass-Compatibility-Framework))_
+
 # Adding Subclass Compatibility
 
 ## Getting Started
