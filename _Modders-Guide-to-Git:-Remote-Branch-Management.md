@@ -60,4 +60,4 @@ Now, navigate to your Fork on GitHub, and you'll see a banner saying that recent
 
 ---
 
-[<img align="left" src="https://img.shields.io/badge/Previous-Branch_Management-blue?style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Branch-Management)<img align="right" src="https://img.shields.io/badge/End-grey?style=for-the-badge">
+[<img align="left" src="https://img.shields.io/badge/Previous-Branch_Management-blue?style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Branch-Management) [<img align="right" src="https://img.shields.io/static/v1?label=Next&message=Project+Management&color=2ea44f&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Project-Management)
