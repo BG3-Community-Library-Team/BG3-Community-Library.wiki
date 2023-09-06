@@ -52,11 +52,8 @@ Now, let's break this down.
 
 Now, navigate to your Fork on GitHub, and you'll see a banner saying that recent changes have been made. If you select the branch selector, you'll see your branch there. Click on it, and you can confirm the changes you made have made their way to the remote repository.
 
-## Issue Tracking
-
-## Pull Requests
-
 ## Recap
+In this section, we learned how to Fork a Repo. We also learned how to add SSH keys to our GitHub account, and Fetch, Pull, and Push to and from our Remote Repository. All that's left now is to learn how to make Pull Requests, and make use of Issue Tracking.
 
 ---
 
