@@ -50,11 +50,12 @@ Now, let's break this down.
 - `origin` is the default title of our remote repository. A local repository can push to multiple remote repositories, referred to as `remotes`. Right now, we're only concerned with our fork, which, since we've cloned from our fork, is `origin`, as far as Git is aware.
 - `BRANCHNAME` must be defined, or Git still won't understand where to put this branch.
 
-Now, navigate to your Fork on GitHub, and you'll see a banner saying that recent changes have been made. If you select the branch selector, you'll see your branch there. Click on it, and you can confirm the changes you made have made their way to the remote repository.
+Now, navigate to your Fork on GitHub, and you'll see a banner saying that recent changes have been made. If you click on this, GitHub will give you the option of creating a Pull Request. If you instead select the branch selector, you'll see your branch there. Click on it, and you can confirm the changes you made have made their way to the remote repository.
+
 
 ## Recap
-In this section, we learned how to Fork a Repo. We also learned how to add SSH keys to our GitHub account, and Fetch, Pull, and Push to and from our Remote Repository. All that's left now is to learn how to make Pull Requests, and make use of Issue Tracking.
+In this section, we learned how to Fork a Repo. We also learned how to add SSH keys to our GitHub account, and Fetch, Pull, and Push to and from our Remote Repository.
 
 ---
 
-[<img align="left" src="https://img.shields.io/badge/Previous-Branch_Management-blue?style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Branch-Management) [<img align="right" src="https://img.shields.io/static/v1?label=Next&message=Project+Management&color=2ea44f&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Project-Management)
+[<img align="left" src="https://img.shields.io/badge/Previous-Branch_Management-blue?style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Branch-Management) <img align="right" src="https://img.shields.io/badge/End-grey?style=for-the-badge">
