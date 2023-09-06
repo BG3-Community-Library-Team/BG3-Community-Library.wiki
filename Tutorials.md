@@ -31,6 +31,10 @@ These are useful tutorials I've seen elsewhere. They cover a variety of topics, 
 
 ***[Reset Modsettings file](https://docs.google.com/document/d/1GTgQtHP2CToXI2QWPg2VaQs7YRNQhV0JyTT6Ea4S52Y/edit)*** by Maze and DefinitiveToast - 
 
+## Community Library Resources
+
+***[Sample Template](https://github.com/BG3-Community-Library-Team/Sample-Template)*** - A Basic Mod Template, for starting from scratch. 
+
 ## External Resources
 
 ***[Developer Resource - Object List - Items Characters Traders](https://www.nexusmods.com/baldursgate3/mods/1303)*** by [Liareth](https://www.nexusmods.com/baldursgate3/users/21928689) - A list of objects (items, characters, traders) in an easy to parse (visually, and by code) format.
