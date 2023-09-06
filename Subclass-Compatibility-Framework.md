@@ -1,3 +1,5 @@
+_(This page is deprecated, and will be removed in a future release of the Community Library. It has been moved to [this location](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/Supported-Mods))_
+
 # Subclass Compatibility Framework
 The Subclass Compatibility Framework is the way that the Community Library provides compatibility between many of the currently released Subclass Mods.
 
