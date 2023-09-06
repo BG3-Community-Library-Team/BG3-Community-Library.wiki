@@ -29,6 +29,8 @@ These are useful tutorials I've seen elsewhere. They cover a variety of topics, 
 
 ***[How to get a Custom Race to display in the Character Sheet](https://docs.google.com/document/d/1FFHEDkozNb4k0afzUVUssyjSSfFjjLPdM7kgOAttB_I/edit)*** by Jo (aka Val) and DhampirDamsel - Written prior to Early Release, it still seems like a valuable resource, especially in getting custom tags to work.
 
+***[Reset Modsettings file](https://docs.google.com/document/d/1GTgQtHP2CToXI2QWPg2VaQs7YRNQhV0JyTT6Ea4S52Y/edit)*** by Maze and DefinitiveToast - 
+
 ## External Resources
 
 ***[Developer Resource - Object List - Items Characters Traders](https://www.nexusmods.com/baldursgate3/mods/1303)*** by [Liareth](https://www.nexusmods.com/baldursgate3/users/21928689) - A list of objects (items, characters, traders) in an easy to parse (visually, and by code) format.
