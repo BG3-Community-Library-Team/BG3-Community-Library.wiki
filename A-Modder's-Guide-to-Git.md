@@ -20,9 +20,6 @@ Many mods for Baldur's Gate 3 are being uploaded on GitHub, and it's easy to see
    - SSH Keys
    - Fetching and Pulling Changes
    - Pushing Changes
-- [Project Management](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Project-Management) (Optional, Unfinished)
-   - Pull Requests
-   - Issue Tracking
 
 ## What is Version Control?
 First, let's dive into the key concept that Github, and more specifically, Git, is design to solve: Version Control. Version Control is a way of managing different versions of your code, allowing you to quickly roll back to older versions of your code when something goes wrong. It also allows you to work on multiple parts of your mod at once, without worrying about one set of features breaking things when you want to test something. In a nutshell, Version Control keeps track of every change you make, storing it in a way that allows you to go back and forth, without risking losing hours or even days of hard work if something goes wrong. There are a few different types of version control, but one of the most common ones you'll see these days, and the one used by several BG3 Modders, is Git.
