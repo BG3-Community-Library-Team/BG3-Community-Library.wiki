@@ -20,7 +20,7 @@ Many mods for Baldur's Gate 3 are being uploaded on GitHub, and it's easy to see
    - SSH Keys
    - Fetching and Pulling Changes
    - Pushing Changes
-- [Project Management](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Project-Management)
+- [Project Management](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Project-Management) (Optional, Unfinished)
    - Pull Requests
    - Issue Tracking
 
