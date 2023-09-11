@@ -92,15 +92,6 @@ Detects the Pact Tag given to a character, and returns the relevant PACT_BLADE v
 
 ---
 
-### `CL_RemovePactStatus`
-***Introuced:*** Unreleased, targeted for 2.0.4.3
-
-***Parameters:*** `entity` - Target character.
-
-Removes the Pact Status and its relevant tag from a given Character.
-
----
-
 ### `CL_RemoveAnyStatus`
 ***Introduced:*** Unreleased, targeted for 2.0.4.3
 
@@ -112,6 +103,15 @@ Removes the Pact Status and its relevant tag from a given Character.
 ***Example Usage:***
 -   `data "SpellProperties" "CL_RemoveAnyStatus(SELF, {'CL_CHILLED', 'CL_STATUS_BRAVERY'})"`
 Removes the `CL_CHILLED` and `CL_STATUS_BRAVERY` statuses from the caster of the Spell
+
+---
+
+### `CL_RemovePactStatus`
+***Introuced:*** Unreleased, targeted for 2.0.4.3
+
+***Parameters:*** `entity` - Target character.
+
+Removes the Pact Status and its relevant tag from a given Character.
 
 ---
 
