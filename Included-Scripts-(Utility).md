@@ -1,4 +1,5 @@
-## Helpers
+## Utility
+These functions assist in performing specific actions.
 
 ### `CL_ApplyEquipmentPactStatus`
 ***Introduced:*** Unreleased, targeted for 2.0.4.3
