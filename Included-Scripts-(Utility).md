@@ -1,8 +1,14 @@
 ## Utility
 These functions assist in performing specific actions.
+---
 
 ### `CL_ApplyEquipmentPactStatus`
+
+***Deprecated, see `[CL_ApplyEquipmentPactStatus_v2](#CL_ApplyEquipmentPactStatus_v2)***
+
 ***Introduced:*** Unreleased, targeted for 2.0.4.3
+
+***Removed:*** 2.0.5.0
 
 ***Parameters***: 
 
@@ -16,6 +22,24 @@ Applies the specific Pact Status to the weapon in the specified position.
 Example uses:
 -   `CL_ApplyEquipmentPactStatus(mainHand, 'CL_PACT_BLADE_WIS', 100, -1)`
 Applies CL_PACT_BLADE_WIS to the Main Hand Weapon Indefinitely, 100% chance.
+
+---
+
+### `CL_ApplyEquipmentPactStatus_v2`
+
+***Introduced:*** Unreleased, targeted for 2.0.4.3
+
+***Parameters***: 
+
+- `weapon` - `mainHand`, `offHand`, `rangedMainHand`, `rangedOffHand`. Defaults to `mainHand`
+- `chance` - Optional. Percentage, 0-100. Defaults to `100`.
+- `duration` - Optional. Number, indicated amount of rounds for effect to be active. Defaults to `-1` (Indefinite)
+
+Applies the specific Pact Status to the weapon in the specified position, based on a Pact Attribute Tag present on `context.Source`.
+
+Example uses:
+-   `CL_ApplyEquipmentPactStatus(mainHand, 100, -1)`
+Applies the relevant PACT_BLADE status variant to the Main Hand Weapon Indefinitely, 100% chance.
 
 ---
 
@@ -59,10 +83,28 @@ Applies CL_STATUS_BRAVERY(100% chance) and CL_STATUS_LESSER_WARD(55% chance) to 
 
 ---
 
+### `CL_GetPactTagStatus`
+***Introuced:*** Unreleased, targeted for 2.0.4.3
+
+***Parameters:*** `entity` - Target character.
+
+Detects the Pact Tag given to a character, and returns the relevant PACT_BLADE variant status as a string.
+
+---
+
+### `CL_RemovePactStatus`
+***Introuced:*** Unreleased, targeted for 2.0.4.3
+
+***Parameters:*** `entity` - Target character.
+
+Removes the Pact Status and its relevant tag from a given Character.
+
+---
+
 ### `CL_RemoveAnyStatus`
 ***Introduced:*** Unreleased, targeted for 2.0.4.3
 
-***Parameters***: 
+***Parameters:*** 
 
 - `entity` - Optional. Defaults to context.Source
 - `statuses` - Required. List of String IDs for specific statuses.
@@ -70,4 +112,15 @@ Applies CL_STATUS_BRAVERY(100% chance) and CL_STATUS_LESSER_WARD(55% chance) to 
 ***Example Usage:***
 -   `data "SpellProperties" "CL_RemoveAnyStatus(SELF, {'CL_CHILLED', 'CL_STATUS_BRAVERY'})"`
 Removes the `CL_CHILLED` and `CL_STATUS_BRAVERY` statuses from the caster of the Spell
+
 ---
+
+### `CL_SummonPactWeapon`
+***Introuced:*** Unreleased, targeted for 2.0.4.3
+
+***Parameters:***
+
+- `guid` - UUID of Specific Weapon being summoned
+- `permanent`- pass-through of `Permanent` from the original `SummonInInventory()` call
+
+Wrapper function for `SummonInInventory` to automatically retrieve the pact tag status and apply it to the summoned weapon.
