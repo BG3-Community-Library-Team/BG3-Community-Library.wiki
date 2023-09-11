@@ -8,9 +8,9 @@ These functions assist in performing specific actions.
 
 ***Deprecated, see `[CL_ApplyEquipmentPactStatus_v2](#CL_ApplyEquipmentPactStatus_v2)***
 
-***Introduced:*** Unreleased, targeted for 2.0.4.3
+***Introduced:*** 2.0.4.3
 
-***Removed:*** 2.0.5.0
+***Removed:*** (Not yet) 2.0.6.0
 
 ***Parameters***: 
 
@@ -29,7 +29,7 @@ Applies CL_PACT_BLADE_WIS to the Main Hand Weapon Indefinitely, 100% chance.
 
 ### `CL_ApplyEquipmentPactStatus_v2`
 
-***Introduced:*** Unreleased, targeted for 2.0.4.3
+***Introduced:*** 2.0.4.3
 
 ***Parameters***: 
 
@@ -46,7 +46,7 @@ Applies the relevant PACT_BLADE status variant to the Main Hand Weapon Indefinit
 ---
 
 ### `CL_ApplyEquipmentStatusBulk`
-***Introduced:*** Unreleased, targeted for 2.0.4.3
+***Introduced:*** 2.0.4.3
 
 ***Parameters***: 
 
@@ -66,7 +66,7 @@ Applies CL_CHILLED to the Main Hand Weapon Indefinitely, 100% chance. Applies CL
 ---
 
 ### `CL_ApplyStatusBulk`
-***Introduced:*** Unreleased, targeted for 2.0.4.3
+***Introduced:*** 2.0.4.3
 
 ***Parameters***: 
 
@@ -86,7 +86,7 @@ Applies CL_STATUS_BRAVERY(100% chance) and CL_STATUS_LESSER_WARD(55% chance) to 
 ---
 
 ### `CL_GetPactTagStatus`
-***Introuced:*** Unreleased, targeted for 2.0.4.3
+***Introuced:*** 2.0.4.3
 
 ***Parameters:*** `entity` - Target character.
 
@@ -95,7 +95,7 @@ Detects the Pact Tag given to a character, and returns the relevant PACT_BLADE v
 ---
 
 ### `CL_RemoveAnyStatus`
-***Introduced:*** Unreleased, targeted for 2.0.4.3
+***Introduced:*** 2.0.4.3
 
 ***Parameters:*** 
 
@@ -109,7 +109,7 @@ Removes the `CL_CHILLED` and `CL_STATUS_BRAVERY` statuses from the caster of the
 ---
 
 ### `CL_RemovePactStatus`
-***Introuced:*** Unreleased, targeted for 2.0.4.3
+***Introuced:*** 2.0.4.3
 
 ***Parameters:*** `entity` - Target character.
 
