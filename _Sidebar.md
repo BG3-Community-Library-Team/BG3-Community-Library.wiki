@@ -21,6 +21,7 @@
 - [Races](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Races)
 - [Classes](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Classes)
 - [Scripts](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Scripts)
+   - [Conditional](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Scripts-(Conditional))
    - [Utility](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Scripts-(Utility))
 - Visual Resources
 
