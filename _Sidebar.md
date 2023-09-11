@@ -4,7 +4,8 @@
 - [Making Contributions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Making-Contributions)
 - [Using Content from the Library](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Using-Community-Library-Content)
 
-## [Included Content](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Content)
+## Included Content
+- [Overview](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Content)
 - [Sample Projects](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Sample-Projects)
 - [Action Resources](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Action-Resources)
 - [Spells](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Spells)
@@ -26,10 +27,12 @@
 - Visual Resources
 
 ## Subclass Compatibility Framework
+   - [Repository](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework)
    - [Supported Subclasses](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Subclass-Compatibility-Framework)
    - [Adding a Subclass to the Subclass Compatibility Framework](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Adding-a-Subclass-to-the-Subclass-Compatibility-Framework)
 
-## [Tutorials](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Tutorials)**
+## Tutorials
+- [Tutorial List](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Tutorials
 - [A Modder's Guide to Git](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/A-Modder's-Guide-to-Git)
 - [Setting up a Development Environment](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment)
    - [Recommended/Required Tools](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#recommendedrequired-tools)
