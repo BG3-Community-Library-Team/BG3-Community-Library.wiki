@@ -1,5 +1,7 @@
 ## Utility
+
 These functions assist in performing specific actions.
+
 ---
 
 ### `CL_ApplyEquipmentPactStatus`
