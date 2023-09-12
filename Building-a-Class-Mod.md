@@ -172,7 +172,7 @@ Pretty straightforward, right? Still, let's break it down:
 - Boosts - Any benefits your Class receives. Typically `Proficiency()` and `Resistance()` function calls, but pretty much anything that can work in a Status Boost field should work here.
 - Level - The level at which this progression is granted.
 - Name - The internal identifier, typically the same as your Class' `Name` value.
-- ProgressionType - This is typically 0, 1, or 2. For the purposes class progressions, the value will usually be 0. 0 = Class, 1 = Subclass, and 3 = Race.
+- ProgressionType - This is typically 0, 1, or 2. For the purposes class progressions, the value will usually be 0. 0 = Class, 1 = Subclass, and 2 = Race.
 - Selectors - A semi-colon separated list of functions that allow you to have the user receive or select passives, spells, skills, ability bonuses, and more. We'll touch on this more when we get to the Passive & Spell Lists section.
 - TableUUID -The Identifier for tis series of progressions - more in a bit.
 - UUID - The Identifier for this specific Progression.
