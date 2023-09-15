@@ -465,7 +465,6 @@ Now, because Community Library doesn't cover Character Creation bits and pieces,
 // TODO
 
 ## Handling Subclasses
-// TODO: Flesh this out a bit more
 
 ### Subclasses for a Custom Class
 If you're trying to make a Custom Class with Subclasses, I've got some bad news for you: You'll need to repeat the above stages for your Subclass. You may already have guessed this, but it'll be a bit of effort. Regardless, whether you've finished that, or are just trying to add a Subclass to an existing Class, it's extremely easy to get things rolling.
