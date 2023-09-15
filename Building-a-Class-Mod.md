@@ -465,4 +465,37 @@ Now, because Community Library doesn't cover Character Creation bits and pieces,
 // TODO
 
 ## Handling Subclasses
-// TODO
+// TODO: Flesh this out a bit more
+
+### Subclasses for a Custom Class
+If you're trying to make a Custom Class with Subclasses, I've got some bad news for you: You'll need to repeat the above stages for your Subclass. You may already have guessed this, but it'll be a bit of effort. Regardless, whether you've finished that, or are just trying to add a Subclass to an existing Class, it's extremely easy to get things rolling.
+
+You'll need to go to your Main Class' progression for the level at which your class will grant subclass options. If it doesn't already exist, add the following beneath the `<attribute>` tags:
+```xml
+<children>
+    <node id="SubClasses">
+        <children>
+
+        </children>
+    </node>
+</children>
+```
+
+Now inside the interior `<children>` tags, paste the following:
+
+```xml
+        <node id="SubClass">
+            <attribue id="Object" type="guid" value="your-subclass-class-description-uuid" />
+        </node>
+```
+
+Paste the value as your Subclasses UUID as defined in `ClassDescriptions.lsx`. 
+
+
+#### Notes on Subclass Compatibility
+This will be more of an issue if you're trying to add a subclass to an existing class, but good to be mindful of: Any mod that alters the same progression will conflict. Hard stop. There are ways around this: 
+
+1. The [Subclass Compatibility Framework](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework) - A project utilizing the Script Extender to insert any detected subclass mods at runtime.
+2. The [BG3 Compatibility Patcher](https://www.nexusmods.com/baldursgate3/mods/1885) - A Python application that allows a user to patch together multiple mods affecting progressions. This doesn't always work as expected, but is a great option for those in a hurry.
+
+If you'd like to rely on the patcher, you're good to go - compatibility will be up to users to set up. Otherwise, using the Compatibility Framework is a good approach, and the project maintains a [guide on adding support for your mod](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework/wiki/Adding-a-Subclass-to-the-Subclass-Compatibility-Framework).
