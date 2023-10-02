@@ -26,10 +26,10 @@
    - [Utility](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Scripts-(Utility))
 - Visual Resources
 
-## Compatibility Framework
+## [Compatibility Framework](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework)
    - [Repository](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework)
-   - [Supported Subclasses](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Subclass-Compatibility-Framework)
-   - [Adding a Subclass to the Compatibility Framework](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Adding-a-Subclass-to-the-Compatibility-Framework)
+   - [Supported Mods](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/Supported-Mods)
+   - [Adding Subclass Support](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/Adding-a-Subclass-to-the-Compatibility-Framework)
 
 ## Tutorials
 - [Tutorial List](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Tutorials)
