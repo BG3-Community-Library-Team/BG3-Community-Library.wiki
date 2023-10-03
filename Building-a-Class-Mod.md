@@ -278,7 +278,7 @@ data "StatsFunctors" "DealDamage(WisdomModifier,Necrotic,Magical)"
 
 We can see a few interesting things going on here:
 1. The Localization handles end with `;1`
-    The reason for this relates to the `DescriptionParams` field. Here we see that Necrotic Damage should be dealt based on the Wisdom Modifier. `;1` is a shorthand reference to `DescriptionParams`, sending the dice roll and damage type (essentially making the DealDamage() function look nice for display) to the localization string, where it can be referenced by typing `[_1]`. A higher number after the semi-colon refers to the amount of params being sent through, for example `;3` would mean our localization file could reference `[_1]`, `[_2]`, and `[_3]`.
+    The reason for this relates to the `DescriptionParams` field. Here we see that Necrotic Damage should be dealt based on the Wisdom Modifier. `;1` is a shorthand reference to `DescriptionParams`, sending the dice roll and damage type (essentially making the DealDamage() function look nice for display) to the localization string, where it can be referenced by typing `[1]`. A higher number after the semi-colon refers to the amount of params being sent through, for example `;3` would mean our localization file could reference `[1]`, `[2]`, and `[3]`.
 
 2. We have some lines titles `StatsFunctorContext`, `Conditions`, and `StatsFunctors`. Let's get into those a bit.
 
