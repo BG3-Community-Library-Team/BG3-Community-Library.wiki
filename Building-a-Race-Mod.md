@@ -589,7 +589,7 @@ I would recommend looking through the spells and passives in the `Shared`, `Shar
 #### Localization
 Regardless of what you're adding, or where you're adding it, you'll need to add some localization lines. You can either create a localization `.xml` file similar to the one you found in Community Library, if making it in your Implementation Mod, or you can add it to a relevant or new localization `.xml` in your Community Library branch. You'll need one for each Description field and DisplayName field you use.
 
-If your spell/action includes a `DescriptionParams` field, you'll want to end your `Description` field in the Spell definition with `;#`, replacing `#` with the amount of Description Parameters defined. Then, in your Localization String in your Localization `.xml` file, to reference those parameters, you'll input `[_#]`, with `#` being replaced with the number that represents your desired Description Parameter.
+If your spell/action includes a `DescriptionParams` field, you'll want to end your `Description` field in the Spell definition with `;#`, replacing `#` with the amount of Description Parameters defined. Then, in your Localization String in your Localization `.xml` file, to reference those parameters, you'll input `[#]`, with `#` being replaced with the number that represents your desired Description Parameter.
 
 Finally, you'll save and compile the localization files, as you learned above.
 
