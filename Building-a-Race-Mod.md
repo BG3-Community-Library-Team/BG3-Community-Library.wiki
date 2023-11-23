@@ -1,6 +1,8 @@
 # Race Mods
 One of the easiest ways to get into modding is create a custom race. Whether you have a cool homebrew concept, or there's an official race that Larian didn't add, there's a lot of room to play around in. This guide will walk you through the process of building a custom race.
 
+Make sure to complete the steps outlined in the [Getting Started](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Getting-Started) page.
+
 # Table of Contents
 1. [Getting Started](#getting-started)
 2. [Race Entry](#race-entry)
@@ -12,35 +14,6 @@ One of the easiest ways to get into modding is create a custom race. Whether you
 8. [Racial Progressions](#racial-progressions)
 9. [Tags](#tags)
 10. [Custom Icons](#custom-icons)
-
-## Getting Started
-There's a lot that goes into creating a custom race, but overall it's one of the easier things to do. This guide will go with the assumption that you're building this with the Community Library in mind. If you want to create a race, but don't want to include any parts of it in the community library, this guide will still be applicable, but you may need to make some modifications. You'll also want to skip the rest of this step and head straight to [File Layout](#file-layout).
-
-Building a mod for Community Library involves adding the base components into the Community Library, and building a separate Implementation Mod. To get started, make sure you've followed the steps outlined in our [How to Contribute](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Making-Contributions) and [Setting up a Development Environment](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment) pages, and have pulled down your own copy of the Community Library.
-
-#### What you need
-1. VSCode, or other preferred text editor/IDE
-2. Git
-3. A local fork of Community Library
-4. LSLib
-5. Modder's Multitool
-
-Now, before we start, let's just make sure we have the latest code.
-1. Open Gitbash in your Community Library folder.
-2. Input `get checkout main` to navigate to the main branch.
-3. Input `git fetch && git pull` to make sure you have the latest version of the project
-4. Finally, Input `git checkout -b BRANCHNAME`, substituting BRANCHNAME with a descriptive name of your branch.
-
-### File Layout
-For our Implementation Mod, we'll need to set up a file structure, outside of our Community Library folder. Let's assume something like this, and add and remove as we go:
-```
-ModName/ (Folder which will contain your mod's folder, zip files, and any other files that won't be converted into a .pak file) 
-    ModName/
-        /Localization/English/ModName.xml
-        /Mod/ModName/meta.lsx
-        /Public/ModName/...
-```
-Of course, sub English with whichever language you want to release your mod in. For the sake of this tutorial, we'll assume English.
 
 ## Race Entry
 First thing's first, we need to work on our `Races.lsx` entry. Typically, this is something you'll want the Community Library to handle, as it's reusable and potentially useful for other modders. Community Library already has an existing `Races.lsx` file, located in `CommunityLibrary/Public/CommunityLibrary/Races/Races.lsx`, so that's where we'll start.
