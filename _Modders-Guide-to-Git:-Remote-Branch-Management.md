@@ -58,4 +58,4 @@ In this section, we learned how to Fork a Repo. We also learned how to add SSH k
 
 ---
 
-[<img align="left" src="https://img.shields.io/badge/Previous-Branch_Management-blue?style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Branch-Management) [<img align="right" src="https://img.shields.io/static/v1?label=Next&message=Required+Rools&color=2ea44f&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Required-Tools)
+[<img align="left" src="https://img.shields.io/badge/Previous-Branch_Management-blue?style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Branch-Management) [<img align="right" src="https://img.shields.io/static/v1?label=Next&message=Required+Tools&color=2ea44f&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Required-Tools)
