@@ -6,15 +6,18 @@ Also known as VFX. You generally find these as UUIDS you attach to data nodes su
 1. [**Introductions**](#introductions)
 2. [**Getting Started**](#getting-started)
    1. [**Requirements**](#requirements)
-3. [**Effects**](#effects)
-4. [**MultiEffectInfos**](#multieffectinfos)
-5. [**Root Templates**](#root-templates)
-6. [**Merged Files**](#merged-files)
-7. [**LSFX Files**](#lsfx-files)
-8. [**Hot Testing**](#hot-testing)
-9. [**Advanced Tips**](#advanced-tips)
-10. [**Useful Resources**](#useful-resources)
-11. [**Summary**](#summary)
+3. [**BG3ModManager**](#bg3modmanager)
+4. [**lslib**](#lslib)
+5. [**BG3-Modders-MultiTool**](#bg3-modders-multitool)
+6. [**Effects**](#effects)
+7. [**MultiEffectInfos**](#multieffectinfos)
+8. [**Root Templates**](#root-templates)
+9. [**Merged Files**](#merged-files)
+10. [**LSFX Files**](#lsfx-files)
+11. [**Hot Testing**](#hot-testing)
+12. [**Advanced Tips**](#advanced-tips)
+13. [**Useful Resources**](#useful-resources)
+14. [**Summary**](#summary)
 
 
 ## **Introductions**
@@ -35,8 +38,19 @@ Alright, let's get started with creating your very own visual effects? What? You
 ### **Requirements**
 *   [**BG3ModManager**](https://github.com/LaughingLeader/BG3ModManager) by [**LaughingLeader**](https://github.com/LaughingLeader)
 *   [**lslib**](https://github.com/Norbyte/lslib/releases) by [**Norbyte**](https://github.com/Norbyte)
-*   [**BG3-Modders-Multitool**](https://github.com/ShinyHobo/BG3-Modders-Multitool) by [**ShinyHobo**](ShinyHobo)
-*   
+*   [**BG3-Modders-Multitool**](https://github.com/ShinyHobo/BG3-Modders-Multitool) by [**ShinyHobo**](https://github.com/ShinyHobo)
+*   A spell, Status, Passive, Equipment, etc that you want to apply visual effects to.
+*   A [**MultiEffectInfos**](#multieffectinfos) File AND/OR  A [**RootTemplate**](#root-templates) File
+*   A [**_merged**](#merged-files) File
+*   An [**lsfx**](#lsfx-files) File
+*   <ins>**Patience**</ins>
+*   <ins>**Imagination**</ins>
+## [**BG3ModManager**](https://github.com/LaughingLeader/BG3ModManager)
+To begin any sort of modding, whether or creating mods or playing the game with them, you will need this handy dandy mod manager tool by [**LaughingLeader**](https://github.com/LaughingLeader). This fantastic tool helps organize your active and inactive mods all in the comfort of a single application.
+## [**lslib**](https://github.com/Norbyte/lslib/releases)
+This wonderful tool, created by [**Norbyte**](https://github.com/Norbyte), will be needed for a variety of things, from paking mods and  [**LSFX Files**](#lsfx-files), to [**Hot Testing**](#hot-testing). You will be using this tool a lot.
+## **BG3-Modders-MultiTool**
+This brilliant little doodaad is a must have for any modder on the go. Created by [**ShinyHobo**](ShinyHobo), 
 ## **Effects**
 ## **MultiEffectInfos**
 ## **Root Templates**
