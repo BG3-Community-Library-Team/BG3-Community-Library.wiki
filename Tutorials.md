@@ -12,7 +12,8 @@ This guide walks you through some of the best tools used for editing the BG3 .xm
 
 This guide walks you through what you'll need to do when creating a custom Race or Subrace, from making the race playable all the way to adding custom icons.
 
-## [Adding a Subclass to the Subclass Compatibility Framework](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Adding-a-Subclass-to-the-Subclass-Compatibility-Framework)*** - Walks you through making your subclass supported by the Community Library's Subclass Compatibility Framework.
+## [Adding a Subclass to the Subclass Compatibility Framework](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Adding-a-Subclass-to-the-Subclass-Compatibility-Framework)
+Walks you through making your subclass supported by the Community Library's Subclass Compatibility Framework.
  
 # External Tutorials
 These are useful tutorials I've seen elsewhere. They cover a variety of topics, and can be helpful for new and experienced modders alike. If you've made a tutorial and don't see it listed here, but would like it to be, raise a feature request, and we'll add it as soon as we can!
