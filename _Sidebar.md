@@ -36,11 +36,8 @@
 ### [Setting up a Development Environment](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment) (BEING REWRITTEN)
 - [A Modder's Guide to Git](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/A-Modder's-Guide-to-Git)
 - [Recommended/Required Tools](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Required-Tools)
-- [Creating Your folder Structure](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Creating-Your-Folder-Structure)
-- [Forking the Repo](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#forking-the-repo)
-- [Git Practices](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#git-practices)
-- [Testing your Changes](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#testing-your-changes)
-- [Making a Pull Request](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#making-a-pull-request)
+- [Creating Your Folder Structure](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Creating-Your-Folder-Structure)
+- [Working with the Repo](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Working-With-the-Repo)
 
 ### [Setting Up Your Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-Up-Your-Mod)
 
@@ -66,3 +63,7 @@
 - [Class Icons](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#class-icons)
 - [Skill Icons (TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#skill-icons)
 - [Handling Subclasses (TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#handling-subclasses)
+
+### Publishing Your Mod
+- [Testing your Changes](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#testing-your-changes)
+- [Making a Pull Request](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#making-a-pull-request)
