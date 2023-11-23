@@ -39,8 +39,6 @@
 - [Creating Your Folder Structure](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Creating-Your-Folder-Structure)
 - [Working with the Repo](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Working-With-the-Repo)
 
-### [Setting Up Your Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-Up-Your-Mod)
-
 ### [Building a Race Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod)
 - [Race Entry](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#race-entry)
 - [Root Templates](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#root-templates)
