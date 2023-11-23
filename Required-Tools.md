@@ -1,7 +1,7 @@
-You may find it useful, if contributing, to have a development environment ready for making contributions. You can, of course, rough it with Notepad, but a few specific tools will make your life much, much easier.
+You will find it useful to have a development environment ready for making contributions to the Community Library or building a mod on your own. You can, of course, rough it with Notepad, but a few specific tools will make your life much, much easier.
 
 ### [BG3 Modder's Multitool](https://github.com/ShinyHobo/BG3-Modders-Multitool)
-This makes the process of mod-making significantly easier. It automatically builds your mods (known as paking), indexes your game files (making searching game files easier ), and will soon have a powerful Mod Editing GUI component. It can also generate GUIDs for you.
+This makes the process of mod-making significantly easier. It automatically builds your mods (known as paking), indexes your game files (making searching game files easier), and will soon have a powerful Mod Editing GUI component. It can also generate GUIDs for you.
 
 ### [Export Tool](https://github.com/Norbyte/lslib/releases) v. 1.18.5 or higher
 This is an important tool to have when modding Baldur's Gate 3. It performs various functions related to modding. One of its most important features is converting localization .xml files to .loca.
