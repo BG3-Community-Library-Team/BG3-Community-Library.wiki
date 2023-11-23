@@ -42,8 +42,9 @@
 - [Testing your Changes](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#testing-your-changes)
 - [Making a Pull Request](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#making-a-pull-request)
 
+## [Setting Up Your Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Getting-Started)
+
 ### [Building a Race Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod)
-- [Getting Started](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#getting-started)
 - [Race Entry](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#race-entry)
 - [Root Templates](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#root-templates)
 - [Character Visuals](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#character-visuals)
@@ -55,7 +56,6 @@
 - [Custom Icons](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#custom-icons)
 
 ### [Building a Class Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod)
-- [Getting Started](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#getting-started)
 - [Class Descriptions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#class-descriptions)
 - [Ability Distribution Presets](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#ability-distribution-presets)
 - [Progressions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#progressions)
