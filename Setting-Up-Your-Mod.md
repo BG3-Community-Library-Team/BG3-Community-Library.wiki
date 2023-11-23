@@ -1,4 +1,3 @@
-# Setting Up Your Mod
 Though how you set up your mods will vary depending on what type of mod you're making, nearly every mod will start with these basic steps.
 
 ## Tools
@@ -20,7 +19,7 @@ Afterwards, make sure you have the latest code using the following steps:
 3. Input `git fetch && git pull` to make sure you have the latest version of the project.
 4. Input `git checkout -b BRANCHNAME`, substituting `BRANCHNAME` with a descriptive name of your branch.
 
-### File Layout
+## File Layout
 Whether you're using the Community Library or not, you'll need to set up a folder structure for your mod. This folder structure is read by Multitool when paking the mod and must match the game's folder structure for the mod to function. Which folders you use will depend on the type of mod you're making, but most mods will need the following folders.
 
 ```
