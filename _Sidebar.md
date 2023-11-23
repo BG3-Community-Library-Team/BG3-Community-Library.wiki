@@ -33,7 +33,7 @@
 
 ## [Tutorials](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Tutorials)
 
-### Setting up a Development Environment
+### [Setting up a Development Environment](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment) (BEING REWRITTEN)
 - [A Modder's Guide to Git](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/A-Modder's-Guide-to-Git)
 - [Recommended/Required Tools](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Required-Tools)
 - [Getting Started](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#getting-started)
