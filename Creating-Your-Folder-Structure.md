@@ -51,3 +51,7 @@ ModName/
 ```
 
 Once you've set up this basic structure, you can create additional folders/files as needed, either in your file explorer program or in VSCode.
+
+---
+
+[<img align="left" src="https://img.shields.io/static/v1?label=Previous&message=Required+Tools&color=blue&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Required-Tools)  [<img align="right" src="https://img.shields.io/static/v1?label=Next&message=Working+With+the+Repo&color=2ea44f&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Working-With-the-Repo)
