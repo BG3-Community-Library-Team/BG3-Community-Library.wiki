@@ -10,7 +10,7 @@ This is an important tool to have when modding Baldur's Gate 3. It performs vari
 This simplifies the mod installation process. You can drag the .zip file of a mod into this program, and it will install it automatically for you. All you have to do is drag it from the inactive load order to the active load order, click Save, and click Export. You can also adjust the load order of your mods, which prevents conflicts and ensures functionality between mods that depend on other mods to function.
 
 ### [Git](https://git-scm.com/downloads/)
-Because we're using Github, Git is the preferred version control system for this project. If you don't have Git, we highly recommend it as a way to handle versioning and manage your code. It's a lifesaver.
+Because we're using Github, Git is the preferred version control system for this project. If you don't have Git, we highly recommend it as a way to handle versioning and manage your code. It's a lifesaver. If you're making a mod without the Community Library, you don't *need* Git. But if you plan to upload your mod to Github regardless, it's still useful to have.
 
 ### [Visual Studio Code](https://code.visualstudio.com/) (or [Notepad++](https://notepad-plus-plus.org/downloads/))
 Visual Studio Code(VSCode) is the preferred file editor for this project. Notepad++ works, as does Notepad (though you'd be doing yourself a disservice), but VSCode shines due to many different features:
