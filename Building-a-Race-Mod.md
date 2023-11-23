@@ -754,22 +754,13 @@ While you're here, copy your Race's UUID. You'll need it for the next step.
 #### Ensuring the Tags reach the Root Template correctly
 Now we're going to take another look at your Root Templates. Whichever Root Templates you've added that have a `Race` field, you'll want to open and perform these actions on:
 
-1. Take every two sets of two characters from the last two sections of your Race's UUID, and flip them around. As an example:
-```
-27844147-3e0f-4b2e-8377-8d015b8384df
-```
-becomes 
-
-```
-27844147-3e0f-4b2e-7783-018d835bdf84
-```
-2. Paste the value you came up with into the value field of your Race Attribute.
-3. Paste the following into your Template's `children` element, replacing the guid value with your tag's filename:
+1. Paste the value you came up with into the value field of your Race Attribute.
+2. Paste the following into your Template's `children` element, replacing the guid value with your tag's filename:
 ```xml
             <node id="Tags">
               <children>
                 <node id="Tag">
-                  <attribute id="Object" type="guid" value="18e053a8-3887-4ffa-1593-128e7285a4e4" />
+                  <attribute id="Object" type="guid" value="18e053a8-3887-4ffa-9315-8e188572e4a4" />
                 </node>
               </children>
             </node>
