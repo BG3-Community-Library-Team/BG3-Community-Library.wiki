@@ -31,7 +31,8 @@
 - [Supported Mods](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/Supported-Mods)
 - [Adding Subclass Support](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/Adding-a-Subclass-to-the-Compatibility-Framework)
 
-## [Tutorials](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Tutorials)
+## Tutorials
+- [General Tutorials](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Tutorials)
 
 ### [Setting up a Development Environment](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment) (BEING REWRITTEN)
 - [A Modder's Guide to Git](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/A-Modder's-Guide-to-Git)
@@ -39,17 +40,6 @@
 - [Creating Your Folder Structure](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Creating-Your-Folder-Structure)
 - [Working with the Repo](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Working-With-the-Repo)
 - [How to Use the Multitool](https://github.com/ShinyHobo/BG3-Modders-Multitool/wiki/General-Usage)
-
-### [Building a Race Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod)
-- [Race Entry](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#race-entry)
-- [Root Templates](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#root-templates)
-- [Character Visuals](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#character-visuals)
-- [Character Creation](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#character-creation)
-- [Localization](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#localization)
-- [Racial Feats](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#racial-feats)
-- [Racial Progressions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#racial-progressions)
-- [Tags](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#tags)
-- [Custom Icons](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#custom-icons)
 
 ### [Building a Class Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod)
 - [Class Descriptions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#class-descriptions)
@@ -62,6 +52,17 @@
 - [Class Icons](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#class-icons)
 - [Skill Icons (TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#skill-icons)
 - [Handling Subclasses (TODO)](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Class-Mod#handling-subclasses)
+
+### [Building a Race Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod)
+- [Race Entry](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#race-entry)
+- [Root Templates](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#root-templates)
+- [Character Visuals](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#character-visuals)
+- [Character Creation](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#character-creation)
+- [Localization](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#localization)
+- [Racial Feats](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#racial-feats)
+- [Racial Progressions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#racial-progressions)
+- [Tags](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#tags)
+- [Custom Icons](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#custom-icons)
 
 ### Publishing Your Mod
 - [Testing your Changes](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#testing-your-changes)
