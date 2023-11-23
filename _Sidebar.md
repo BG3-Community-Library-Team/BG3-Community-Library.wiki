@@ -38,6 +38,7 @@
 - [Recommended/Required Tools](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Required-Tools)
 - [Creating Your Folder Structure](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Creating-Your-Folder-Structure)
 - [Working with the Repo](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Working-With-the-Repo)
+- [How to Use the Multitool](https://github.com/ShinyHobo/BG3-Modders-Multitool/wiki/General-Usage)
 
 ### [Building a Race Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod)
 - [Race Entry](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#race-entry)
