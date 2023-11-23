@@ -25,4 +25,4 @@ Visual Studio Code(VSCode) is the preferred file editor for this project. Notepa
 
 ---
 
-[<img align="left" src="https://img.shields.io/static/v1?label=Previous&message=Remote+Branch+Management&color=blue&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Remote-Branch-Management)  [<img align="right" src="https://img.shields.io/static/v1?label=Next&message=Creating+Your+Folder+Structure&color=2ea44f&style=for-the-badge">]()
+[<img align="left" src="https://img.shields.io/static/v1?label=Previous&message=Remote+Branch+Management&color=blue&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/_Modders-Guide-to-Git:-Remote-Branch-Management)  [<img align="right" src="https://img.shields.io/static/v1?label=Next&message=Creating+Your+Folder+Structure&color=2ea44f&style=for-the-badge">](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Creating-Your-Folder-Structure)
