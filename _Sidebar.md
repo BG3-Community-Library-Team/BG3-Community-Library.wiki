@@ -42,7 +42,7 @@
 - [Testing your Changes](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#testing-your-changes)
 - [Making a Pull Request](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#making-a-pull-request)
 
-### [Setting Up Your Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Getting-Started)
+### [Setting Up Your Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-Up-Your-Mod)
 
 ### [Building a Race Mod](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod)
 - [Race Entry](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#race-entry)
