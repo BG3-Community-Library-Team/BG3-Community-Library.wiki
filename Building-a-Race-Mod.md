@@ -770,8 +770,11 @@ Now we're going to take another look at your Root Templates. Whichever Root Temp
 Again, be sure to do this for EVERY Root Template you've defined for your Race. Once you've done this, you're pretty much finished with the mod, unless...
 
 ## Custom Icons
-***Note:*** The ImprovedUI Mod has [recently updated and simplified the process of adding Custom icons](https://github.com/TheRealDjmr/BG3ImprovedUI/releases/tag/3.6.1). This part of the guide will be updated soon.
+---
+***WIP Notes:***
+> As of September 2nd 2023, The ImprovedUI Mod has [updated and simplified the process of adding Custom icons](https://github.com/TheRealDjmr/BG3ImprovedUI/releases/tag/3.6.1). This part of the guide will be updated eventually.
 
+---
 
 Now that you've got everything set up, there's one thing that might be bothering you.
 
@@ -781,9 +784,8 @@ It exists, that's for sure. It might even be fine as is. But if you want somethi
 
 I'm here to tell you that it's quite possible, with a bit of legwork. If you don't have an icon in mind yet, that's fine. Come back to this step when you've got something you want. This guide won't walk you through the artistic creation of the icon, although you'll want to make sure of a few things:
 1. Make sure your desired icon is 196x196.\
-2. Use the naming scheme `Race_Subrace.fileextension` (for example, `Elf_ShadarKai.png`)
-2. Save a copy of your icon in `.png` format
-3. Save another copy in `.DDS` format (all caps).
+2. Use the naming scheme `Race_Subrace.DDS` (for example, `Elf_ShadarKai.DDS`)
+3. Save your copy in `.DDS` format (all caps).
 
 #### Forking BG3 ImprovedUI and Importing Icons
 Now you're ready to plug it in. To do this, you'll need to create a fork of [BG3 ImprovedUI](https://github.com/TheRealDjmr/BG3ImprovedUI). 
