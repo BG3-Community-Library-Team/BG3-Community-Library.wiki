@@ -26,7 +26,7 @@
    - [Utility](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Scripts-(Utility))
 - Visual Resources
 
-## [Compatibility Framework](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework)
+## Compatibility Framework
 - [Repository](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework)
 - [Supported Mods](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/Supported-Mods)
 - [Adding Subclass Support](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/Adding-a-Subclass-to-the-Compatibility-Framework)
