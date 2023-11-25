@@ -64,7 +64,19 @@
 - [Tags](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#tags)
 - [Custom Icons](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#custom-icons)
 
-### [Building Custom Visual Effects](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-Custom-Visual-Effects)
+### [Creating Custom Visual Effects](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#table-of-contents)
+- [Getting Started](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/1.-Getting-Started)
+- [Effects](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/2.-Effects)
+- [MultiEffectInfos](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/3.-MultiEffectInfos)
+- [Root Templates](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/4.1.-Root-Templates)
+- [RootTemplates Attribute ID Defintions](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/4.2.-RootTemplates-Attribute-ID-Definitions)
+- [Merged Files](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/5.-Merged-Files)
+- [LSFX Files](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.1.-LSFX-Files)
+- [LSFX Effect Components](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.2.-LSFX-Effect-Components)
+- [LSFX EFfects Components Properties](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/6.3.-LSFX-Effects-Components-Properties)
+- [Hot Testing](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/7.-Hot-Testing)
+- [Advanced Tips](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/8.-Advanced-Tips)
+- [Useful Resources](https://github.com/ImmortalRDI/BG3-Community-Library/wiki/9.-Useful-Resources)
 
 ### Publishing Your Mod
 - [Testing your Changes](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#testing-your-changes)
