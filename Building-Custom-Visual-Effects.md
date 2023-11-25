@@ -1,7 +1,7 @@
 ###### Index
-- [Introductions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki#introductions)
-- [Visual Effects](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki#visual-effects-)
-- [Table of Contents](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki#table-of-contents)
+- [Introductions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-Custom-Visual-Effects#introductions)
+- [Visual Effects](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-Custom-Visual-Effects#visual-effects-)
+- [Table of Contents](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-Custom-Visual-Effects#table-of-contents)
 
 ***
 ## **Introductions**
