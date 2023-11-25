@@ -17,7 +17,7 @@ It's me, ***ImmortalRD***, the Coolest Custom VFX guy around! Ok, I'm only jokin
 
 Now, hopefully, you are sufficiently convinced that I might be able to help guide you through this seemingly arduous task.
 
-+ [Return to Top](https://github.com/ImmortalRDI/BG3-Community-Library/wiki#creating-custom-visual-effects)
++ [Return to Top](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-Custom-Visual-Effects#index)
 ***
 
 ## **Visual Effects** <!-- omit from toc -->
@@ -27,7 +27,7 @@ Also known as VFX. You generally find these as UUIDS you attach to data nodes su
 
 Stay tuned to learn more!
 
-+ [Return to Top](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki#creating-custom-visual-effects)
++ [Return to Top](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-Custom-Visual-Effects#index)
 ***
 ## **Table of Contents**
 
@@ -56,4 +56,4 @@ Stay tuned to learn more!
 9. [**Useful Resources**](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/9.-Useful-Resources)
 
 ***
-+ [Return to Top](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki#creating-custom-visual-effects)
++ [Return to Top](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-Custom-Visual-Effects#index)
