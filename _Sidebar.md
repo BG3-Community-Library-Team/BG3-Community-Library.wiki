@@ -64,7 +64,7 @@
 - [Tags](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#tags)
 - [Custom Icons](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-a-Race-Mod#custom-icons)
 
-### [Building Custom Visual Effects]()
+### [Building Custom Visual Effects](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Building-Custom-Visual-Effects)
 
 ### Publishing Your Mod
 - [Testing your Changes](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Setting-up-a-Development-Environment#testing-your-changes)
