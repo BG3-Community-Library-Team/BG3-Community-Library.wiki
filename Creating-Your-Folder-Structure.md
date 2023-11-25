@@ -23,7 +23,7 @@ This contains subfolders for any mods actively being worked on. You'll want to t
 
 This will give you the latest version of the Repo!
 
-### `BG3-Community-Library`
+### BG3-Community-Library
 This folder contains all the necessary Community Library folders for working on your mod.
 
 ![Our Project Folder](https://i.imgur.com/88h4TNq.png)
