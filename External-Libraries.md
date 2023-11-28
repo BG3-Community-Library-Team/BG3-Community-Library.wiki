@@ -3,3 +3,6 @@ Community Library is one Library among many. This page lists Libraries whose Aut
 ## VFX
 - [Shivero's Database](https://www.nexusmods.com/baldursgate3/mods/3888)
 - [Vlad's Grimoire](https://www.nexusmods.com/baldursgate3/mods/1820)
+
+## Tools
+- [Shivero's VFX Recompiler Scripts](https://github.com/ShiveroCodes/BG3_VFX_Recompiler_Scripts/tree/main)
