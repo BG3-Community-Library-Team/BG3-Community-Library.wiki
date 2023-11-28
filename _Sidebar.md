@@ -4,7 +4,7 @@
 - [Making Contributions](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Making-Contributions)
 - [Using Content from the Library](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Using-Community-Library-Content)
 
-## Included Content
+## Content
 - [Overview](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Content)
 - [Sample Projects](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Sample-Projects)
 - [Action Resources](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Action-Resources)
@@ -25,7 +25,7 @@
    - [Conditional](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Scripts-(Conditional))
    - [Utility](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Scripts-(Utility))
 - Visual Resources
-
+- [External Libraries](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/External-Libraries)
 ## Compatibility Framework
 - [Repository](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework)
 - [Supported Mods](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/Supported-Mods)
