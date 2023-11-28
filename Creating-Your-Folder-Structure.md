@@ -43,11 +43,10 @@ First, create a main folder somewhere you can easily find. Once again, the `Docu
 After creating these folders, inside your mods folder (`working mods` in this screenshot), you'll create your individual mod folder. Though each mod's folder structure will vary based on which files get used, most mods will use this basic structure:
 
 ```
-MainModdingFolder/ 
-    ModName/
-        /Localization/English/ModName.xml
-        /Mod/ModName/meta.lsx
-        /Public/ModName/...
+ModName/
+    /Localization/English/ModName.xml
+    /Mod/ModName/meta.lsx
+    /Public/ModName/...
 ```
 
 Once you've set up this basic structure, you can create additional folders/files as needed, either in your file explorer program or in VSCode.
