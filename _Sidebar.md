@@ -24,8 +24,8 @@
 - [Scripts](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Scripts)
    - [Conditional](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Scripts-(Conditional))
    - [Utility](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Included-Scripts-(Utility))
-- Visual Resources
-- [External Libraries](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/External-Libraries)
+- [Visual Resources](https://github.com/BG3-Community-Library-Team/BG3-Community-Library/wiki/Visual-Resources)
+
 ## Compatibility Framework
 - [Repository](https://github.com/BG3-Community-Library-Team/BG3-Subclass-Compatibility-Framework)
 - [Supported Mods](https://github.com/BG3-Community-Library-Team/BG3-Compatibility-Framework/wiki/Supported-Mods)
