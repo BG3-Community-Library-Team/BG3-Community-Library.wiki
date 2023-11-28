@@ -43,7 +43,7 @@ First, create a main folder somewhere you can easily find. Once again, the `Docu
 After creating these folders, inside your mods folder (`working mods` in this screenshot), you'll create your individual mod folder. Though each mod's folder structure will vary based on which files get used, most mods will use this basic structure:
 
 ```
-ModName/ 
+MainModdingFolder/ 
     ModName/
         /Localization/English/ModName.xml
         /Mod/ModName/meta.lsx
