@@ -36,6 +36,8 @@ These are useful tutorials I've seen elsewhere. They cover a variety of topics, 
 
 ***[Reset Modsettings file](https://docs.google.com/document/d/1GTgQtHP2CToXI2QWPg2VaQs7YRNQhV0JyTT6Ea4S52Y/edit)*** by Maze and DefinitiveToast
 
+***[Symlinking Guide](https://github.com/ImmortalRDI/Tutorial-SymLink-Convert-HotTest/wiki)*** by ImmortalRDI
+
 # Community Library Resources
 
 ***[Sample Template](https://github.com/BG3-Community-Library-Team/Sample-Template)*** - A Basic Mod Template, for starting from scratch. 
