@@ -33,6 +33,8 @@ The Community Library comes with several blank progressions that fill level gaps
 
 ***Level 12***: `4f3c0e42-d91e-4ad2-87f0-e48587a334d1`
 
+[Jump to Top](#Additional-Progressions)
+
 ## Bard
 
 ### College of Lore
@@ -85,6 +87,8 @@ The Community Library comes with several blank progressions that fill level gaps
 ***Level 11***: `c25deda5-d81a-4b97-be5e-20fb8f9ebceb`
 
 ***Level 12***: `ed3b0252-ba34-4a6a-8835-7e4d16b84193`
+
+[Jump to Top](#Additional-Progressions)
 
 ## Cleric
 
@@ -141,16 +145,30 @@ The Community Library comes with several blank progressions that fill level gaps
 
 ***Level 12***: `edfa3b77-fddf-4de0-905c-d1aaf40db3f9`
 
+[Jump to Top](#Additional-Progressions)
+
 ## Druid
+
+[Jump to Top](#Additional-Progressions)
 
 ## Fighter
 
+[Jump to Top](#Additional-Progressions)
+
 ## Monk
+
+[Jump to Top](#Additional-Progressions)
 
 ## Paladin
 
+[Jump to Top](#Additional-Progressions)
+
 ## Ranger
 
+[Jump to Top](#Additional-Progressions)
+
 ## Rogue
+
+[Jump to Top](#Additional-Progressions)
 
 ## Sorcerer
