@@ -234,11 +234,68 @@ The Community Library comes with several blank progressions that fill level gaps
 
 ***Level 12***: `3396442b-d103-4a21-8995-86983d588158`
 
-
-
 [Jump to Top](#Additional-Progressions)
 
 ## Paladin
+### Oath of Ancients
+***Level 2***: `40b87fc3-547f-4067-9b71-0bdecfbe85da`
+
+***Level 4***: `abbb9879-37b4-4226-a892-ca12ffd7f747`
+
+***Level 6***: `f735df82-c57a-44d5-bab2-fba06ad9570e`
+
+***Level 8***: `ff153c24-89da-49a2-a23e-1a9054d9229e`
+
+***Level 10***: `7a31bcf8-57c4-4a0f-a3e5-f9c9ee5c493e`
+
+***Level 11***: `a904fdb2-31e0-4892-9747-729f5c9a424b`
+
+***Level 12***: `fd8c32f0-ec9b-4a49-8f90-d19e7148449f`
+
+### Oath of Devotion
+***Level 2***: `5edde871-d926-467b-9a12-5151c620ead1`
+
+***Level 4***: `1e62fd67-f664-42d2-a300-5c3523f8384b`
+
+***Level 6***: `69efb53e-4018-4f5a-b3f2-a110ac110171`
+
+***Level 8***: `5a694204-31de-4298-906a-690c642f8fe8`
+
+***Level 10***: `9d7da05c-d03f-47c7-99eb-0a7dbd9960e9`
+
+***Level 11***: `cce43071-0b50-4bd8-8438-238b5bd234fc`
+
+***Level 12***: `63dd7f46-1bba-4452-8b62-23a2b04d9e59`
+
+### Oathbreaker
+***Level 2***: `a430dfa7-1e4e-4040-a14e-720dc8b4c93f`
+
+***Level 4***: `f0fd3734-4143-47d4-93b1-fb12adcc6580`
+
+***Level 6***: `757afed8-0044-480d-9bd6-637ab6982e05`
+
+***Level 8***: `cd5dafc9-9880-450d-8b4e-453fae068431`
+
+***Level 10***: `74e5707c-e278-41db-a2da-47ce52908a64`
+
+***Level 11***: `cb7c510e-0f6a-449f-814d-037d99ba675e`
+
+***Level 12***: `57851d79-213b-471b-9ecb-056ec5567ca8`
+
+### Oath of Vengeance
+***Level 2***: `5dfd9277-bd5d-49c8-ab3d-196f23405360`
+
+***Level 4***: `7c595495-a50b-4ada-880b-b1b803dff515`
+
+***Level 6***: `0cc64700-50a0-434d-879f-68656c9ceda6`
+
+***Level 8***: `06fcf4c1-0a10-4834-a37a-bc86367b413a`
+
+***Level 10***: `fd603842-c77c-4ad5-a4f8-e50bb1bb8777`
+
+***Level 11***: `067728bb-08d0-4ce9-b1f7-e48c66eb8c19`
+
+***Level 12***: `c55e2e14-70ae-4e26-83ec-713ef5656f67`
 
 [Jump to Top](#Additional-Progressions)
 
