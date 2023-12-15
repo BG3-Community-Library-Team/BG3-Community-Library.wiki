@@ -208,7 +208,7 @@ The Community Library comes with several blank progressions that fill level gaps
 
 ## Monk
 
-### Open Hand
+### Way of the Open Hand
 ***Level 4***: `34f37c3a-7ccd-4cff-be8c-25dc93578ea4`
 
 ***Level 5***: `e531e96b-225a-42d7-a26d-b6e74a6127c7`
@@ -221,7 +221,7 @@ The Community Library comes with several blank progressions that fill level gaps
 
 ***Level 12***: `e4ec998b-c227-4aac-a784-932a4b8d35ec`
 
-### Shadow
+### Way of the Shadow
 ***Level 4***: `1253581b-aa14-4ebe-a64e-e85682441d91`
 
 ***Level 7***: `0e55868a-0419-41e3-8861-f9a96d0b31b5`
@@ -300,11 +300,53 @@ The Community Library comes with several blank progressions that fill level gaps
 [Jump to Top](#Additional-Progressions)
 
 ## Ranger
+### Beast Master
+***Level 6***: `2977c6d4-cdd0-4de6-b212-ecde975db91f`
+
+***Level 8***: `70907efa-1c72-42d7-865e-99216fd810d7`
+
+***Level 9***: `67752cf7-e73b-4779-90fa-fcda626cbef6`
+
+***Level 10***: `34a8833a-b44b-434f-809e-3fe6f922f183`
+
+***Level 12***: `ce90d0d5-1a1e-4d7b-9784-03c9fe0ce9df`
+
+### Gloom Stalker
+***Level 4***: `9d8575b3-54ad-4cfa-9df5-0ad536198cad`
+
+***Level 6***: `ca417dfe-c26c-4000-90c8-ee79e6c4cac9`
+
+***Level 8***: `3670d25f-d4bc-405e-be75-0b80a9d686df`
+
+***Level 10***: `d8a2cd52-4a66-4590-8037-8f240ddb7960`
+
+***Level 12***: `7f2fa293-904e-4fd9-8f7a-ae82ffa3b973`
+
+### Hunter
+***Level 5***: `f35a0ca0-dc04-46b5-b925-3c096ee0eb1b`
+
+***Level 6***: `cfed008a-8228-420f-b7c1-1cff31d3e747`
+
+***Level 8***: `e4c22b50-e2f9-4967-b2b2-9c76c8921c92`
+
+***Level 9***: `68c98f82-7d4b-45c0-8e85-5afea8d9a28f`
+
+***Level 10***: `74df0749-8db3-447a-8045-4de7fabf200c`
+
+***Level 12***: `433c3c2f-1c13-4deb-ae75-27b6eca9dbf4`
 
 [Jump to Top](#Additional-Progressions)
 
 ## Rogue
+### Assassin
+
+### Thief
 
 [Jump to Top](#Additional-Progressions)
 
 ## Sorcerer
+### Draconic Bloodline
+
+### Storm Sorcery
+
+### Wild Magic
