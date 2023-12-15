@@ -149,6 +149,29 @@ The Community Library comes with several blank progressions that fill level gaps
 
 ## Druid
 
+### Circle of the Spores
+***Level 8***: `f71eb59c-2424-46ad-89e9-23563ffebc1c`
+
+***Level 11***: `58c86e0b-c86f-4cfb-b383-104b905672ea`
+
+***Level 12***: `fc268cdc-4fcd-4d97-9504-52ff4c3a9eb9`
+
+### Circle of the Land
+***Level 8***: `ba99b4eb-88bc-4412-b91f-74cae1d2c236`
+
+***Level 12***: `f3dedce7-b929-4f76-8a47-3a791d866aa4`
+
+### Circle of the Moon
+***Level 5***: `ccc8d9bd-fca5-4923-8989-d1d604b4691c`
+
+***Level 7***: `df97f1d0-e5bd-4369-a5d2-88acf82ca753`
+
+***Level 9***: `dbd6c99b-984f-46af-a742-6988342ddf51`
+
+***Level 11***: `106a6045-b868-4dde-95d0-6f92056c4d4a`
+
+***Level 12***: `3ce854c4-19c0-4393-b366-43d5b3ce2e48`
+
 [Jump to Top](#Additional-Progressions)
 
 ## Fighter
