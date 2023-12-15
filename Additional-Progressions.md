@@ -339,14 +339,81 @@ The Community Library comes with several blank progressions that fill level gaps
 
 ## Rogue
 ### Assassin
+***Level 4***: `54758396-52c2-47b2-9f24-df0bddd41418`
+
+***Level 5***: `01adfdb6-6c5e-4c4d-aea2-05bc6c8339a1`
+
+***Level 6***: `3f19554d-1790-49cc-a73d-66d40ef4023f`
+
+***Level 7***: `d37d268e-3cc9-40ec-b025-7d9f61e2f691`
+
+***Level 8***: `95af5f69-6b66-4bef-b3f9-1a3bfcfe62ea`
+
+***Level 10***: `073c5494-4313-477f-9257-b3b728c3772b`
+
+***Level 11**: `ff84a7ba-50ba-4e60-81cb-8af95578d60b`
+
+***Level 12***: `77eecc6a-f27e-4c3f-9474-832bfff184bd`
 
 ### Thief
+***Level 5***: `3b696a1b-1a4d-4d1b-a71a-067f142e4bc8`
+
+***Level 6***: `74745bb8-5782-4c97-b75a-94aacb4184c6`
+
+***Level 7***: `13929afd-dd5a-4a67-9ae4-21367cdde27d`
+
+***Level 8***: `dd545144-fcaa-46e2-bbbc-6bcebd7d0ab8`
+
+***Level 10***: `8842856c-b9f6-4c9a-871d-1098b30b731a`
+
+***Level 11**: `99e0c890-811c-4eff-95ad-3f5b4362a049`
+
+***Level 12***: `a645e7c5-dc21-46ec-b865-4ae7db90c479`
 
 [Jump to Top](#Additional-Progressions)
 
 ## Sorcerer
 ### Draconic Bloodline
+***Level 5***: `c6579f00-033d-4cf2-97ea-8d665f106cd1`
+
+***Level 7***: `54ea2bfb-d075-439f-835b-9b72d9a7274c`
+
+***Level 8***: `4403cd0b-1b3c-49b4-9f6f-d2d4b61e5071`
+
+***Level 9***: `61f97cd9-2339-4791-878f-b19f2d21192a`
+
+***Level 10***: `5bae23a9-6a20-43dc-8897-cf708ca7aeaf`
+
+***Level 12***: `0308db2f-1ed5-4a5f-8b11-8dec627e84ea`
 
 ### Storm Sorcery
+***Level 2***: `a097fbc9-af0a-4d09-a3d1-a68fba6b4de2`
+
+***Level 3***: `4c0e372b-4e1e-4f8e-9987-d8377ed56b47`
+
+***Level 4***: `5ea7ef3e-af06-46ab-ab74-28a164b9eefc`
+
+***Level 5***: `20185982-31c2-4481-8500-6a6b505411c1`
+
+***Level 7***: `70d889ee-9ec3-4431-998a-fa99103b9a3d`
+
+***Level 8***: `fd228989-7ec8-45e0-9cd7-0f5ed812a768`
+
+***Level 9***: `08208d21-46e0-4951-af4c-806537cab0a6`
+
+***Level 10***: `0b67c96c-04d2-4ec0-8fb8-c4eea0b08cdd`
+
+***Level 12***: `7b75bfe5-9df7-44c2-a7b5-7cf6d14ae7e3`
 
 ### Wild Magic
+***Level 5***: `61d08d7e-700b-41c9-a73b-fd8b08f61508`
+
+***Level 7***: `c78d1acb-fe5e-4543-9104-67b2467f2b34`
+
+***Level 8***: `56bf25da-e7da-4bc2-8707-b822382211f5`
+
+***Level 9***: `665a374b-9f92-4d22-8817-9382ad03bf38`
+
+***Level 10***: `72f62845-c553-4a60-8876-40f38595595b`
+
+***Level 12***: `2c70b9a1-1baa-4395-b855-75f3e4f02ca2`
