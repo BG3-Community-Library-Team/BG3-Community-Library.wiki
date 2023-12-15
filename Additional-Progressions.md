@@ -176,9 +176,65 @@ The Community Library comes with several blank progressions that fill level gaps
 
 ## Fighter
 
+### Battle Master
+***Level 5***: `fbf8d462-9b8b-48c4-916b-26c860025955`
+
+***Level 6***: `4d8a7d75-c3e4-43c6-912d-ec45b2ab97b8`
+
+***Level 8***: `27f580ee-99aa-467a-9d47-3db329aa2d02`
+
+***Level 9***: `50217454-b4d8-4e9f-925a-75ce6b6557a1`
+
+***Level 11***: `77938aab-4ad6-4c42-b776-95c3967970f4`
+
+***Level 12***: `8bf3c260-b32a-4d22-80cc-a154d1cab590`
+
+### Champion
+***Level 4***: `54196f96-022f-4a88-9053-b74f107a4f0d`
+
+***Level 5***: `89eb47ba-3062-49f7-a0ae-6d161c59fc8a`
+
+***Level 6***: `2f77c717-53ed-4f83-bc29-b9722212f7d4`
+
+***Level 8***: `db0b6a0c-e94e-453b-b4a7-3784eb9c6487`
+
+***Level 9***: `e44f4ea8-fb73-4da9-a806-b7d7db4ee541`
+
+***Level 11***: `29110b71-9624-4a1a-9180-08ad9dd593aa`
+
+***Level 12***: `0f08e1e6-ff76-44f8-812b-48b29946ae85`
+
 [Jump to Top](#Additional-Progressions)
 
 ## Monk
+
+### Open Hand
+***Level 4***: `34f37c3a-7ccd-4cff-be8c-25dc93578ea4`
+
+***Level 5***: `e531e96b-225a-42d7-a26d-b6e74a6127c7`
+
+***Level 7***: `421e63d4-b5cb-486c-a478-c409f904272d`
+
+***Level 8***: `93dbe2cc-8ce1-4d65-b8e8-1b5a5e08b74f`
+
+***Level 10***: `eb78f2a5-0b67-4e71-a373-06bb7e8b47ff`
+
+***Level 12***: `e4ec998b-c227-4aac-a784-932a4b8d35ec`
+
+### Shadow
+***Level 4***: `1253581b-aa14-4ebe-a64e-e85682441d91`
+
+***Level 7***: `0e55868a-0419-41e3-8861-f9a96d0b31b5`
+
+***Level 8***: `82b6d0d9-e620-44fd-a924-23550d4a6e59`
+
+***Level 9***: `f2abd7c3-564b-4646-a655-a2d4bfb54d3a`
+
+***Level 10***: `dc05e086-a618-45c7-b1ff-5402bee00139`
+
+***Level 12***: `3396442b-d103-4a21-8995-86983d588158`
+
+
 
 [Jump to Top](#Additional-Progressions)
 
